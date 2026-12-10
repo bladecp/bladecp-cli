@@ -97,6 +97,7 @@ replaces it, and the CLI says which sign-in was replaced.
 | `unauthorized`, `api_key_expired` | The key expired or was revoked. Run `bladecp login` again. |
 | `api_key_cap_reached` | Revoke a key you no longer use at the API keys page, then sign in again. |
 | `insufficient_scope`, `key_bound_to_migration` | The key cannot run this command. Run `bladecp login` to get a new key. |
+| `spend_actions_disabled` | Actions that spend money (GPU machines, model keys) are off. Turn them on in the BladeCP Hub, under API keys, then run `bladecp login` again. |
 | `environment_mismatch` | The key was created for another API address. Check `--api-url`. |
 | `invalid_key_format` | The value is not a BladeCP API key. Copy it again from the Hub. |
 | `login_timeout`, `invalid_grant`, `invalid_callback` | Run `bladecp login` again. |

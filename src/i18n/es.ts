@@ -363,6 +363,10 @@ export const es: Record<keyof typeof en, string> = {
   'scope.vibeWrite': 'crear y cambiar cuentas de Vibe',
   'scope.vibeLifecycle': 'suspender y reactivar cuentas de Vibe',
   'scope.vibeSso': 'abrir Vibe como titular de la cuenta',
+  'scope.usageRead': 'ver cuentas de uso de GPU e IA, liquidaciones y el saldo de partner',
+  'scope.usageWrite': 'crear cuentas de uso, informar el crédito de cada cliente y cambiar límites',
+  'scope.usageLifecycle': 'suspender, reactivar, cerrar e hibernar cuentas de uso',
+  'scope.usageSso': 'abrir el Panel de una cuenta de uso',
   'serverStatus.active': 'activo',
   'serverStatus.pending': 'pendiente',
   'serverStatus.provisioning': 'en preparación',
@@ -896,14 +900,84 @@ export const es: Record<keyof typeof en, string> = {
   'analyze.warn.work_volume_tight':
     'El respaldo y la base de datos juntos se acercan a los 75 GB que la importación admite de una vez.',
   'analyze.warn.other': 'Aviso: {code}',
+  // GPU, AI models and balance (errors of the API, scopes, help).
+  'help.group.usage': 'GPU, modelos de IA y saldo',
+  'scope.gpuRead': 'ver máquinas de GPU',
+  'scope.aiRead': 'ver claves y uso de los modelos de IA',
+  'scope.walletRead': 'ver el saldo y el extracto',
+  'scope.gpuWrite': 'crear y cambiar máquinas de GPU (gasta saldo)',
+  'scope.aiWrite': 'crear y cambiar claves de modelos de IA (gasta saldo)',
+  'error.insufficientScopeNamed': 'Tu clave de API no tiene el permiso {scopes}.',
+  'error.insufficientBalance': 'El saldo no alcanza para esto.',
+  'error.insufficientBalanceAmount': 'El saldo no alcanza para esto: faltan {missing}.',
+  'error.walletRequired': 'Esto necesita saldo, y la cuenta todavía no tiene.',
+  'error.spendActionsDisabled': 'Las acciones que gastan dinero están desactivadas en esta cuenta.',
+  'error.usageAccessBlocked': 'GPU y modelos de IA no están disponibles para esta cuenta.',
+  'error.oauthNotAllowed': 'Este acceso solo lee. No puede hacer este cambio.',
+  'error.gpuApprovalRequired': 'Las máquinas con más de una tarjeta necesitan aprobación antes.',
+  'error.gpuRequestPending': 'Tu solicitud de máquinas con más de una tarjeta está en revisión.',
+  'error.gpuConditionPending':
+    'Tu solicitud de máquinas con más de una tarjeta se aprobó con una condición todavía pendiente.',
+  'error.gpuConcurrencyLimit':
+    'La cuenta ya tiene el máximo de máquinas encendidas. Hiberna o borra una antes.',
+  'error.gpuNoStock': 'Ninguna tarjeta tiene stock ahora. Inténtalo más tarde.',
+  'error.gpuNameTaken': 'Otra máquina ya tiene ese nombre.',
+  'error.gpuOutOfStock': 'Esta tarjeta no tiene stock ahora. Inténtalo más tarde o elige otra.',
+  'error.gpuFlavorUnavailable': 'Esta tarjeta ya no se ofrece. Mira "bladecp gpu catalog".',
+  'error.gpuInvalidState': 'La máquina no puede hacer esto en su estado actual.',
+  'error.walletFrozen': 'El saldo está congelado. Habla con el soporte de BladeCP.',
+  'error.gpuChangeClosed': 'Esto ya no se puede cambiar.',
+  'error.fxRateMissing':
+    'Los precios en esta moneda no están disponibles ahora. Inténtalo más tarde o usa otra moneda.',
+  'error.sshKeyRequired':
+    'Una máquina necesita al menos una clave SSH. Agrega una con "bladecp gpu ssh-keys add <archivo>".',
+  'error.sshKeyNotFound': 'Una de las claves SSH no se encontró. Mira "bladecp gpu ssh-keys".',
+  'error.userDataTooLarge': 'El script de inicio es demasiado grande.',
+  'error.invalidParameter': 'La API no aceptó un valor de la solicitud: {message}',
+  'error.modelKeyCapReached': 'La cuenta ya tiene el máximo de claves de modelo. Revoca una antes.',
+  'error.modelKeyLost':
+    'La conexión se cortó después de crear la clave de modelo {name}, y su texto no se puede mostrar de nuevo.',
+  'error.modelKeyUnknown':
+    'La conexión se cortó mientras se creaba la clave de modelo {name}, y la CLI no pudo comprobar si se creó.',
+  'error.modelKeyNameInUse': 'Otra clave de modelo ya tiene ese nombre.',
+  'error.unknownModels':
+    'Algunos de estos modelos no están en el catálogo. Mira "bladecp ai models".',
+  'error.usageNotEnrolled':
+    'Este partner aún no vende GPU y modelos de IA. Habla con BladeCP para adherirte.',
+  'error.usageEnrollmentInactive':
+    'La venta de GPU y modelos de IA está en pausa para este partner.',
+  'error.staleResourceVersion':
+    'La cuenta cambió mientras la editabas. Ejecuta el comando de nuevo.',
+  'error.usageAccountTerminated': 'Esta cuenta de uso se cerró y ya no se puede cambiar.',
+  'error.suspendedByBladecp':
+    'BladeCP suspendió esta cuenta, así que solo BladeCP puede reactivarla. Abre un ticket con BladeCP.',
+  'error.usageAccountNotEligible':
+    'El Panel no se puede abrir para esta cuenta o producto ahora (cerrado, o el producto no está activo).',
+  'error.unknownFlavor':
+    'Algunas de estas tarjetas no están en tu catálogo. Mira "bladecp partner usage catalog".',
+  'error.currencyNotAllowed': 'Esta moneda no está permitida para tus cuentas de uso.',
+  'error.providerUnavailable':
+    'El proveedor de GPU no responde ahora. Inténtalo de nuevo en unos minutos.',
+  'error.capacityPaused': 'Las máquinas nuevas están en pausa por un momento. Inténtalo más tarde.',
+  'hint.topUp': 'Recarga en el BladeCP Hub: {topUpUrl}',
+  'hint.spendActions': 'Actívalas en el BladeCP Hub, en Claves de API: {url}',
+  'hint.spendScope':
+    'Activa las acciones que gastan dinero en el BladeCP Hub, en Claves de API ({url}), y ejecuta "bladecp login" de nuevo para recibir una clave que pueda hacerlo.',
+  'hint.gpuAccess': 'Pídelo en el BladeCP Hub, en la página de GPU.',
+  'hint.support': 'Habla con el soporte de BladeCP en el Hub.',
   // The command groups (src/i18n/groups/).
   ...GROUP_CATALOGS.api.es,
   ...GROUP_CATALOGS.domains.es,
   ...GROUP_CATALOGS.apps.es,
   ...GROUP_CATALOGS.wordpress.es,
   ...GROUP_CATALOGS.components.es,
+  ...GROUP_CATALOGS.usageCommon.es,
+  ...GROUP_CATALOGS.gpu.es,
+  ...GROUP_CATALOGS.ai.es,
+  ...GROUP_CATALOGS.balance.es,
   ...GROUP_CATALOGS.partner.es,
   ...GROUP_CATALOGS.partnerServers.es,
+  ...GROUP_CATALOGS.partnerUsage.es,
   ...GROUP_CATALOGS.partnerVibe.es,
   ...GROUP_CATALOGS.partnerMarketplace.es,
   ...GROUP_CATALOGS.partnerWebhooks.es,

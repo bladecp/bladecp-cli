@@ -28,6 +28,15 @@ describe('redact()', () => {
     expect(redact('bcp_sand_abcdefgh12345678')).toBe('bcp_sand_[redacted]');
     expect(redact('token: s3cr3t-value-123', ['s3cr3t-value-123'])).toBe('token: [redacted]');
   });
+
+  it('hides model keys of the AI models API too, except a value shown on purpose', () => {
+    expect(redact('key bcp_ai_abcDEF1234567890')).toBe('key bcp_ai_[redacted]');
+    expect(redact('key bcp_ai_sand_abcDEF1234567890')).toBe('key bcp_ai_[redacted]');
+    const shown = 'bcp_ai_SHOWNONCE1234567890';
+    expect(redact(`new ${shown}, old bcp_ai_OTHERKEY12345678`, [], [shown])).toBe(
+      `new ${shown}, old bcp_ai_[redacted]`,
+    );
+  });
 });
 
 describe('the API key never reaches the output', () => {

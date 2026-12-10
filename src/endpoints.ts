@@ -106,3 +106,23 @@ export function supportUrl(hubUrl: string): string {
 export function apiKeysPageUrl(hubUrl: string): string {
   return `${hubUrl}/account/api-keys`;
 }
+
+/** Hub page of the balance: the only place to top up (the API and the CLI never do). */
+export function walletPageUrl(hubUrl: string): string {
+  return `${hubUrl}/billing/wallet`;
+}
+
+/** Hub page of the GPU machines (and of one machine). */
+export function gpuPageUrl(hubUrl: string, uuid?: string): string {
+  return uuid ? `${hubUrl}/gpu/${encodeURIComponent(uuid)}` : `${hubUrl}/gpu`;
+}
+
+/** Hub page to ask for machines with more than one card. */
+export function gpuAccessPageUrl(hubUrl: string): string {
+  return `${hubUrl}/gpu/access`;
+}
+
+/** Hub page of the model keys. */
+export function aiKeysPageUrl(hubUrl: string): string {
+  return `${hubUrl}/ai/keys`;
+}

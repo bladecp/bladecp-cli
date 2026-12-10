@@ -36,7 +36,13 @@ import {
 } from './commands/update.js';
 import { type Preferences, readPreferences, resolveConfigDir } from './config.js';
 import type { Ctx, Deps } from './context.js';
-import { apiKeysPageUrl, DEFAULT_HUB_URL, resolveApiUrl, resolveHubUrl } from './endpoints.js';
+import {
+  apiKeysPageUrl,
+  DEFAULT_HUB_URL,
+  resolveApiUrl,
+  resolveHubUrl,
+  walletPageUrl,
+} from './endpoints.js';
 import {
   ApiError,
   CliError,
@@ -48,7 +54,7 @@ import {
   isSystemError,
   NetworkError,
 } from './errors.js';
-import { phaseLabel } from './format.js';
+import { formatMicros, phaseLabel } from './format.js';
 import { commandHelp, globalHelp, groupHelp, helpDocument } from './help.js';
 import { detectLang, type Lang, type MessageKey, normalizeLang } from './i18n/index.js';
 import { type ErrorView, errorBlock, kit } from './ui/kit.js';
@@ -184,7 +190,7 @@ function describe(error: unknown): Described {
   if (error instanceof ApiError) {
     const described: Described = describeApiError(error);
     if (error.extraHint) described.hint = error.extraHint;
-    if (error.extraDetails) described.details = error.extraDetails;
+    if (error.extraDetails) described.details = { ...described.details, ...error.extraDetails };
     return described;
   }
   if (error instanceof NetworkError) {
@@ -228,10 +234,25 @@ function describe(error: unknown): Described {
   };
 }
 
-function report(out: Output, error: unknown, keysUrl: string): number {
+function report(out: Output, error: unknown, keysUrl: string, hubUrl: string): number {
   const d = describe(error);
   const t = out.t;
   const vars: Record<string, string | number> = { url: keysUrl, ...d.vars };
+  // A balance that does not cover the action: how much is missing, in the
+  // currency of the balance, and the Hub page where the person tops up.
+  if (d.code === 'insufficient_balance' || d.code === 'wallet_required') {
+    const missing = d.details?.missingMicros;
+    vars.missing =
+      typeof missing === 'number'
+        ? formatMicros(out.lang, missing, String(d.details?.currency ?? ''))
+        : '-';
+    if (d.code === 'insufficient_balance' && typeof missing === 'number') {
+      d.key = 'error.insufficientBalanceAmount';
+    }
+    const topUpUrl = String(d.hint?.vars?.topUpUrl || '') || walletPageUrl(hubUrl);
+    d.hint = { key: 'hint.topUp', vars: { topUpUrl } };
+    d.details = { ...d.details, topUpUrl };
+  }
   // The phase in a conflict is shown in words, as everywhere else.
   if (d.code === 'phase_conflict' && typeof d.vars.phase === 'string') {
     vars.phase = phaseLabel(d.vars.phase, t);
@@ -341,6 +362,7 @@ export async function run(argv: string[], deps: Deps): Promise<number> {
   out.debugEnabled = pre.debug;
   out.addSecret(deps.env.BLADECP_API_KEY?.trim());
   let keysUrl = apiKeysPageUrl(DEFAULT_HUB_URL);
+  let hubUrl = DEFAULT_HUB_URL;
   const ci = isCI(deps.env);
 
   try {
@@ -398,7 +420,7 @@ export async function run(argv: string[], deps: Deps): Promise<number> {
     if (spec) validateInvocation(spec, values, args);
 
     const apiUrl = resolveApiUrl(str(values, 'api-url'), deps.env);
-    const hubUrl = resolveHubUrl(apiUrl, deps.env);
+    hubUrl = resolveHubUrl(apiUrl, deps.env);
     keysUrl = apiKeysPageUrl(hubUrl);
     const ctx: Ctx = {
       ...deps,
@@ -424,7 +446,7 @@ export async function run(argv: string[], deps: Deps): Promise<number> {
     if (!updating && updateNoticeAllowed(ctx)) await printUpdateNotice(ctx);
     return code;
   } catch (error) {
-    return report(out, error, keysUrl);
+    return report(out, error, keysUrl, hubUrl);
   } finally {
     out.clearLiveLine();
   }

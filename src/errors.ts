@@ -63,12 +63,18 @@ export class ApiError extends Error {
   extraHint: { key: MessageKey; vars?: Vars } | undefined;
   /** Extra machine-readable fields for `--json` output. */
   extraDetails: Record<string, unknown> | undefined;
+  /**
+   * The other fields of the error body (`missingMicros`, `topUpUrl`,
+   * `required_scopes`...). Only the ones the CLI knows are ever shown.
+   */
+  readonly fields: Record<string, unknown>;
 
   constructor(
     status: number,
     apiCode: string | undefined,
     apiMessage: string | undefined,
     retryAfterSeconds?: number,
+    fields: Record<string, unknown> = {},
   ) {
     super(`API request failed with status ${status}`);
     this.name = 'ApiError';
@@ -76,6 +82,7 @@ export class ApiError extends Error {
     this.apiCode = apiCode;
     this.apiMessage = apiMessage;
     this.retryAfterSeconds = retryAfterSeconds;
+    this.fields = fields;
   }
 }
 
@@ -137,7 +144,60 @@ export interface DescribedError {
   hint?: { key: MessageKey; vars?: Vars };
   status?: number;
   apiCode?: string;
+  /** Machine-readable fields of the answer for `--json` (the amount missing, the Hub page). */
+  details?: Record<string, unknown>;
 }
+
+/** Scopes that spend money: a key only gets them with the Hub switch on. */
+export const SPEND_SCOPES = ['gpu:write', 'ai:write'] as const;
+
+const str = (value: unknown): string | undefined =>
+  typeof value === 'string' && value !== '' ? value : undefined;
+
+/** `required_scopes` of an `insufficient_scope` answer, as a list of scope names. */
+function requiredScopes(fields: Record<string, unknown>): string[] {
+  const list = fields.required_scopes ?? fields.requiredScopes;
+  return Array.isArray(list) ? list.filter((s): s is string => typeof s === 'string') : [];
+}
+
+/** The fields of a 402 that say how much is missing and where to top up. */
+function balanceDetails(fields: Record<string, unknown>): Record<string, unknown> {
+  return {
+    ...(typeof fields.missingMicros === 'number' ? { missingMicros: fields.missingMicros } : {}),
+    ...(str(fields.currency) ? { currency: fields.currency } : {}),
+    ...(str(fields.topUpUrl) ? { topUpUrl: fields.topUpUrl } : {}),
+  };
+}
+
+/** GPU and model rules the API explains with a code of their own (409, 422, 400). */
+const USAGE_REJECTIONS: Record<string, MessageKey> = {
+  concurrency_limit: 'error.gpuConcurrencyLimit',
+  name_taken: 'error.gpuNameTaken',
+  out_of_stock: 'error.gpuOutOfStock',
+  flavor_unavailable: 'error.gpuFlavorUnavailable',
+  invalid_state: 'error.gpuInvalidState',
+  wallet_frozen: 'error.walletFrozen',
+  change_closed: 'error.gpuChangeClosed',
+  fx_rate_missing: 'error.fxRateMissing',
+  ssh_key_required: 'error.sshKeyRequired',
+  ssh_key_not_found: 'error.sshKeyNotFound',
+  user_data_too_large: 'error.userDataTooLarge',
+  invalid_range: 'error.invalidParameter',
+  invalid_days: 'error.invalidParameter',
+  invalid_limit: 'error.invalidParameter',
+  model_key_cap_reached: 'error.modelKeyCapReached',
+  model_key_name_in_use: 'error.modelKeyNameInUse',
+  unknown_models: 'error.unknownModels',
+  // Partner usage accounts.
+  stale_resource_version: 'error.staleResourceVersion',
+  usage_account_terminated: 'error.usageAccountTerminated',
+  suspended_by_bladecp: 'error.suspendedByBladecp',
+  usage_account_not_eligible: 'error.usageAccountNotEligible',
+  unknown_flavor: 'error.unknownFlavor',
+  currency_not_allowed: 'error.currencyNotAllowed',
+  invalid_period: 'error.invalidParameter',
+  invalid_status: 'error.invalidParameter',
+};
 
 const PHASE_IN_MESSAGE = /phase '([a-z_]+)'/;
 
@@ -160,8 +220,54 @@ export function describeApiError(error: ApiError): DescribedError {
       hint: keyHint,
     };
   }
+  if (status === 402) {
+    const details = balanceDetails(error.fields);
+    const wallet = apiCode === 'wallet_required';
+    return {
+      ...base,
+      key: wallet ? 'error.walletRequired' : 'error.insufficientBalance',
+      // `missing` is written in the currency of the balance by the reporter.
+      vars: {},
+      exitCode: ExitCode.REJECTED,
+      code: wallet ? 'wallet_required' : 'insufficient_balance',
+      hint: { key: 'hint.topUp', vars: { topUpUrl: str(error.fields.topUpUrl) ?? '' } },
+      details,
+    };
+  }
   if (status === 403) {
+    const forbidden = (key: MessageKey, code: string, hint?: MessageKey): DescribedError => ({
+      ...base,
+      key,
+      vars: {},
+      exitCode: ExitCode.FORBIDDEN,
+      code,
+      ...(hint ? { hint: { key: hint } } : {}),
+    });
     switch (apiCode) {
+      case 'spend_actions_disabled':
+        return forbidden(
+          'error.spendActionsDisabled',
+          'spend_actions_disabled',
+          'hint.spendActions',
+        );
+      case 'usage_access_blocked':
+        return forbidden('error.usageAccessBlocked', 'usage_access_blocked', 'hint.support');
+      case 'usage_not_enrolled':
+        return forbidden('error.usageNotEnrolled', 'usage_not_enrolled', 'hint.support');
+      case 'usage_enrollment_inactive':
+        return forbidden(
+          'error.usageEnrollmentInactive',
+          'usage_enrollment_inactive',
+          'hint.support',
+        );
+      case 'oauth_not_allowed':
+        return forbidden('error.oauthNotAllowed', 'oauth_not_allowed');
+      case 'approval_required':
+        return forbidden('error.gpuApprovalRequired', 'approval_required', 'hint.gpuAccess');
+      case 'request_pending':
+        return forbidden('error.gpuRequestPending', 'request_pending', 'hint.gpuAccess');
+      case 'condition_pending':
+        return forbidden('error.gpuConditionPending', 'condition_pending', 'hint.gpuAccess');
       case 'COMMERCE_RESTRICTED':
         return {
           ...base,
@@ -171,15 +277,20 @@ export function describeApiError(error: ApiError): DescribedError {
           code: 'commerce_restricted',
         };
       case 'insufficient_scope':
-      case 'restricted_scope':
+      case 'restricted_scope': {
+        const scopes = requiredScopes(error.fields);
+        const spend = scopes.some((scope) => (SPEND_SCOPES as readonly string[]).includes(scope));
         return {
           ...base,
-          key: 'error.insufficientScope',
-          vars: {},
+          key: scopes.length > 0 ? 'error.insufficientScopeNamed' : 'error.insufficientScope',
+          vars: { scopes: scopes.join(', ') },
           exitCode: ExitCode.FORBIDDEN,
           code: 'insufficient_scope',
-          hint: keyHint,
+          // A scope that spends money only comes with the Hub switch on.
+          hint: spend ? { key: 'hint.spendScope' } : keyHint,
+          ...(scopes.length > 0 ? { details: { requiredScopes: scopes } } : {}),
         };
+      }
       case 'KEY_BOUND_TO_MIGRATION':
         return {
           ...base,
@@ -243,6 +354,34 @@ export function describeApiError(error: ApiError): DescribedError {
       code,
     });
     switch (apiCode) {
+      case 'concurrency_limit':
+      case 'name_taken':
+      case 'out_of_stock':
+      case 'flavor_unavailable':
+      case 'invalid_state':
+      case 'wallet_frozen':
+      case 'change_closed':
+      case 'fx_rate_missing':
+      case 'ssh_key_required':
+      case 'ssh_key_not_found':
+      case 'user_data_too_large':
+      case 'invalid_range':
+      case 'invalid_days':
+      case 'invalid_limit':
+      case 'model_key_cap_reached':
+      case 'model_key_name_in_use':
+      case 'unknown_models':
+      case 'stale_resource_version':
+      case 'usage_account_terminated':
+      case 'suspended_by_bladecp':
+      case 'usage_account_not_eligible':
+      case 'unknown_flavor':
+      case 'currency_not_allowed':
+      case 'invalid_period':
+      case 'invalid_status':
+        return rejected(USAGE_REJECTIONS[apiCode]!, apiCode, {
+          message: apiMessage || apiCode,
+        });
       case 'invalid_grant':
         return { ...rejected('error.invalidGrant', 'invalid_grant'), exitCode: ExitCode.AUTH };
       case 'api_key_cap_reached':
@@ -289,6 +428,24 @@ export function describeApiError(error: ApiError): DescribedError {
         );
       }
     }
+  }
+  if (status === 503 && apiCode === 'fx_rate_missing') {
+    return {
+      ...base,
+      key: 'error.fxRateMissing',
+      vars: {},
+      exitCode: ExitCode.NETWORK,
+      code: apiCode,
+    };
+  }
+  if (status === 503 && (apiCode === 'provider_unavailable' || apiCode === 'capacity_paused')) {
+    return {
+      ...base,
+      key: apiCode === 'capacity_paused' ? 'error.capacityPaused' : 'error.providerUnavailable',
+      vars: {},
+      exitCode: ExitCode.NETWORK,
+      code: apiCode,
+    };
   }
   if (
     status === 503 &&

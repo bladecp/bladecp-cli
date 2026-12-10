@@ -851,6 +851,32 @@ exports[`screen: 'api list' > en 40 color 1`] = `
   GET
   GET
   GET
+  POST
+  DELETE
+  PATCH
+  GET
+  PUT
+  GET
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
+  POST
+  GET
+  POST
+  POST
+  DELETE
+  POST
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
   GET
   POST
   GET
@@ -861,6 +887,8 @@ exports[`screen: 'api list' > en 40 color 1`] = `
   POST
   POST
   POST
+  GET
+  GET
   GET
   POST
   GET
@@ -905,6 +933,27 @@ exports[`screen: 'api list' > en 40 color 1`] = `
   POST
   GET
   POST
+  GET
+  POST
+  DELETE
+  GET
+  PATCH
+  GET
+  POST
+  GET
+  POST
+  POST
+  POST
+  GET
+  GET
+  GET
+  POST
+  POST
+  POST
+  GET
+  POST
+  GET
+  GET
   POST
   DELETE
   GET
@@ -939,7 +988,7 @@ exports[`screen: 'api list' > en 40 color 1`] = `
   PATCH
   POST
 
-  101 routes · 75 with a command of
+  150 routes · 113 with a command of
   their own
   Any route answers with "bladecp
   api <route>".
@@ -961,97 +1010,146 @@ exports[`screen: 'api list' > en 40 color 1`] = `
 14: 2-4 fa78bfa
 15: 2-4 fa78bfa
 16: 2-4 fa78bfa
-17: 2-4 fa78bfa
-18: 2-5 fa78bfa
-19: 2-4 fa78bfa
-20: 2-5 fa78bfa
-21: 2-5 fa78bfa
-22: 2-5 fa78bfa
-23: 2-5 fa78bfa
-24: 2-5 fa78bfa
-25: 2-5 fa78bfa
-26: 2-5 fa78bfa
-27: 2-4 fa78bfa
-28: 2-5 fa78bfa
+17: 2-5 fa78bfa
+18: 2-7 fa78bfa
+19: 2-6 fa78bfa
+20: 2-4 fa78bfa
+21: 2-4 fa78bfa
+22: 2-4 fa78bfa
+23: 2-4 fa78bfa
+24: 2-4 fa78bfa
+25: 2-4 fa78bfa
+26: 2-4 fa78bfa
+27: 2-5 fa78bfa
+28: 2-7 fa78bfa
 29: 2-4 fa78bfa
 30: 2-5 fa78bfa
-31: 2-5 fa78bfa
+31: 2-4 fa78bfa
 32: 2-5 fa78bfa
 33: 2-5 fa78bfa
-34: 2-5 fa78bfa
+34: 2-7 fa78bfa
 35: 2-5 fa78bfa
-36: 2-5 fa78bfa
-37: 2-5 fa78bfa
-38: 2-5 fa78bfa
-39: 2-5 fa78bfa
+36: 2-4 fa78bfa
+37: 2-4 fa78bfa
+38: 2-4 fa78bfa
+39: 2-4 fa78bfa
 40: 2-5 fa78bfa
-41: 2-5 fa78bfa
+41: 2-7 fa78bfa
 42: 2-4 fa78bfa
-43: 2-5 fa78bfa
-44: 2-4 fa78bfa
+43: 2-4 fa78bfa
+44: 2-5 fa78bfa
 45: 2-4 fa78bfa
-46: 2-4 fa78bfa
-47: 2-4 fa78bfa
-48: 2-4 fa78bfa
+46: 2-5 fa78bfa
+47: 2-5 fa78bfa
+48: 2-5 fa78bfa
 49: 2-5 fa78bfa
-50: 2-7 fa78bfa
-51: 2-4 fa78bfa
-52: 2-6 fa78bfa
-53: 2-5 fa78bfa
-54: 2-5 fa78bfa
+50: 2-5 fa78bfa
+51: 2-5 fa78bfa
+52: 2-5 fa78bfa
+53: 2-4 fa78bfa
+54: 2-4 fa78bfa
 55: 2-4 fa78bfa
 56: 2-5 fa78bfa
-57: 2-7 fa78bfa
-58: 2-6 fa78bfa
+57: 2-4 fa78bfa
+58: 2-5 fa78bfa
 59: 2-5 fa78bfa
 60: 2-5 fa78bfa
 61: 2-5 fa78bfa
-62: 2-4 fa78bfa
-63: 2-4 fa78bfa
-64: 2-4 fa78bfa
+62: 2-5 fa78bfa
+63: 2-5 fa78bfa
+64: 2-5 fa78bfa
 65: 2-5 fa78bfa
 66: 2-5 fa78bfa
 67: 2-5 fa78bfa
 68: 2-5 fa78bfa
-69: 2-4 fa78bfa
-70: 2-5 fa78bfa
+69: 2-5 fa78bfa
+70: 2-4 fa78bfa
 71: 2-5 fa78bfa
-72: 2-7 fa78bfa
+72: 2-4 fa78bfa
 73: 2-4 fa78bfa
-74: 2-6 fa78bfa
-75: 2-5 fa78bfa
-76: 2-5 fa78bfa
+74: 2-4 fa78bfa
+75: 2-4 fa78bfa
+76: 2-4 fa78bfa
 77: 2-5 fa78bfa
-78: 2-5 fa78bfa
+78: 2-7 fa78bfa
 79: 2-4 fa78bfa
-80: 2-5 fa78bfa
+80: 2-6 fa78bfa
 81: 2-5 fa78bfa
-82: 2-4 fa78bfa
-83: 2-5 fa78bfa
+82: 2-5 fa78bfa
+83: 2-4 fa78bfa
 84: 2-5 fa78bfa
-85: 2-4 fa78bfa
-86: 2-5 fa78bfa
+85: 2-7 fa78bfa
+86: 2-6 fa78bfa
 87: 2-5 fa78bfa
 88: 2-5 fa78bfa
 89: 2-5 fa78bfa
-90: 2-5 fa78bfa
-91: 2-5 fa78bfa
-92: 2-5 fa78bfa
+90: 2-4 fa78bfa
+91: 2-4 fa78bfa
+92: 2-4 fa78bfa
 93: 2-5 fa78bfa
 94: 2-5 fa78bfa
 95: 2-5 fa78bfa
-96: 2-4 fa78bfa
-97: 2-5 fa78bfa
-98: 2-4 fa78bfa
-99: 2-5 fa78bfa
-100: 2-7 fa78bfa
-101: 2-4 fa78bfa
-102: 2-6 fa78bfa
-103: 2-5 fa78bfa
-105: 2-34 f8b8b98
-106: 0-10 f8b8b98
-107: 2-32 f8b8b98
-108: 2-14 f8b8b98"
+96: 2-5 fa78bfa
+97: 2-4 fa78bfa
+98: 2-5 fa78bfa
+99: 2-4 fa78bfa
+100: 2-5 fa78bfa
+101: 2-7 fa78bfa
+102: 2-4 fa78bfa
+103: 2-6 fa78bfa
+104: 2-4 fa78bfa
+105: 2-5 fa78bfa
+106: 2-4 fa78bfa
+107: 2-5 fa78bfa
+108: 2-5 fa78bfa
+109: 2-5 fa78bfa
+110: 2-4 fa78bfa
+111: 2-4 fa78bfa
+112: 2-4 fa78bfa
+113: 2-5 fa78bfa
+114: 2-5 fa78bfa
+115: 2-5 fa78bfa
+116: 2-4 fa78bfa
+117: 2-5 fa78bfa
+118: 2-4 fa78bfa
+119: 2-4 fa78bfa
+120: 2-5 fa78bfa
+121: 2-7 fa78bfa
+122: 2-4 fa78bfa
+123: 2-6 fa78bfa
+124: 2-5 fa78bfa
+125: 2-5 fa78bfa
+126: 2-5 fa78bfa
+127: 2-5 fa78bfa
+128: 2-4 fa78bfa
+129: 2-5 fa78bfa
+130: 2-5 fa78bfa
+131: 2-4 fa78bfa
+132: 2-5 fa78bfa
+133: 2-5 fa78bfa
+134: 2-4 fa78bfa
+135: 2-5 fa78bfa
+136: 2-5 fa78bfa
+137: 2-5 fa78bfa
+138: 2-5 fa78bfa
+139: 2-5 fa78bfa
+140: 2-5 fa78bfa
+141: 2-5 fa78bfa
+142: 2-5 fa78bfa
+143: 2-5 fa78bfa
+144: 2-5 fa78bfa
+145: 2-4 fa78bfa
+146: 2-5 fa78bfa
+147: 2-4 fa78bfa
+148: 2-5 fa78bfa
+149: 2-7 fa78bfa
+150: 2-4 fa78bfa
+151: 2-6 fa78bfa
+152: 2-5 fa78bfa
+154: 2-35 f8b8b98
+155: 0-10 f8b8b98
+156: 2-32 f8b8b98
+157: 2-14 f8b8b98"
 `;
 
 exports[`screen: 'api list' > en 40 plain 1`] = `
@@ -1072,6 +1170,32 @@ exports[`screen: 'api list' > en 40 plain 1`] = `
   GET
   GET
   GET
+  POST
+  DELETE
+  PATCH
+  GET
+  PUT
+  GET
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
+  POST
+  GET
+  POST
+  POST
+  DELETE
+  POST
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
   GET
   POST
   GET
@@ -1082,6 +1206,8 @@ exports[`screen: 'api list' > en 40 plain 1`] = `
   POST
   POST
   POST
+  GET
+  GET
   GET
   POST
   GET
@@ -1126,6 +1252,27 @@ exports[`screen: 'api list' > en 40 plain 1`] = `
   POST
   GET
   POST
+  GET
+  POST
+  DELETE
+  GET
+  PATCH
+  GET
+  POST
+  GET
+  POST
+  POST
+  POST
+  GET
+  GET
+  GET
+  POST
+  POST
+  POST
+  GET
+  POST
+  GET
+  GET
   POST
   DELETE
   GET
@@ -1160,7 +1307,7 @@ exports[`screen: 'api list' > en 40 plain 1`] = `
   PATCH
   POST
 
-  101 routes · 75 with a command of
+  150 routes · 113 with a command of
   their own
   Any route answers with "bladecp
   api <route>"."
@@ -1183,6 +1330,32 @@ exports[`screen: 'api list' > en 80 color 1`] = `
   GET      /customer/marketplace/substrate-…   partner marketplace invoices
   GET      /customer/marketplace/summary       partner marketplace summary
   GET      /customer/me                        whoami
+  GET      /customer/me/ai/keys                ai keys list
+  POST     /customer/me/ai/keys                ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}         ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}         ai keys update
+  GET      /customer/me/ai/limits              ai limits
+  PUT      /customer/me/ai/limits              ai limits set
+  GET      /customer/me/ai/models              ai models
+  GET      /customer/me/ai/notices             api
+  GET      /customer/me/ai/usage               ai usage
+  GET      /customer/me/gpu/catalog            gpu catalog
+  GET      /customer/me/gpu/instances          gpu list
+  POST     /customer/me/gpu/instances          gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}   gpu delete
+  GET      /customer/me/gpu/instances/{uuid}   gpu show
+  POST     /customer/me/gpu/instances/{uuid…   gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   gpu reboot
+  POST     /customer/me/gpu/instances/{uuid…   gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/ssh-keys           gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys           gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}    gpu ssh-keys remove
   GET      /customer/me/migration-destinati…   destinations list
   GET      /customer/me/migrations             migrations list
   POST     /customer/me/migrations             migrate
@@ -1194,6 +1367,8 @@ exports[`screen: 'api list' > en 80 color 1`] = `
   POST     /customer/me/migrations/{uuid}/d…   migrations review
   POST     /customer/me/migrations/{uuid}/r…   migrations retry
   POST     /customer/me/migrations/{uuid}/u…   migrate
+  GET      /customer/me/wallet                 balance
+  GET      /customer/me/wallet/entries         balance entries
   GET      /customer/migrations                partner migrations list
   POST     /customer/migrations                api
   GET      /customer/migrations/{requestUui…   partner migrations show
@@ -1238,6 +1413,27 @@ exports[`screen: 'api list' > en 80 color 1`] = `
   POST     /customer/provisions/{uuid}/word…   wordpress update theme
   GET      /customer/provisions/domains/ava…   domains check
   POST     /customer/provisions/simple         partner servers create
+  GET      /customer/usage/accounts            partner usage list
+  POST     /customer/usage/accounts            api
+  DELETE   /customer/usage/accounts/{usageA…   api
+  GET      /customer/usage/accounts/{usageA…   partner usage show
+  PATCH    /customer/usage/accounts/{usageA…   partner usage limits
+  GET      /customer/usage/accounts/{usageA…   partner usage keys
+  POST     /customer/usage/accounts/{usageA…   partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageA…   partner usage machines
+  POST     /customer/usage/accounts/{usageA…   partner usage reactivate
+  POST     /customer/usage/accounts/{usageA…   partner usage open
+  POST     /customer/usage/accounts/{usageA…   partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/…   partner usage spend
+  GET      /customer/usage/accounts/by-exte…   partner usage find
+  GET      /customer/usage/catalog             partner usage catalog
+  POST     /customer/usage/ceilings            api
+  POST     /customer/usage/identity-link-in…   api
+  POST     /customer/usage/identity-link-in…   api
+  GET      /customer/usage/settlements         partner usage settlements
+  POST     /customer/usage/settlements/conf…   api
+  GET      /customer/usage/wallet              partner usage balance
+  GET      /customer/usage/wallet/entries      partner usage balance entries
   POST     /customer/vibe/accounts             partner vibe create
   DELETE   /customer/vibe/accounts/{account…   partner vibe terminate
   GET      /customer/vibe/accounts/{account…   partner vibe show
@@ -1272,7 +1468,7 @@ exports[`screen: 'api list' > en 80 color 1`] = `
   PATCH    /customer/webhook-endpoints/{id}    partner webhooks update
   POST     /customer/webhook-endpoints/{id}…   partner webhooks rotate-secret
 
-  101 routes · 75 with a command of their own
+  150 routes · 113 with a command of their own
   Any route answers with "bladecp api <route>".
 
 --- styles ---
@@ -1291,96 +1487,145 @@ exports[`screen: 'api list' > en 80 color 1`] = `
 13: 2-4 fa78bfa | 47-53 f6366f1 | 55-65 f6366f1 | 67-74 f6366f1
 14: 2-4 fa78bfa | 47-53 f6366f1 | 55-65 f6366f1 | 67-73 f6366f1
 15: 2-4 fa78bfa | 47-52 f6366f1
-16: 2-4 fa78bfa | 47-58 f6366f1 | 60-63 f6366f1
-17: 2-4 fa78bfa | 47-56 f6366f1 | 58-61 f6366f1
-18: 2-5 fa78bfa | 47-53 f6366f1
-19: 2-4 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
-20: 2-5 fa78bfa | 47-56 f6366f1 | 58-64 f6366f1
-21: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
-22: 2-5 fa78bfa | 47-53 f6366f1
-23: 2-5 fa78bfa | 47-53 f6366f1
-24: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
-25: 2-5 fa78bfa | 47-56 f6366f1 | 58-62 f6366f1
-26: 2-5 fa78bfa | 47-53 f6366f1
-27: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
-28: 2-5 fa78bfa | 47-49 f62627a
-29: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
-30: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-72 f6366f1
-31: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-77 f6366f1
-32: 2-5 fa78bfa | 47-49 f62627a
-33: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
-34: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-74 f6366f1
+16: 2-4 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-58 f6366f1
+17: 2-5 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-60 f6366f1
+18: 2-7 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-60 f6366f1
+19: 2-6 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-60 f6366f1
+20: 2-4 fa78bfa | 47-48 f6366f1 | 50-55 f6366f1
+21: 2-4 fa78bfa | 47-48 f6366f1 | 50-55 f6366f1 | 57-59 f6366f1
+22: 2-4 fa78bfa | 47-48 f6366f1 | 50-55 f6366f1
+23: 2-4 fa78bfa | 47-49 f62627a
+24: 2-4 fa78bfa | 47-48 f6366f1 | 50-54 f6366f1
+25: 2-4 fa78bfa | 47-49 f6366f1 | 51-57 f6366f1
+26: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+27: 2-5 fa78bfa | 47-49 f6366f1 | 51-56 f6366f1
+28: 2-7 fa78bfa | 47-49 f6366f1 | 51-56 f6366f1
+29: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+30: 2-5 fa78bfa | 47-49 f6366f1 | 51-59 f6366f1
+31: 2-4 fa78bfa | 47-49 f62627a
+32: 2-5 fa78bfa | 47-49 f6366f1 | 51-56 f6366f1
+33: 2-5 fa78bfa | 47-49 f6366f1 | 51-57 f6366f1
+34: 2-7 fa78bfa | 47-49 f62627a
 35: 2-5 fa78bfa | 47-49 f62627a
-36: 2-5 fa78bfa | 47-49 f62627a
-37: 2-5 fa78bfa | 47-49 f62627a
-38: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
-39: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-70 f6366f1
-40: 2-5 fa78bfa | 47-49 f62627a
-41: 2-5 fa78bfa | 47-49 f62627a
-42: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-78 f6366f1
-43: 2-5 fa78bfa | 47-49 f62627a
-44: 2-4 fa78bfa | 47-53 f6366f1 | 55-63 f6366f1
-45: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
-46: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
-47: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
-48: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-49: 2-5 fa78bfa | 47-49 f62627a
-50: 2-7 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
-51: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-52: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
-53: 2-5 fa78bfa | 47-50 f6366f1 | 52-58 f6366f1
-54: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
-55: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-56: 2-5 fa78bfa | 47-53 f6366f1 | 55-57 f6366f1
-57: 2-7 fa78bfa | 47-53 f6366f1 | 55-60 f6366f1
-58: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
-59: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
-60: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
-61: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-71 f6366f1
-62: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-63: 2-4 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1
-64: 2-4 fa78bfa | 47-55 f6366f1 | 57-60 f6366f1
-65: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-67 f6366f1
-66: 2-5 fa78bfa | 47-55 f6366f1 | 57-65 f6366f1
-67: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-69 f6366f1
-68: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-68 f6366f1
-69: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
-70: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
-71: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
-72: 2-7 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-68 f6366f1
-73: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-74: 2-6 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-75: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-69 f6366f1
-76: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
-77: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-78: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-66 f6366f1
-79: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-80: 2-5 fa78bfa | 47-49 f62627a
-81: 2-5 fa78bfa | 47-49 f62627a
-82: 2-4 fa78bfa | 47-49 f62627a
-83: 2-5 fa78bfa | 47-49 f62627a
-84: 2-5 fa78bfa | 47-49 f62627a
-85: 2-4 fa78bfa | 47-49 f62627a
-86: 2-5 fa78bfa | 47-49 f62627a
-87: 2-5 fa78bfa | 47-49 f62627a
-88: 2-5 fa78bfa | 47-49 f62627a
-89: 2-5 fa78bfa | 47-49 f62627a
-90: 2-5 fa78bfa | 47-49 f62627a
-91: 2-5 fa78bfa | 47-49 f62627a
-92: 2-5 fa78bfa | 47-49 f62627a
-93: 2-5 fa78bfa | 47-49 f62627a
-94: 2-5 fa78bfa | 47-49 f62627a
-95: 2-5 fa78bfa | 47-49 f62627a
-96: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-73 f6366f1
-97: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-98: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
-99: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-100: 2-7 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-101: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
-102: 2-6 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-103: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-76 f6366f1
-105: 2-44 f8b8b98
-106: 2-46 f8b8b98"
+36: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+37: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+38: 2-4 fa78bfa | 47-49 f62627a
+39: 2-4 fa78bfa | 47-49 f6366f1 | 51-58 f6366f1 | 60-63 f6366f1
+40: 2-5 fa78bfa | 47-49 f6366f1 | 51-58 f6366f1 | 60-62 f6366f1
+41: 2-7 fa78bfa | 47-49 f6366f1 | 51-58 f6366f1 | 60-65 f6366f1
+42: 2-4 fa78bfa | 47-58 f6366f1 | 60-63 f6366f1
+43: 2-4 fa78bfa | 47-56 f6366f1 | 58-61 f6366f1
+44: 2-5 fa78bfa | 47-53 f6366f1
+45: 2-4 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
+46: 2-5 fa78bfa | 47-56 f6366f1 | 58-64 f6366f1
+47: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
+48: 2-5 fa78bfa | 47-53 f6366f1
+49: 2-5 fa78bfa | 47-53 f6366f1
+50: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
+51: 2-5 fa78bfa | 47-56 f6366f1 | 58-62 f6366f1
+52: 2-5 fa78bfa | 47-53 f6366f1
+53: 2-4 fa78bfa | 47-53 f6366f1
+54: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
+55: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
+56: 2-5 fa78bfa | 47-49 f62627a
+57: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
+58: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-72 f6366f1
+59: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-77 f6366f1
+60: 2-5 fa78bfa | 47-49 f62627a
+61: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
+62: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-74 f6366f1
+63: 2-5 fa78bfa | 47-49 f62627a
+64: 2-5 fa78bfa | 47-49 f62627a
+65: 2-5 fa78bfa | 47-49 f62627a
+66: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
+67: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-70 f6366f1
+68: 2-5 fa78bfa | 47-49 f62627a
+69: 2-5 fa78bfa | 47-49 f62627a
+70: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-78 f6366f1
+71: 2-5 fa78bfa | 47-49 f62627a
+72: 2-4 fa78bfa | 47-53 f6366f1 | 55-63 f6366f1
+73: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
+74: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
+75: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
+76: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+77: 2-5 fa78bfa | 47-49 f62627a
+78: 2-7 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
+79: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+80: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
+81: 2-5 fa78bfa | 47-50 f6366f1 | 52-58 f6366f1
+82: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
+83: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+84: 2-5 fa78bfa | 47-53 f6366f1 | 55-57 f6366f1
+85: 2-7 fa78bfa | 47-53 f6366f1 | 55-60 f6366f1
+86: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
+87: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
+88: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
+89: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-71 f6366f1
+90: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+91: 2-4 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1
+92: 2-4 fa78bfa | 47-55 f6366f1 | 57-60 f6366f1
+93: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-67 f6366f1
+94: 2-5 fa78bfa | 47-55 f6366f1 | 57-65 f6366f1
+95: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-69 f6366f1
+96: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-68 f6366f1
+97: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
+98: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
+99: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+100: 2-5 fa78bfa | 47-49 f62627a
+101: 2-7 fa78bfa | 47-49 f62627a
+102: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+103: 2-6 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-66 f6366f1
+104: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+105: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-73 f6366f1
+106: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-68 f6366f1
+107: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-70 f6366f1
+108: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+109: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1
+110: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-65 f6366f1
+111: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+112: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1
+113: 2-5 fa78bfa | 47-49 f62627a
+114: 2-5 fa78bfa | 47-49 f62627a
+115: 2-5 fa78bfa | 47-49 f62627a
+116: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-71 f6366f1
+117: 2-5 fa78bfa | 47-49 f62627a
+118: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1
+119: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1 | 69-75 f6366f1
+120: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
+121: 2-7 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-68 f6366f1
+122: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+123: 2-6 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+124: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-69 f6366f1
+125: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
+126: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+127: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-66 f6366f1
+128: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+129: 2-5 fa78bfa | 47-49 f62627a
+130: 2-5 fa78bfa | 47-49 f62627a
+131: 2-4 fa78bfa | 47-49 f62627a
+132: 2-5 fa78bfa | 47-49 f62627a
+133: 2-5 fa78bfa | 47-49 f62627a
+134: 2-4 fa78bfa | 47-49 f62627a
+135: 2-5 fa78bfa | 47-49 f62627a
+136: 2-5 fa78bfa | 47-49 f62627a
+137: 2-5 fa78bfa | 47-49 f62627a
+138: 2-5 fa78bfa | 47-49 f62627a
+139: 2-5 fa78bfa | 47-49 f62627a
+140: 2-5 fa78bfa | 47-49 f62627a
+141: 2-5 fa78bfa | 47-49 f62627a
+142: 2-5 fa78bfa | 47-49 f62627a
+143: 2-5 fa78bfa | 47-49 f62627a
+144: 2-5 fa78bfa | 47-49 f62627a
+145: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-73 f6366f1
+146: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+147: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
+148: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+149: 2-7 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+150: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
+151: 2-6 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+152: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-76 f6366f1
+154: 2-45 f8b8b98
+155: 2-46 f8b8b98"
 `;
 
 exports[`screen: 'api list' > en 80 plain 1`] = `
@@ -1400,6 +1645,32 @@ exports[`screen: 'api list' > en 80 plain 1`] = `
   GET      /customer/marketplace/substrate-…   partner marketplace invoices
   GET      /customer/marketplace/summary       partner marketplace summary
   GET      /customer/me                        whoami
+  GET      /customer/me/ai/keys                ai keys list
+  POST     /customer/me/ai/keys                ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}         ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}         ai keys update
+  GET      /customer/me/ai/limits              ai limits
+  PUT      /customer/me/ai/limits              ai limits set
+  GET      /customer/me/ai/models              ai models
+  GET      /customer/me/ai/notices             api
+  GET      /customer/me/ai/usage               ai usage
+  GET      /customer/me/gpu/catalog            gpu catalog
+  GET      /customer/me/gpu/instances          gpu list
+  POST     /customer/me/gpu/instances          gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}   gpu delete
+  GET      /customer/me/gpu/instances/{uuid}   gpu show
+  POST     /customer/me/gpu/instances/{uuid…   gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   gpu reboot
+  POST     /customer/me/gpu/instances/{uuid…   gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/ssh-keys           gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys           gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}    gpu ssh-keys remove
   GET      /customer/me/migration-destinati…   destinations list
   GET      /customer/me/migrations             migrations list
   POST     /customer/me/migrations             migrate
@@ -1411,6 +1682,8 @@ exports[`screen: 'api list' > en 80 plain 1`] = `
   POST     /customer/me/migrations/{uuid}/d…   migrations review
   POST     /customer/me/migrations/{uuid}/r…   migrations retry
   POST     /customer/me/migrations/{uuid}/u…   migrate
+  GET      /customer/me/wallet                 balance
+  GET      /customer/me/wallet/entries         balance entries
   GET      /customer/migrations                partner migrations list
   POST     /customer/migrations                api
   GET      /customer/migrations/{requestUui…   partner migrations show
@@ -1455,6 +1728,27 @@ exports[`screen: 'api list' > en 80 plain 1`] = `
   POST     /customer/provisions/{uuid}/word…   wordpress update theme
   GET      /customer/provisions/domains/ava…   domains check
   POST     /customer/provisions/simple         partner servers create
+  GET      /customer/usage/accounts            partner usage list
+  POST     /customer/usage/accounts            api
+  DELETE   /customer/usage/accounts/{usageA…   api
+  GET      /customer/usage/accounts/{usageA…   partner usage show
+  PATCH    /customer/usage/accounts/{usageA…   partner usage limits
+  GET      /customer/usage/accounts/{usageA…   partner usage keys
+  POST     /customer/usage/accounts/{usageA…   partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageA…   partner usage machines
+  POST     /customer/usage/accounts/{usageA…   partner usage reactivate
+  POST     /customer/usage/accounts/{usageA…   partner usage open
+  POST     /customer/usage/accounts/{usageA…   partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/…   partner usage spend
+  GET      /customer/usage/accounts/by-exte…   partner usage find
+  GET      /customer/usage/catalog             partner usage catalog
+  POST     /customer/usage/ceilings            api
+  POST     /customer/usage/identity-link-in…   api
+  POST     /customer/usage/identity-link-in…   api
+  GET      /customer/usage/settlements         partner usage settlements
+  POST     /customer/usage/settlements/conf…   api
+  GET      /customer/usage/wallet              partner usage balance
+  GET      /customer/usage/wallet/entries      partner usage balance entries
   POST     /customer/vibe/accounts             partner vibe create
   DELETE   /customer/vibe/accounts/{account…   partner vibe terminate
   GET      /customer/vibe/accounts/{account…   partner vibe show
@@ -1489,7 +1783,7 @@ exports[`screen: 'api list' > en 80 plain 1`] = `
   PATCH    /customer/webhook-endpoints/{id}    partner webhooks update
   POST     /customer/webhook-endpoints/{id}…   partner webhooks rotate-secret
 
-  101 routes · 75 with a command of their own
+  150 routes · 113 with a command of their own
   Any route answers with "bladecp api <route>"."
 `;
 
@@ -1510,6 +1804,32 @@ exports[`screen: 'api list' > en 120 color 1`] = `
   GET      /customer/marketplace/substrate-invoices                                partner marketplace invoices
   GET      /customer/marketplace/summary                                           partner marketplace summary
   GET      /customer/me                                                            whoami
+  GET      /customer/me/ai/keys                                                    ai keys list
+  POST     /customer/me/ai/keys                                                    ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}                                             ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}                                             ai keys update
+  GET      /customer/me/ai/limits                                                  ai limits
+  PUT      /customer/me/ai/limits                                                  ai limits set
+  GET      /customer/me/ai/models                                                  ai models
+  GET      /customer/me/ai/notices                                                 api
+  GET      /customer/me/ai/usage                                                   ai usage
+  GET      /customer/me/gpu/catalog                                                gpu catalog
+  GET      /customer/me/gpu/instances                                              gpu list
+  POST     /customer/me/gpu/instances                                              gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}                                       gpu delete
+  GET      /customer/me/gpu/instances/{uuid}                                       gpu show
+  POST     /customer/me/gpu/instances/{uuid}/hibernate                             gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid}/history                               api
+  POST     /customer/me/gpu/instances/{uuid}/reboot                                gpu reboot
+  POST     /customer/me/gpu/instances/{uuid}/restore                               gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  POST     /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  GET      /customer/me/gpu/instances/{uuid}/sessions                              gpu show
+  GET      /customer/me/gpu/instances/{uuid}/spend                                 gpu show
+  GET      /customer/me/gpu/instances/{uuid}/usage                                 api
+  GET      /customer/me/gpu/ssh-keys                                               gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys                                               gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}                                        gpu ssh-keys remove
   GET      /customer/me/migration-destinations                                     destinations list
   GET      /customer/me/migrations                                                 migrations list
   POST     /customer/me/migrations                                                 migrate
@@ -1521,6 +1841,8 @@ exports[`screen: 'api list' > en 120 color 1`] = `
   POST     /customer/me/migrations/{uuid}/discovery-review                         migrations review
   POST     /customer/me/migrations/{uuid}/retry                                    migrations retry
   POST     /customer/me/migrations/{uuid}/upload-url                               migrate
+  GET      /customer/me/wallet                                                     balance
+  GET      /customer/me/wallet/entries                                             balance entries
   GET      /customer/migrations                                                    partner migrations list
   POST     /customer/migrations                                                    api
   GET      /customer/migrations/{requestUuid}                                      partner migrations show
@@ -1565,6 +1887,27 @@ exports[`screen: 'api list' > en 120 color 1`] = `
   POST     /customer/provisions/{uuid}/wordpress/themes/{slug}/update              wordpress update theme
   GET      /customer/provisions/domains/availability                               domains check
   POST     /customer/provisions/simple                                             partner servers create
+  GET      /customer/usage/accounts                                                partner usage list
+  POST     /customer/usage/accounts                                                api
+  DELETE   /customer/usage/accounts/{usageAccountUuid}                             api
+  GET      /customer/usage/accounts/{usageAccountUuid}                             partner usage show
+  PATCH    /customer/usage/accounts/{usageAccountUuid}                             partner usage limits
+  GET      /customer/usage/accounts/{usageAccountUuid}/ai/keys                     partner usage keys
+  POST     /customer/usage/accounts/{usageAccountUuid}/gpu/hibernate-all           partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageAccountUuid}/gpu/instances               partner usage machines
+  POST     /customer/usage/accounts/{usageAccountUuid}/reactivate                  partner usage reactivate
+  POST     /customer/usage/accounts/{usageAccountUuid}/sso-link                    partner usage open
+  POST     /customer/usage/accounts/{usageAccountUuid}/suspend                     partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/usage                                   partner usage spend
+  GET      /customer/usage/accounts/by-external-service/{externalServiceId}        partner usage find
+  GET      /customer/usage/catalog                                                 partner usage catalog
+  POST     /customer/usage/ceilings                                                api
+  POST     /customer/usage/identity-link-intents                                   api
+  POST     /customer/usage/identity-link-intents/{intentId}/exchange               api
+  GET      /customer/usage/settlements                                             partner usage settlements
+  POST     /customer/usage/settlements/confirm                                     api
+  GET      /customer/usage/wallet                                                  partner usage balance
+  GET      /customer/usage/wallet/entries                                          partner usage balance entries
   POST     /customer/vibe/accounts                                                 partner vibe create
   DELETE   /customer/vibe/accounts/{accountId}                                     partner vibe terminate
   GET      /customer/vibe/accounts/{accountId}                                     partner vibe show
@@ -1599,7 +1942,7 @@ exports[`screen: 'api list' > en 120 color 1`] = `
   PATCH    /customer/webhook-endpoints/{id}                                        partner webhooks update
   POST     /customer/webhook-endpoints/{id}/rotate-secret                          partner webhooks rotate-secret
 
-  101 routes · 75 with a command of their own
+  150 routes · 113 with a command of their own
   Any route answers with "bladecp api <route>".
 
 --- styles ---
@@ -1618,96 +1961,145 @@ exports[`screen: 'api list' > en 120 color 1`] = `
 13: 2-4 fa78bfa | 83-89 f6366f1 | 91-101 f6366f1 | 103-110 f6366f1
 14: 2-4 fa78bfa | 83-89 f6366f1 | 91-101 f6366f1 | 103-109 f6366f1
 15: 2-4 fa78bfa | 83-88 f6366f1
-16: 2-4 fa78bfa | 83-94 f6366f1 | 96-99 f6366f1
-17: 2-4 fa78bfa | 83-92 f6366f1 | 94-97 f6366f1
-18: 2-5 fa78bfa | 83-89 f6366f1
-19: 2-4 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
-20: 2-5 fa78bfa | 83-92 f6366f1 | 94-100 f6366f1
-21: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
-22: 2-5 fa78bfa | 83-89 f6366f1
-23: 2-5 fa78bfa | 83-89 f6366f1
-24: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
-25: 2-5 fa78bfa | 83-92 f6366f1 | 94-98 f6366f1
-26: 2-5 fa78bfa | 83-89 f6366f1
-27: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
-28: 2-5 fa78bfa | 83-85 f62627a
-29: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
-30: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-108 f6366f1
-31: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-113 f6366f1
-32: 2-5 fa78bfa | 83-85 f62627a
-33: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
-34: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-110 f6366f1
+16: 2-4 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-94 f6366f1
+17: 2-5 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-96 f6366f1
+18: 2-7 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-96 f6366f1
+19: 2-6 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-96 f6366f1
+20: 2-4 fa78bfa | 83-84 f6366f1 | 86-91 f6366f1
+21: 2-4 fa78bfa | 83-84 f6366f1 | 86-91 f6366f1 | 93-95 f6366f1
+22: 2-4 fa78bfa | 83-84 f6366f1 | 86-91 f6366f1
+23: 2-4 fa78bfa | 83-85 f62627a
+24: 2-4 fa78bfa | 83-84 f6366f1 | 86-90 f6366f1
+25: 2-4 fa78bfa | 83-85 f6366f1 | 87-93 f6366f1
+26: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+27: 2-5 fa78bfa | 83-85 f6366f1 | 87-92 f6366f1
+28: 2-7 fa78bfa | 83-85 f6366f1 | 87-92 f6366f1
+29: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+30: 2-5 fa78bfa | 83-85 f6366f1 | 87-95 f6366f1
+31: 2-4 fa78bfa | 83-85 f62627a
+32: 2-5 fa78bfa | 83-85 f6366f1 | 87-92 f6366f1
+33: 2-5 fa78bfa | 83-85 f6366f1 | 87-93 f6366f1
+34: 2-7 fa78bfa | 83-85 f62627a
 35: 2-5 fa78bfa | 83-85 f62627a
-36: 2-5 fa78bfa | 83-85 f62627a
-37: 2-5 fa78bfa | 83-85 f62627a
-38: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
-39: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-106 f6366f1
-40: 2-5 fa78bfa | 83-85 f62627a
-41: 2-5 fa78bfa | 83-85 f62627a
-42: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-114 f6366f1
-43: 2-5 fa78bfa | 83-85 f62627a
-44: 2-4 fa78bfa | 83-89 f6366f1 | 91-99 f6366f1
-45: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
-46: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
-47: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
-48: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-49: 2-5 fa78bfa | 83-85 f62627a
-50: 2-7 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
-51: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-52: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
-53: 2-5 fa78bfa | 83-86 f6366f1 | 88-94 f6366f1
-54: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
-55: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-56: 2-5 fa78bfa | 83-89 f6366f1 | 91-93 f6366f1
-57: 2-7 fa78bfa | 83-89 f6366f1 | 91-96 f6366f1
-58: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
-59: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
-60: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
-61: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-107 f6366f1
-62: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-63: 2-4 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1
-64: 2-4 fa78bfa | 83-91 f6366f1 | 93-96 f6366f1
-65: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-103 f6366f1
-66: 2-5 fa78bfa | 83-91 f6366f1 | 93-101 f6366f1
-67: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-105 f6366f1
-68: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-104 f6366f1
-69: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
-70: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
-71: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
-72: 2-7 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-104 f6366f1
-73: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-74: 2-6 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-75: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-105 f6366f1
-76: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
-77: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-78: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-102 f6366f1
-79: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-80: 2-5 fa78bfa | 83-85 f62627a
-81: 2-5 fa78bfa | 83-85 f62627a
-82: 2-4 fa78bfa | 83-85 f62627a
-83: 2-5 fa78bfa | 83-85 f62627a
-84: 2-5 fa78bfa | 83-85 f62627a
-85: 2-4 fa78bfa | 83-85 f62627a
-86: 2-5 fa78bfa | 83-85 f62627a
-87: 2-5 fa78bfa | 83-85 f62627a
-88: 2-5 fa78bfa | 83-85 f62627a
-89: 2-5 fa78bfa | 83-85 f62627a
-90: 2-5 fa78bfa | 83-85 f62627a
-91: 2-5 fa78bfa | 83-85 f62627a
-92: 2-5 fa78bfa | 83-85 f62627a
-93: 2-5 fa78bfa | 83-85 f62627a
-94: 2-5 fa78bfa | 83-85 f62627a
-95: 2-5 fa78bfa | 83-85 f62627a
-96: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-109 f6366f1
-97: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-98: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
-99: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-100: 2-7 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-101: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
-102: 2-6 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-103: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-112 f6366f1
-105: 2-44 f8b8b98
-106: 2-46 f8b8b98"
+36: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+37: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+38: 2-4 fa78bfa | 83-85 f62627a
+39: 2-4 fa78bfa | 83-85 f6366f1 | 87-94 f6366f1 | 96-99 f6366f1
+40: 2-5 fa78bfa | 83-85 f6366f1 | 87-94 f6366f1 | 96-98 f6366f1
+41: 2-7 fa78bfa | 83-85 f6366f1 | 87-94 f6366f1 | 96-101 f6366f1
+42: 2-4 fa78bfa | 83-94 f6366f1 | 96-99 f6366f1
+43: 2-4 fa78bfa | 83-92 f6366f1 | 94-97 f6366f1
+44: 2-5 fa78bfa | 83-89 f6366f1
+45: 2-4 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
+46: 2-5 fa78bfa | 83-92 f6366f1 | 94-100 f6366f1
+47: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
+48: 2-5 fa78bfa | 83-89 f6366f1
+49: 2-5 fa78bfa | 83-89 f6366f1
+50: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
+51: 2-5 fa78bfa | 83-92 f6366f1 | 94-98 f6366f1
+52: 2-5 fa78bfa | 83-89 f6366f1
+53: 2-4 fa78bfa | 83-89 f6366f1
+54: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
+55: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
+56: 2-5 fa78bfa | 83-85 f62627a
+57: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
+58: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-108 f6366f1
+59: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-113 f6366f1
+60: 2-5 fa78bfa | 83-85 f62627a
+61: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
+62: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-110 f6366f1
+63: 2-5 fa78bfa | 83-85 f62627a
+64: 2-5 fa78bfa | 83-85 f62627a
+65: 2-5 fa78bfa | 83-85 f62627a
+66: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
+67: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-106 f6366f1
+68: 2-5 fa78bfa | 83-85 f62627a
+69: 2-5 fa78bfa | 83-85 f62627a
+70: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-114 f6366f1
+71: 2-5 fa78bfa | 83-85 f62627a
+72: 2-4 fa78bfa | 83-89 f6366f1 | 91-99 f6366f1
+73: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
+74: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
+75: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
+76: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+77: 2-5 fa78bfa | 83-85 f62627a
+78: 2-7 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
+79: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+80: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
+81: 2-5 fa78bfa | 83-86 f6366f1 | 88-94 f6366f1
+82: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
+83: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+84: 2-5 fa78bfa | 83-89 f6366f1 | 91-93 f6366f1
+85: 2-7 fa78bfa | 83-89 f6366f1 | 91-96 f6366f1
+86: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
+87: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
+88: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
+89: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-107 f6366f1
+90: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+91: 2-4 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1
+92: 2-4 fa78bfa | 83-91 f6366f1 | 93-96 f6366f1
+93: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-103 f6366f1
+94: 2-5 fa78bfa | 83-91 f6366f1 | 93-101 f6366f1
+95: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-105 f6366f1
+96: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-104 f6366f1
+97: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
+98: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
+99: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+100: 2-5 fa78bfa | 83-85 f62627a
+101: 2-7 fa78bfa | 83-85 f62627a
+102: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+103: 2-6 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-102 f6366f1
+104: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+105: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-109 f6366f1
+106: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-104 f6366f1
+107: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-106 f6366f1
+108: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+109: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1
+110: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-101 f6366f1
+111: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+112: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1
+113: 2-5 fa78bfa | 83-85 f62627a
+114: 2-5 fa78bfa | 83-85 f62627a
+115: 2-5 fa78bfa | 83-85 f62627a
+116: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-107 f6366f1
+117: 2-5 fa78bfa | 83-85 f62627a
+118: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1
+119: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1 | 105-111 f6366f1
+120: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
+121: 2-7 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-104 f6366f1
+122: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+123: 2-6 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+124: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-105 f6366f1
+125: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
+126: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+127: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-102 f6366f1
+128: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+129: 2-5 fa78bfa | 83-85 f62627a
+130: 2-5 fa78bfa | 83-85 f62627a
+131: 2-4 fa78bfa | 83-85 f62627a
+132: 2-5 fa78bfa | 83-85 f62627a
+133: 2-5 fa78bfa | 83-85 f62627a
+134: 2-4 fa78bfa | 83-85 f62627a
+135: 2-5 fa78bfa | 83-85 f62627a
+136: 2-5 fa78bfa | 83-85 f62627a
+137: 2-5 fa78bfa | 83-85 f62627a
+138: 2-5 fa78bfa | 83-85 f62627a
+139: 2-5 fa78bfa | 83-85 f62627a
+140: 2-5 fa78bfa | 83-85 f62627a
+141: 2-5 fa78bfa | 83-85 f62627a
+142: 2-5 fa78bfa | 83-85 f62627a
+143: 2-5 fa78bfa | 83-85 f62627a
+144: 2-5 fa78bfa | 83-85 f62627a
+145: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-109 f6366f1
+146: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+147: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
+148: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+149: 2-7 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+150: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
+151: 2-6 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+152: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-112 f6366f1
+154: 2-45 f8b8b98
+155: 2-46 f8b8b98"
 `;
 
 exports[`screen: 'api list' > en 120 plain 1`] = `
@@ -1727,6 +2119,32 @@ exports[`screen: 'api list' > en 120 plain 1`] = `
   GET      /customer/marketplace/substrate-invoices                                partner marketplace invoices
   GET      /customer/marketplace/summary                                           partner marketplace summary
   GET      /customer/me                                                            whoami
+  GET      /customer/me/ai/keys                                                    ai keys list
+  POST     /customer/me/ai/keys                                                    ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}                                             ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}                                             ai keys update
+  GET      /customer/me/ai/limits                                                  ai limits
+  PUT      /customer/me/ai/limits                                                  ai limits set
+  GET      /customer/me/ai/models                                                  ai models
+  GET      /customer/me/ai/notices                                                 api
+  GET      /customer/me/ai/usage                                                   ai usage
+  GET      /customer/me/gpu/catalog                                                gpu catalog
+  GET      /customer/me/gpu/instances                                              gpu list
+  POST     /customer/me/gpu/instances                                              gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}                                       gpu delete
+  GET      /customer/me/gpu/instances/{uuid}                                       gpu show
+  POST     /customer/me/gpu/instances/{uuid}/hibernate                             gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid}/history                               api
+  POST     /customer/me/gpu/instances/{uuid}/reboot                                gpu reboot
+  POST     /customer/me/gpu/instances/{uuid}/restore                               gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  POST     /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  GET      /customer/me/gpu/instances/{uuid}/sessions                              gpu show
+  GET      /customer/me/gpu/instances/{uuid}/spend                                 gpu show
+  GET      /customer/me/gpu/instances/{uuid}/usage                                 api
+  GET      /customer/me/gpu/ssh-keys                                               gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys                                               gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}                                        gpu ssh-keys remove
   GET      /customer/me/migration-destinations                                     destinations list
   GET      /customer/me/migrations                                                 migrations list
   POST     /customer/me/migrations                                                 migrate
@@ -1738,6 +2156,8 @@ exports[`screen: 'api list' > en 120 plain 1`] = `
   POST     /customer/me/migrations/{uuid}/discovery-review                         migrations review
   POST     /customer/me/migrations/{uuid}/retry                                    migrations retry
   POST     /customer/me/migrations/{uuid}/upload-url                               migrate
+  GET      /customer/me/wallet                                                     balance
+  GET      /customer/me/wallet/entries                                             balance entries
   GET      /customer/migrations                                                    partner migrations list
   POST     /customer/migrations                                                    api
   GET      /customer/migrations/{requestUuid}                                      partner migrations show
@@ -1782,6 +2202,27 @@ exports[`screen: 'api list' > en 120 plain 1`] = `
   POST     /customer/provisions/{uuid}/wordpress/themes/{slug}/update              wordpress update theme
   GET      /customer/provisions/domains/availability                               domains check
   POST     /customer/provisions/simple                                             partner servers create
+  GET      /customer/usage/accounts                                                partner usage list
+  POST     /customer/usage/accounts                                                api
+  DELETE   /customer/usage/accounts/{usageAccountUuid}                             api
+  GET      /customer/usage/accounts/{usageAccountUuid}                             partner usage show
+  PATCH    /customer/usage/accounts/{usageAccountUuid}                             partner usage limits
+  GET      /customer/usage/accounts/{usageAccountUuid}/ai/keys                     partner usage keys
+  POST     /customer/usage/accounts/{usageAccountUuid}/gpu/hibernate-all           partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageAccountUuid}/gpu/instances               partner usage machines
+  POST     /customer/usage/accounts/{usageAccountUuid}/reactivate                  partner usage reactivate
+  POST     /customer/usage/accounts/{usageAccountUuid}/sso-link                    partner usage open
+  POST     /customer/usage/accounts/{usageAccountUuid}/suspend                     partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/usage                                   partner usage spend
+  GET      /customer/usage/accounts/by-external-service/{externalServiceId}        partner usage find
+  GET      /customer/usage/catalog                                                 partner usage catalog
+  POST     /customer/usage/ceilings                                                api
+  POST     /customer/usage/identity-link-intents                                   api
+  POST     /customer/usage/identity-link-intents/{intentId}/exchange               api
+  GET      /customer/usage/settlements                                             partner usage settlements
+  POST     /customer/usage/settlements/confirm                                     api
+  GET      /customer/usage/wallet                                                  partner usage balance
+  GET      /customer/usage/wallet/entries                                          partner usage balance entries
   POST     /customer/vibe/accounts                                                 partner vibe create
   DELETE   /customer/vibe/accounts/{accountId}                                     partner vibe terminate
   GET      /customer/vibe/accounts/{accountId}                                     partner vibe show
@@ -1816,7 +2257,7 @@ exports[`screen: 'api list' > en 120 plain 1`] = `
   PATCH    /customer/webhook-endpoints/{id}                                        partner webhooks update
   POST     /customer/webhook-endpoints/{id}/rotate-secret                          partner webhooks rotate-secret
 
-  101 routes · 75 with a command of their own
+  150 routes · 113 with a command of their own
   Any route answers with "bladecp api <route>"."
 `;
 
@@ -1838,6 +2279,32 @@ exports[`screen: 'api list' > es 40 color 1`] = `
   GET
   GET
   GET
+  POST
+  DELETE
+  PATCH
+  GET
+  PUT
+  GET
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
+  POST
+  GET
+  POST
+  POST
+  DELETE
+  POST
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
   GET
   POST
   GET
@@ -1848,6 +2315,8 @@ exports[`screen: 'api list' > es 40 color 1`] = `
   POST
   POST
   POST
+  GET
+  GET
   GET
   POST
   GET
@@ -1892,6 +2361,27 @@ exports[`screen: 'api list' > es 40 color 1`] = `
   POST
   GET
   POST
+  GET
+  POST
+  DELETE
+  GET
+  PATCH
+  GET
+  POST
+  GET
+  POST
+  POST
+  POST
+  GET
+  GET
+  GET
+  POST
+  POST
+  POST
+  GET
+  POST
+  GET
+  GET
   POST
   DELETE
   GET
@@ -1926,7 +2416,7 @@ exports[`screen: 'api list' > es 40 color 1`] = `
   PATCH
   POST
 
-  101 rutas · 75 con comando propio
+  150 rutas · 113 con comando propio
   Cualquier ruta responde con
   "bladecp api <ruta>".
 
@@ -1947,96 +2437,145 @@ exports[`screen: 'api list' > es 40 color 1`] = `
 14: 2-4 fa78bfa
 15: 2-4 fa78bfa
 16: 2-4 fa78bfa
-17: 2-4 fa78bfa
-18: 2-5 fa78bfa
-19: 2-4 fa78bfa
-20: 2-5 fa78bfa
-21: 2-5 fa78bfa
-22: 2-5 fa78bfa
-23: 2-5 fa78bfa
-24: 2-5 fa78bfa
-25: 2-5 fa78bfa
-26: 2-5 fa78bfa
-27: 2-4 fa78bfa
-28: 2-5 fa78bfa
+17: 2-5 fa78bfa
+18: 2-7 fa78bfa
+19: 2-6 fa78bfa
+20: 2-4 fa78bfa
+21: 2-4 fa78bfa
+22: 2-4 fa78bfa
+23: 2-4 fa78bfa
+24: 2-4 fa78bfa
+25: 2-4 fa78bfa
+26: 2-4 fa78bfa
+27: 2-5 fa78bfa
+28: 2-7 fa78bfa
 29: 2-4 fa78bfa
 30: 2-5 fa78bfa
-31: 2-5 fa78bfa
+31: 2-4 fa78bfa
 32: 2-5 fa78bfa
 33: 2-5 fa78bfa
-34: 2-5 fa78bfa
+34: 2-7 fa78bfa
 35: 2-5 fa78bfa
-36: 2-5 fa78bfa
-37: 2-5 fa78bfa
-38: 2-5 fa78bfa
-39: 2-5 fa78bfa
+36: 2-4 fa78bfa
+37: 2-4 fa78bfa
+38: 2-4 fa78bfa
+39: 2-4 fa78bfa
 40: 2-5 fa78bfa
-41: 2-5 fa78bfa
+41: 2-7 fa78bfa
 42: 2-4 fa78bfa
-43: 2-5 fa78bfa
-44: 2-4 fa78bfa
+43: 2-4 fa78bfa
+44: 2-5 fa78bfa
 45: 2-4 fa78bfa
-46: 2-4 fa78bfa
-47: 2-4 fa78bfa
-48: 2-4 fa78bfa
+46: 2-5 fa78bfa
+47: 2-5 fa78bfa
+48: 2-5 fa78bfa
 49: 2-5 fa78bfa
-50: 2-7 fa78bfa
-51: 2-4 fa78bfa
-52: 2-6 fa78bfa
-53: 2-5 fa78bfa
-54: 2-5 fa78bfa
+50: 2-5 fa78bfa
+51: 2-5 fa78bfa
+52: 2-5 fa78bfa
+53: 2-4 fa78bfa
+54: 2-4 fa78bfa
 55: 2-4 fa78bfa
 56: 2-5 fa78bfa
-57: 2-7 fa78bfa
-58: 2-6 fa78bfa
+57: 2-4 fa78bfa
+58: 2-5 fa78bfa
 59: 2-5 fa78bfa
 60: 2-5 fa78bfa
 61: 2-5 fa78bfa
-62: 2-4 fa78bfa
-63: 2-4 fa78bfa
-64: 2-4 fa78bfa
+62: 2-5 fa78bfa
+63: 2-5 fa78bfa
+64: 2-5 fa78bfa
 65: 2-5 fa78bfa
 66: 2-5 fa78bfa
 67: 2-5 fa78bfa
 68: 2-5 fa78bfa
-69: 2-4 fa78bfa
-70: 2-5 fa78bfa
+69: 2-5 fa78bfa
+70: 2-4 fa78bfa
 71: 2-5 fa78bfa
-72: 2-7 fa78bfa
+72: 2-4 fa78bfa
 73: 2-4 fa78bfa
-74: 2-6 fa78bfa
-75: 2-5 fa78bfa
-76: 2-5 fa78bfa
+74: 2-4 fa78bfa
+75: 2-4 fa78bfa
+76: 2-4 fa78bfa
 77: 2-5 fa78bfa
-78: 2-5 fa78bfa
+78: 2-7 fa78bfa
 79: 2-4 fa78bfa
-80: 2-5 fa78bfa
+80: 2-6 fa78bfa
 81: 2-5 fa78bfa
-82: 2-4 fa78bfa
-83: 2-5 fa78bfa
+82: 2-5 fa78bfa
+83: 2-4 fa78bfa
 84: 2-5 fa78bfa
-85: 2-4 fa78bfa
-86: 2-5 fa78bfa
+85: 2-7 fa78bfa
+86: 2-6 fa78bfa
 87: 2-5 fa78bfa
 88: 2-5 fa78bfa
 89: 2-5 fa78bfa
-90: 2-5 fa78bfa
-91: 2-5 fa78bfa
-92: 2-5 fa78bfa
+90: 2-4 fa78bfa
+91: 2-4 fa78bfa
+92: 2-4 fa78bfa
 93: 2-5 fa78bfa
 94: 2-5 fa78bfa
 95: 2-5 fa78bfa
-96: 2-4 fa78bfa
-97: 2-5 fa78bfa
-98: 2-4 fa78bfa
-99: 2-5 fa78bfa
-100: 2-7 fa78bfa
-101: 2-4 fa78bfa
-102: 2-6 fa78bfa
-103: 2-5 fa78bfa
-105: 2-34 f8b8b98
-106: 2-28 f8b8b98
-107: 2-22 f8b8b98"
+96: 2-5 fa78bfa
+97: 2-4 fa78bfa
+98: 2-5 fa78bfa
+99: 2-4 fa78bfa
+100: 2-5 fa78bfa
+101: 2-7 fa78bfa
+102: 2-4 fa78bfa
+103: 2-6 fa78bfa
+104: 2-4 fa78bfa
+105: 2-5 fa78bfa
+106: 2-4 fa78bfa
+107: 2-5 fa78bfa
+108: 2-5 fa78bfa
+109: 2-5 fa78bfa
+110: 2-4 fa78bfa
+111: 2-4 fa78bfa
+112: 2-4 fa78bfa
+113: 2-5 fa78bfa
+114: 2-5 fa78bfa
+115: 2-5 fa78bfa
+116: 2-4 fa78bfa
+117: 2-5 fa78bfa
+118: 2-4 fa78bfa
+119: 2-4 fa78bfa
+120: 2-5 fa78bfa
+121: 2-7 fa78bfa
+122: 2-4 fa78bfa
+123: 2-6 fa78bfa
+124: 2-5 fa78bfa
+125: 2-5 fa78bfa
+126: 2-5 fa78bfa
+127: 2-5 fa78bfa
+128: 2-4 fa78bfa
+129: 2-5 fa78bfa
+130: 2-5 fa78bfa
+131: 2-4 fa78bfa
+132: 2-5 fa78bfa
+133: 2-5 fa78bfa
+134: 2-4 fa78bfa
+135: 2-5 fa78bfa
+136: 2-5 fa78bfa
+137: 2-5 fa78bfa
+138: 2-5 fa78bfa
+139: 2-5 fa78bfa
+140: 2-5 fa78bfa
+141: 2-5 fa78bfa
+142: 2-5 fa78bfa
+143: 2-5 fa78bfa
+144: 2-5 fa78bfa
+145: 2-4 fa78bfa
+146: 2-5 fa78bfa
+147: 2-4 fa78bfa
+148: 2-5 fa78bfa
+149: 2-7 fa78bfa
+150: 2-4 fa78bfa
+151: 2-6 fa78bfa
+152: 2-5 fa78bfa
+154: 2-35 f8b8b98
+155: 2-28 f8b8b98
+156: 2-22 f8b8b98"
 `;
 
 exports[`screen: 'api list' > es 40 plain 1`] = `
@@ -2057,6 +2596,32 @@ exports[`screen: 'api list' > es 40 plain 1`] = `
   GET
   GET
   GET
+  POST
+  DELETE
+  PATCH
+  GET
+  PUT
+  GET
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
+  POST
+  GET
+  POST
+  POST
+  DELETE
+  POST
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
   GET
   POST
   GET
@@ -2067,6 +2632,8 @@ exports[`screen: 'api list' > es 40 plain 1`] = `
   POST
   POST
   POST
+  GET
+  GET
   GET
   POST
   GET
@@ -2111,6 +2678,27 @@ exports[`screen: 'api list' > es 40 plain 1`] = `
   POST
   GET
   POST
+  GET
+  POST
+  DELETE
+  GET
+  PATCH
+  GET
+  POST
+  GET
+  POST
+  POST
+  POST
+  GET
+  GET
+  GET
+  POST
+  POST
+  POST
+  GET
+  POST
+  GET
+  GET
   POST
   DELETE
   GET
@@ -2145,7 +2733,7 @@ exports[`screen: 'api list' > es 40 plain 1`] = `
   PATCH
   POST
 
-  101 rutas · 75 con comando propio
+  150 rutas · 113 con comando propio
   Cualquier ruta responde con
   "bladecp api <ruta>"."
 `;
@@ -2167,6 +2755,32 @@ exports[`screen: 'api list' > es 80 color 1`] = `
   GET      /customer/marketplace/substrate-…   partner marketplace invoices
   GET      /customer/marketplace/summary       partner marketplace summary
   GET      /customer/me                        whoami
+  GET      /customer/me/ai/keys                ai keys list
+  POST     /customer/me/ai/keys                ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}         ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}         ai keys update
+  GET      /customer/me/ai/limits              ai limits
+  PUT      /customer/me/ai/limits              ai limits set
+  GET      /customer/me/ai/models              ai models
+  GET      /customer/me/ai/notices             api
+  GET      /customer/me/ai/usage               ai usage
+  GET      /customer/me/gpu/catalog            gpu catalog
+  GET      /customer/me/gpu/instances          gpu list
+  POST     /customer/me/gpu/instances          gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}   gpu delete
+  GET      /customer/me/gpu/instances/{uuid}   gpu show
+  POST     /customer/me/gpu/instances/{uuid…   gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   gpu reboot
+  POST     /customer/me/gpu/instances/{uuid…   gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/ssh-keys           gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys           gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}    gpu ssh-keys remove
   GET      /customer/me/migration-destinati…   destinations list
   GET      /customer/me/migrations             migrations list
   POST     /customer/me/migrations             migrate
@@ -2178,6 +2792,8 @@ exports[`screen: 'api list' > es 80 color 1`] = `
   POST     /customer/me/migrations/{uuid}/d…   migrations review
   POST     /customer/me/migrations/{uuid}/r…   migrations retry
   POST     /customer/me/migrations/{uuid}/u…   migrate
+  GET      /customer/me/wallet                 balance
+  GET      /customer/me/wallet/entries         balance entries
   GET      /customer/migrations                partner migrations list
   POST     /customer/migrations                api
   GET      /customer/migrations/{requestUui…   partner migrations show
@@ -2222,6 +2838,27 @@ exports[`screen: 'api list' > es 80 color 1`] = `
   POST     /customer/provisions/{uuid}/word…   wordpress update theme
   GET      /customer/provisions/domains/ava…   domains check
   POST     /customer/provisions/simple         partner servers create
+  GET      /customer/usage/accounts            partner usage list
+  POST     /customer/usage/accounts            api
+  DELETE   /customer/usage/accounts/{usageA…   api
+  GET      /customer/usage/accounts/{usageA…   partner usage show
+  PATCH    /customer/usage/accounts/{usageA…   partner usage limits
+  GET      /customer/usage/accounts/{usageA…   partner usage keys
+  POST     /customer/usage/accounts/{usageA…   partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageA…   partner usage machines
+  POST     /customer/usage/accounts/{usageA…   partner usage reactivate
+  POST     /customer/usage/accounts/{usageA…   partner usage open
+  POST     /customer/usage/accounts/{usageA…   partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/…   partner usage spend
+  GET      /customer/usage/accounts/by-exte…   partner usage find
+  GET      /customer/usage/catalog             partner usage catalog
+  POST     /customer/usage/ceilings            api
+  POST     /customer/usage/identity-link-in…   api
+  POST     /customer/usage/identity-link-in…   api
+  GET      /customer/usage/settlements         partner usage settlements
+  POST     /customer/usage/settlements/conf…   api
+  GET      /customer/usage/wallet              partner usage balance
+  GET      /customer/usage/wallet/entries      partner usage balance entries
   POST     /customer/vibe/accounts             partner vibe create
   DELETE   /customer/vibe/accounts/{account…   partner vibe terminate
   GET      /customer/vibe/accounts/{account…   partner vibe show
@@ -2256,7 +2893,7 @@ exports[`screen: 'api list' > es 80 color 1`] = `
   PATCH    /customer/webhook-endpoints/{id}    partner webhooks update
   POST     /customer/webhook-endpoints/{id}…   partner webhooks rotate-secret
 
-  101 rutas · 75 con comando propio
+  150 rutas · 113 con comando propio
   Cualquier ruta responde con "bladecp api <ruta>".
 
 --- styles ---
@@ -2275,96 +2912,145 @@ exports[`screen: 'api list' > es 80 color 1`] = `
 13: 2-4 fa78bfa | 47-53 f6366f1 | 55-65 f6366f1 | 67-74 f6366f1
 14: 2-4 fa78bfa | 47-53 f6366f1 | 55-65 f6366f1 | 67-73 f6366f1
 15: 2-4 fa78bfa | 47-52 f6366f1
-16: 2-4 fa78bfa | 47-58 f6366f1 | 60-63 f6366f1
-17: 2-4 fa78bfa | 47-56 f6366f1 | 58-61 f6366f1
-18: 2-5 fa78bfa | 47-53 f6366f1
-19: 2-4 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
-20: 2-5 fa78bfa | 47-56 f6366f1 | 58-64 f6366f1
-21: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
-22: 2-5 fa78bfa | 47-53 f6366f1
-23: 2-5 fa78bfa | 47-53 f6366f1
-24: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
-25: 2-5 fa78bfa | 47-56 f6366f1 | 58-62 f6366f1
-26: 2-5 fa78bfa | 47-53 f6366f1
-27: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
-28: 2-5 fa78bfa | 47-49 f62627a
-29: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
-30: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-72 f6366f1
-31: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-77 f6366f1
-32: 2-5 fa78bfa | 47-49 f62627a
-33: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
-34: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-74 f6366f1
+16: 2-4 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-58 f6366f1
+17: 2-5 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-60 f6366f1
+18: 2-7 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-60 f6366f1
+19: 2-6 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-60 f6366f1
+20: 2-4 fa78bfa | 47-48 f6366f1 | 50-55 f6366f1
+21: 2-4 fa78bfa | 47-48 f6366f1 | 50-55 f6366f1 | 57-59 f6366f1
+22: 2-4 fa78bfa | 47-48 f6366f1 | 50-55 f6366f1
+23: 2-4 fa78bfa | 47-49 f62627a
+24: 2-4 fa78bfa | 47-48 f6366f1 | 50-54 f6366f1
+25: 2-4 fa78bfa | 47-49 f6366f1 | 51-57 f6366f1
+26: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+27: 2-5 fa78bfa | 47-49 f6366f1 | 51-56 f6366f1
+28: 2-7 fa78bfa | 47-49 f6366f1 | 51-56 f6366f1
+29: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+30: 2-5 fa78bfa | 47-49 f6366f1 | 51-59 f6366f1
+31: 2-4 fa78bfa | 47-49 f62627a
+32: 2-5 fa78bfa | 47-49 f6366f1 | 51-56 f6366f1
+33: 2-5 fa78bfa | 47-49 f6366f1 | 51-57 f6366f1
+34: 2-7 fa78bfa | 47-49 f62627a
 35: 2-5 fa78bfa | 47-49 f62627a
-36: 2-5 fa78bfa | 47-49 f62627a
-37: 2-5 fa78bfa | 47-49 f62627a
-38: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
-39: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-70 f6366f1
-40: 2-5 fa78bfa | 47-49 f62627a
-41: 2-5 fa78bfa | 47-49 f62627a
-42: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-78 f6366f1
-43: 2-5 fa78bfa | 47-49 f62627a
-44: 2-4 fa78bfa | 47-53 f6366f1 | 55-63 f6366f1
-45: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
-46: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
-47: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
-48: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-49: 2-5 fa78bfa | 47-49 f62627a
-50: 2-7 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
-51: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-52: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
-53: 2-5 fa78bfa | 47-50 f6366f1 | 52-58 f6366f1
-54: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
-55: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-56: 2-5 fa78bfa | 47-53 f6366f1 | 55-57 f6366f1
-57: 2-7 fa78bfa | 47-53 f6366f1 | 55-60 f6366f1
-58: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
-59: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
-60: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
-61: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-71 f6366f1
-62: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-63: 2-4 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1
-64: 2-4 fa78bfa | 47-55 f6366f1 | 57-60 f6366f1
-65: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-67 f6366f1
-66: 2-5 fa78bfa | 47-55 f6366f1 | 57-65 f6366f1
-67: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-69 f6366f1
-68: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-68 f6366f1
-69: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
-70: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
-71: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
-72: 2-7 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-68 f6366f1
-73: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-74: 2-6 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-75: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-69 f6366f1
-76: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
-77: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-78: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-66 f6366f1
-79: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-80: 2-5 fa78bfa | 47-49 f62627a
-81: 2-5 fa78bfa | 47-49 f62627a
-82: 2-4 fa78bfa | 47-49 f62627a
-83: 2-5 fa78bfa | 47-49 f62627a
-84: 2-5 fa78bfa | 47-49 f62627a
-85: 2-4 fa78bfa | 47-49 f62627a
-86: 2-5 fa78bfa | 47-49 f62627a
-87: 2-5 fa78bfa | 47-49 f62627a
-88: 2-5 fa78bfa | 47-49 f62627a
-89: 2-5 fa78bfa | 47-49 f62627a
-90: 2-5 fa78bfa | 47-49 f62627a
-91: 2-5 fa78bfa | 47-49 f62627a
-92: 2-5 fa78bfa | 47-49 f62627a
-93: 2-5 fa78bfa | 47-49 f62627a
-94: 2-5 fa78bfa | 47-49 f62627a
-95: 2-5 fa78bfa | 47-49 f62627a
-96: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-73 f6366f1
-97: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-98: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
-99: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-100: 2-7 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-101: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
-102: 2-6 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-103: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-76 f6366f1
-105: 2-34 f8b8b98
-106: 2-50 f8b8b98"
+36: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+37: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+38: 2-4 fa78bfa | 47-49 f62627a
+39: 2-4 fa78bfa | 47-49 f6366f1 | 51-58 f6366f1 | 60-63 f6366f1
+40: 2-5 fa78bfa | 47-49 f6366f1 | 51-58 f6366f1 | 60-62 f6366f1
+41: 2-7 fa78bfa | 47-49 f6366f1 | 51-58 f6366f1 | 60-65 f6366f1
+42: 2-4 fa78bfa | 47-58 f6366f1 | 60-63 f6366f1
+43: 2-4 fa78bfa | 47-56 f6366f1 | 58-61 f6366f1
+44: 2-5 fa78bfa | 47-53 f6366f1
+45: 2-4 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
+46: 2-5 fa78bfa | 47-56 f6366f1 | 58-64 f6366f1
+47: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
+48: 2-5 fa78bfa | 47-53 f6366f1
+49: 2-5 fa78bfa | 47-53 f6366f1
+50: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
+51: 2-5 fa78bfa | 47-56 f6366f1 | 58-62 f6366f1
+52: 2-5 fa78bfa | 47-53 f6366f1
+53: 2-4 fa78bfa | 47-53 f6366f1
+54: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
+55: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
+56: 2-5 fa78bfa | 47-49 f62627a
+57: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
+58: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-72 f6366f1
+59: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-77 f6366f1
+60: 2-5 fa78bfa | 47-49 f62627a
+61: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
+62: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-74 f6366f1
+63: 2-5 fa78bfa | 47-49 f62627a
+64: 2-5 fa78bfa | 47-49 f62627a
+65: 2-5 fa78bfa | 47-49 f62627a
+66: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
+67: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-70 f6366f1
+68: 2-5 fa78bfa | 47-49 f62627a
+69: 2-5 fa78bfa | 47-49 f62627a
+70: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-78 f6366f1
+71: 2-5 fa78bfa | 47-49 f62627a
+72: 2-4 fa78bfa | 47-53 f6366f1 | 55-63 f6366f1
+73: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
+74: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
+75: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
+76: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+77: 2-5 fa78bfa | 47-49 f62627a
+78: 2-7 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
+79: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+80: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
+81: 2-5 fa78bfa | 47-50 f6366f1 | 52-58 f6366f1
+82: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
+83: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+84: 2-5 fa78bfa | 47-53 f6366f1 | 55-57 f6366f1
+85: 2-7 fa78bfa | 47-53 f6366f1 | 55-60 f6366f1
+86: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
+87: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
+88: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
+89: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-71 f6366f1
+90: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+91: 2-4 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1
+92: 2-4 fa78bfa | 47-55 f6366f1 | 57-60 f6366f1
+93: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-67 f6366f1
+94: 2-5 fa78bfa | 47-55 f6366f1 | 57-65 f6366f1
+95: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-69 f6366f1
+96: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-68 f6366f1
+97: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
+98: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
+99: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+100: 2-5 fa78bfa | 47-49 f62627a
+101: 2-7 fa78bfa | 47-49 f62627a
+102: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+103: 2-6 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-66 f6366f1
+104: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+105: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-73 f6366f1
+106: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-68 f6366f1
+107: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-70 f6366f1
+108: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+109: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1
+110: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-65 f6366f1
+111: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+112: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1
+113: 2-5 fa78bfa | 47-49 f62627a
+114: 2-5 fa78bfa | 47-49 f62627a
+115: 2-5 fa78bfa | 47-49 f62627a
+116: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-71 f6366f1
+117: 2-5 fa78bfa | 47-49 f62627a
+118: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1
+119: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1 | 69-75 f6366f1
+120: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
+121: 2-7 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-68 f6366f1
+122: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+123: 2-6 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+124: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-69 f6366f1
+125: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
+126: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+127: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-66 f6366f1
+128: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+129: 2-5 fa78bfa | 47-49 f62627a
+130: 2-5 fa78bfa | 47-49 f62627a
+131: 2-4 fa78bfa | 47-49 f62627a
+132: 2-5 fa78bfa | 47-49 f62627a
+133: 2-5 fa78bfa | 47-49 f62627a
+134: 2-4 fa78bfa | 47-49 f62627a
+135: 2-5 fa78bfa | 47-49 f62627a
+136: 2-5 fa78bfa | 47-49 f62627a
+137: 2-5 fa78bfa | 47-49 f62627a
+138: 2-5 fa78bfa | 47-49 f62627a
+139: 2-5 fa78bfa | 47-49 f62627a
+140: 2-5 fa78bfa | 47-49 f62627a
+141: 2-5 fa78bfa | 47-49 f62627a
+142: 2-5 fa78bfa | 47-49 f62627a
+143: 2-5 fa78bfa | 47-49 f62627a
+144: 2-5 fa78bfa | 47-49 f62627a
+145: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-73 f6366f1
+146: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+147: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
+148: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+149: 2-7 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+150: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
+151: 2-6 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+152: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-76 f6366f1
+154: 2-35 f8b8b98
+155: 2-50 f8b8b98"
 `;
 
 exports[`screen: 'api list' > es 80 plain 1`] = `
@@ -2384,6 +3070,32 @@ exports[`screen: 'api list' > es 80 plain 1`] = `
   GET      /customer/marketplace/substrate-…   partner marketplace invoices
   GET      /customer/marketplace/summary       partner marketplace summary
   GET      /customer/me                        whoami
+  GET      /customer/me/ai/keys                ai keys list
+  POST     /customer/me/ai/keys                ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}         ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}         ai keys update
+  GET      /customer/me/ai/limits              ai limits
+  PUT      /customer/me/ai/limits              ai limits set
+  GET      /customer/me/ai/models              ai models
+  GET      /customer/me/ai/notices             api
+  GET      /customer/me/ai/usage               ai usage
+  GET      /customer/me/gpu/catalog            gpu catalog
+  GET      /customer/me/gpu/instances          gpu list
+  POST     /customer/me/gpu/instances          gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}   gpu delete
+  GET      /customer/me/gpu/instances/{uuid}   gpu show
+  POST     /customer/me/gpu/instances/{uuid…   gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   gpu reboot
+  POST     /customer/me/gpu/instances/{uuid…   gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/ssh-keys           gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys           gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}    gpu ssh-keys remove
   GET      /customer/me/migration-destinati…   destinations list
   GET      /customer/me/migrations             migrations list
   POST     /customer/me/migrations             migrate
@@ -2395,6 +3107,8 @@ exports[`screen: 'api list' > es 80 plain 1`] = `
   POST     /customer/me/migrations/{uuid}/d…   migrations review
   POST     /customer/me/migrations/{uuid}/r…   migrations retry
   POST     /customer/me/migrations/{uuid}/u…   migrate
+  GET      /customer/me/wallet                 balance
+  GET      /customer/me/wallet/entries         balance entries
   GET      /customer/migrations                partner migrations list
   POST     /customer/migrations                api
   GET      /customer/migrations/{requestUui…   partner migrations show
@@ -2439,6 +3153,27 @@ exports[`screen: 'api list' > es 80 plain 1`] = `
   POST     /customer/provisions/{uuid}/word…   wordpress update theme
   GET      /customer/provisions/domains/ava…   domains check
   POST     /customer/provisions/simple         partner servers create
+  GET      /customer/usage/accounts            partner usage list
+  POST     /customer/usage/accounts            api
+  DELETE   /customer/usage/accounts/{usageA…   api
+  GET      /customer/usage/accounts/{usageA…   partner usage show
+  PATCH    /customer/usage/accounts/{usageA…   partner usage limits
+  GET      /customer/usage/accounts/{usageA…   partner usage keys
+  POST     /customer/usage/accounts/{usageA…   partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageA…   partner usage machines
+  POST     /customer/usage/accounts/{usageA…   partner usage reactivate
+  POST     /customer/usage/accounts/{usageA…   partner usage open
+  POST     /customer/usage/accounts/{usageA…   partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/…   partner usage spend
+  GET      /customer/usage/accounts/by-exte…   partner usage find
+  GET      /customer/usage/catalog             partner usage catalog
+  POST     /customer/usage/ceilings            api
+  POST     /customer/usage/identity-link-in…   api
+  POST     /customer/usage/identity-link-in…   api
+  GET      /customer/usage/settlements         partner usage settlements
+  POST     /customer/usage/settlements/conf…   api
+  GET      /customer/usage/wallet              partner usage balance
+  GET      /customer/usage/wallet/entries      partner usage balance entries
   POST     /customer/vibe/accounts             partner vibe create
   DELETE   /customer/vibe/accounts/{account…   partner vibe terminate
   GET      /customer/vibe/accounts/{account…   partner vibe show
@@ -2473,7 +3208,7 @@ exports[`screen: 'api list' > es 80 plain 1`] = `
   PATCH    /customer/webhook-endpoints/{id}    partner webhooks update
   POST     /customer/webhook-endpoints/{id}…   partner webhooks rotate-secret
 
-  101 rutas · 75 con comando propio
+  150 rutas · 113 con comando propio
   Cualquier ruta responde con "bladecp api <ruta>"."
 `;
 
@@ -2494,6 +3229,32 @@ exports[`screen: 'api list' > es 120 color 1`] = `
   GET      /customer/marketplace/substrate-invoices                                partner marketplace invoices
   GET      /customer/marketplace/summary                                           partner marketplace summary
   GET      /customer/me                                                            whoami
+  GET      /customer/me/ai/keys                                                    ai keys list
+  POST     /customer/me/ai/keys                                                    ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}                                             ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}                                             ai keys update
+  GET      /customer/me/ai/limits                                                  ai limits
+  PUT      /customer/me/ai/limits                                                  ai limits set
+  GET      /customer/me/ai/models                                                  ai models
+  GET      /customer/me/ai/notices                                                 api
+  GET      /customer/me/ai/usage                                                   ai usage
+  GET      /customer/me/gpu/catalog                                                gpu catalog
+  GET      /customer/me/gpu/instances                                              gpu list
+  POST     /customer/me/gpu/instances                                              gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}                                       gpu delete
+  GET      /customer/me/gpu/instances/{uuid}                                       gpu show
+  POST     /customer/me/gpu/instances/{uuid}/hibernate                             gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid}/history                               api
+  POST     /customer/me/gpu/instances/{uuid}/reboot                                gpu reboot
+  POST     /customer/me/gpu/instances/{uuid}/restore                               gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  POST     /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  GET      /customer/me/gpu/instances/{uuid}/sessions                              gpu show
+  GET      /customer/me/gpu/instances/{uuid}/spend                                 gpu show
+  GET      /customer/me/gpu/instances/{uuid}/usage                                 api
+  GET      /customer/me/gpu/ssh-keys                                               gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys                                               gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}                                        gpu ssh-keys remove
   GET      /customer/me/migration-destinations                                     destinations list
   GET      /customer/me/migrations                                                 migrations list
   POST     /customer/me/migrations                                                 migrate
@@ -2505,6 +3266,8 @@ exports[`screen: 'api list' > es 120 color 1`] = `
   POST     /customer/me/migrations/{uuid}/discovery-review                         migrations review
   POST     /customer/me/migrations/{uuid}/retry                                    migrations retry
   POST     /customer/me/migrations/{uuid}/upload-url                               migrate
+  GET      /customer/me/wallet                                                     balance
+  GET      /customer/me/wallet/entries                                             balance entries
   GET      /customer/migrations                                                    partner migrations list
   POST     /customer/migrations                                                    api
   GET      /customer/migrations/{requestUuid}                                      partner migrations show
@@ -2549,6 +3312,27 @@ exports[`screen: 'api list' > es 120 color 1`] = `
   POST     /customer/provisions/{uuid}/wordpress/themes/{slug}/update              wordpress update theme
   GET      /customer/provisions/domains/availability                               domains check
   POST     /customer/provisions/simple                                             partner servers create
+  GET      /customer/usage/accounts                                                partner usage list
+  POST     /customer/usage/accounts                                                api
+  DELETE   /customer/usage/accounts/{usageAccountUuid}                             api
+  GET      /customer/usage/accounts/{usageAccountUuid}                             partner usage show
+  PATCH    /customer/usage/accounts/{usageAccountUuid}                             partner usage limits
+  GET      /customer/usage/accounts/{usageAccountUuid}/ai/keys                     partner usage keys
+  POST     /customer/usage/accounts/{usageAccountUuid}/gpu/hibernate-all           partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageAccountUuid}/gpu/instances               partner usage machines
+  POST     /customer/usage/accounts/{usageAccountUuid}/reactivate                  partner usage reactivate
+  POST     /customer/usage/accounts/{usageAccountUuid}/sso-link                    partner usage open
+  POST     /customer/usage/accounts/{usageAccountUuid}/suspend                     partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/usage                                   partner usage spend
+  GET      /customer/usage/accounts/by-external-service/{externalServiceId}        partner usage find
+  GET      /customer/usage/catalog                                                 partner usage catalog
+  POST     /customer/usage/ceilings                                                api
+  POST     /customer/usage/identity-link-intents                                   api
+  POST     /customer/usage/identity-link-intents/{intentId}/exchange               api
+  GET      /customer/usage/settlements                                             partner usage settlements
+  POST     /customer/usage/settlements/confirm                                     api
+  GET      /customer/usage/wallet                                                  partner usage balance
+  GET      /customer/usage/wallet/entries                                          partner usage balance entries
   POST     /customer/vibe/accounts                                                 partner vibe create
   DELETE   /customer/vibe/accounts/{accountId}                                     partner vibe terminate
   GET      /customer/vibe/accounts/{accountId}                                     partner vibe show
@@ -2583,7 +3367,7 @@ exports[`screen: 'api list' > es 120 color 1`] = `
   PATCH    /customer/webhook-endpoints/{id}                                        partner webhooks update
   POST     /customer/webhook-endpoints/{id}/rotate-secret                          partner webhooks rotate-secret
 
-  101 rutas · 75 con comando propio
+  150 rutas · 113 con comando propio
   Cualquier ruta responde con "bladecp api <ruta>".
 
 --- styles ---
@@ -2602,96 +3386,145 @@ exports[`screen: 'api list' > es 120 color 1`] = `
 13: 2-4 fa78bfa | 83-89 f6366f1 | 91-101 f6366f1 | 103-110 f6366f1
 14: 2-4 fa78bfa | 83-89 f6366f1 | 91-101 f6366f1 | 103-109 f6366f1
 15: 2-4 fa78bfa | 83-88 f6366f1
-16: 2-4 fa78bfa | 83-94 f6366f1 | 96-99 f6366f1
-17: 2-4 fa78bfa | 83-92 f6366f1 | 94-97 f6366f1
-18: 2-5 fa78bfa | 83-89 f6366f1
-19: 2-4 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
-20: 2-5 fa78bfa | 83-92 f6366f1 | 94-100 f6366f1
-21: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
-22: 2-5 fa78bfa | 83-89 f6366f1
-23: 2-5 fa78bfa | 83-89 f6366f1
-24: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
-25: 2-5 fa78bfa | 83-92 f6366f1 | 94-98 f6366f1
-26: 2-5 fa78bfa | 83-89 f6366f1
-27: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
-28: 2-5 fa78bfa | 83-85 f62627a
-29: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
-30: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-108 f6366f1
-31: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-113 f6366f1
-32: 2-5 fa78bfa | 83-85 f62627a
-33: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
-34: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-110 f6366f1
+16: 2-4 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-94 f6366f1
+17: 2-5 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-96 f6366f1
+18: 2-7 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-96 f6366f1
+19: 2-6 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-96 f6366f1
+20: 2-4 fa78bfa | 83-84 f6366f1 | 86-91 f6366f1
+21: 2-4 fa78bfa | 83-84 f6366f1 | 86-91 f6366f1 | 93-95 f6366f1
+22: 2-4 fa78bfa | 83-84 f6366f1 | 86-91 f6366f1
+23: 2-4 fa78bfa | 83-85 f62627a
+24: 2-4 fa78bfa | 83-84 f6366f1 | 86-90 f6366f1
+25: 2-4 fa78bfa | 83-85 f6366f1 | 87-93 f6366f1
+26: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+27: 2-5 fa78bfa | 83-85 f6366f1 | 87-92 f6366f1
+28: 2-7 fa78bfa | 83-85 f6366f1 | 87-92 f6366f1
+29: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+30: 2-5 fa78bfa | 83-85 f6366f1 | 87-95 f6366f1
+31: 2-4 fa78bfa | 83-85 f62627a
+32: 2-5 fa78bfa | 83-85 f6366f1 | 87-92 f6366f1
+33: 2-5 fa78bfa | 83-85 f6366f1 | 87-93 f6366f1
+34: 2-7 fa78bfa | 83-85 f62627a
 35: 2-5 fa78bfa | 83-85 f62627a
-36: 2-5 fa78bfa | 83-85 f62627a
-37: 2-5 fa78bfa | 83-85 f62627a
-38: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
-39: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-106 f6366f1
-40: 2-5 fa78bfa | 83-85 f62627a
-41: 2-5 fa78bfa | 83-85 f62627a
-42: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-114 f6366f1
-43: 2-5 fa78bfa | 83-85 f62627a
-44: 2-4 fa78bfa | 83-89 f6366f1 | 91-99 f6366f1
-45: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
-46: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
-47: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
-48: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-49: 2-5 fa78bfa | 83-85 f62627a
-50: 2-7 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
-51: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-52: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
-53: 2-5 fa78bfa | 83-86 f6366f1 | 88-94 f6366f1
-54: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
-55: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-56: 2-5 fa78bfa | 83-89 f6366f1 | 91-93 f6366f1
-57: 2-7 fa78bfa | 83-89 f6366f1 | 91-96 f6366f1
-58: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
-59: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
-60: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
-61: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-107 f6366f1
-62: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-63: 2-4 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1
-64: 2-4 fa78bfa | 83-91 f6366f1 | 93-96 f6366f1
-65: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-103 f6366f1
-66: 2-5 fa78bfa | 83-91 f6366f1 | 93-101 f6366f1
-67: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-105 f6366f1
-68: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-104 f6366f1
-69: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
-70: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
-71: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
-72: 2-7 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-104 f6366f1
-73: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-74: 2-6 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-75: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-105 f6366f1
-76: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
-77: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-78: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-102 f6366f1
-79: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-80: 2-5 fa78bfa | 83-85 f62627a
-81: 2-5 fa78bfa | 83-85 f62627a
-82: 2-4 fa78bfa | 83-85 f62627a
-83: 2-5 fa78bfa | 83-85 f62627a
-84: 2-5 fa78bfa | 83-85 f62627a
-85: 2-4 fa78bfa | 83-85 f62627a
-86: 2-5 fa78bfa | 83-85 f62627a
-87: 2-5 fa78bfa | 83-85 f62627a
-88: 2-5 fa78bfa | 83-85 f62627a
-89: 2-5 fa78bfa | 83-85 f62627a
-90: 2-5 fa78bfa | 83-85 f62627a
-91: 2-5 fa78bfa | 83-85 f62627a
-92: 2-5 fa78bfa | 83-85 f62627a
-93: 2-5 fa78bfa | 83-85 f62627a
-94: 2-5 fa78bfa | 83-85 f62627a
-95: 2-5 fa78bfa | 83-85 f62627a
-96: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-109 f6366f1
-97: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-98: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
-99: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-100: 2-7 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-101: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
-102: 2-6 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-103: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-112 f6366f1
-105: 2-34 f8b8b98
-106: 2-50 f8b8b98"
+36: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+37: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+38: 2-4 fa78bfa | 83-85 f62627a
+39: 2-4 fa78bfa | 83-85 f6366f1 | 87-94 f6366f1 | 96-99 f6366f1
+40: 2-5 fa78bfa | 83-85 f6366f1 | 87-94 f6366f1 | 96-98 f6366f1
+41: 2-7 fa78bfa | 83-85 f6366f1 | 87-94 f6366f1 | 96-101 f6366f1
+42: 2-4 fa78bfa | 83-94 f6366f1 | 96-99 f6366f1
+43: 2-4 fa78bfa | 83-92 f6366f1 | 94-97 f6366f1
+44: 2-5 fa78bfa | 83-89 f6366f1
+45: 2-4 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
+46: 2-5 fa78bfa | 83-92 f6366f1 | 94-100 f6366f1
+47: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
+48: 2-5 fa78bfa | 83-89 f6366f1
+49: 2-5 fa78bfa | 83-89 f6366f1
+50: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
+51: 2-5 fa78bfa | 83-92 f6366f1 | 94-98 f6366f1
+52: 2-5 fa78bfa | 83-89 f6366f1
+53: 2-4 fa78bfa | 83-89 f6366f1
+54: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
+55: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
+56: 2-5 fa78bfa | 83-85 f62627a
+57: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
+58: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-108 f6366f1
+59: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-113 f6366f1
+60: 2-5 fa78bfa | 83-85 f62627a
+61: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
+62: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-110 f6366f1
+63: 2-5 fa78bfa | 83-85 f62627a
+64: 2-5 fa78bfa | 83-85 f62627a
+65: 2-5 fa78bfa | 83-85 f62627a
+66: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
+67: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-106 f6366f1
+68: 2-5 fa78bfa | 83-85 f62627a
+69: 2-5 fa78bfa | 83-85 f62627a
+70: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-114 f6366f1
+71: 2-5 fa78bfa | 83-85 f62627a
+72: 2-4 fa78bfa | 83-89 f6366f1 | 91-99 f6366f1
+73: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
+74: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
+75: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
+76: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+77: 2-5 fa78bfa | 83-85 f62627a
+78: 2-7 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
+79: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+80: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
+81: 2-5 fa78bfa | 83-86 f6366f1 | 88-94 f6366f1
+82: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
+83: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+84: 2-5 fa78bfa | 83-89 f6366f1 | 91-93 f6366f1
+85: 2-7 fa78bfa | 83-89 f6366f1 | 91-96 f6366f1
+86: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
+87: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
+88: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
+89: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-107 f6366f1
+90: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+91: 2-4 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1
+92: 2-4 fa78bfa | 83-91 f6366f1 | 93-96 f6366f1
+93: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-103 f6366f1
+94: 2-5 fa78bfa | 83-91 f6366f1 | 93-101 f6366f1
+95: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-105 f6366f1
+96: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-104 f6366f1
+97: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
+98: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
+99: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+100: 2-5 fa78bfa | 83-85 f62627a
+101: 2-7 fa78bfa | 83-85 f62627a
+102: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+103: 2-6 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-102 f6366f1
+104: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+105: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-109 f6366f1
+106: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-104 f6366f1
+107: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-106 f6366f1
+108: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+109: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1
+110: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-101 f6366f1
+111: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+112: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1
+113: 2-5 fa78bfa | 83-85 f62627a
+114: 2-5 fa78bfa | 83-85 f62627a
+115: 2-5 fa78bfa | 83-85 f62627a
+116: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-107 f6366f1
+117: 2-5 fa78bfa | 83-85 f62627a
+118: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1
+119: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1 | 105-111 f6366f1
+120: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
+121: 2-7 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-104 f6366f1
+122: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+123: 2-6 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+124: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-105 f6366f1
+125: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
+126: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+127: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-102 f6366f1
+128: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+129: 2-5 fa78bfa | 83-85 f62627a
+130: 2-5 fa78bfa | 83-85 f62627a
+131: 2-4 fa78bfa | 83-85 f62627a
+132: 2-5 fa78bfa | 83-85 f62627a
+133: 2-5 fa78bfa | 83-85 f62627a
+134: 2-4 fa78bfa | 83-85 f62627a
+135: 2-5 fa78bfa | 83-85 f62627a
+136: 2-5 fa78bfa | 83-85 f62627a
+137: 2-5 fa78bfa | 83-85 f62627a
+138: 2-5 fa78bfa | 83-85 f62627a
+139: 2-5 fa78bfa | 83-85 f62627a
+140: 2-5 fa78bfa | 83-85 f62627a
+141: 2-5 fa78bfa | 83-85 f62627a
+142: 2-5 fa78bfa | 83-85 f62627a
+143: 2-5 fa78bfa | 83-85 f62627a
+144: 2-5 fa78bfa | 83-85 f62627a
+145: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-109 f6366f1
+146: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+147: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
+148: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+149: 2-7 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+150: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
+151: 2-6 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+152: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-112 f6366f1
+154: 2-35 f8b8b98
+155: 2-50 f8b8b98"
 `;
 
 exports[`screen: 'api list' > es 120 plain 1`] = `
@@ -2711,6 +3544,32 @@ exports[`screen: 'api list' > es 120 plain 1`] = `
   GET      /customer/marketplace/substrate-invoices                                partner marketplace invoices
   GET      /customer/marketplace/summary                                           partner marketplace summary
   GET      /customer/me                                                            whoami
+  GET      /customer/me/ai/keys                                                    ai keys list
+  POST     /customer/me/ai/keys                                                    ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}                                             ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}                                             ai keys update
+  GET      /customer/me/ai/limits                                                  ai limits
+  PUT      /customer/me/ai/limits                                                  ai limits set
+  GET      /customer/me/ai/models                                                  ai models
+  GET      /customer/me/ai/notices                                                 api
+  GET      /customer/me/ai/usage                                                   ai usage
+  GET      /customer/me/gpu/catalog                                                gpu catalog
+  GET      /customer/me/gpu/instances                                              gpu list
+  POST     /customer/me/gpu/instances                                              gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}                                       gpu delete
+  GET      /customer/me/gpu/instances/{uuid}                                       gpu show
+  POST     /customer/me/gpu/instances/{uuid}/hibernate                             gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid}/history                               api
+  POST     /customer/me/gpu/instances/{uuid}/reboot                                gpu reboot
+  POST     /customer/me/gpu/instances/{uuid}/restore                               gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  POST     /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  GET      /customer/me/gpu/instances/{uuid}/sessions                              gpu show
+  GET      /customer/me/gpu/instances/{uuid}/spend                                 gpu show
+  GET      /customer/me/gpu/instances/{uuid}/usage                                 api
+  GET      /customer/me/gpu/ssh-keys                                               gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys                                               gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}                                        gpu ssh-keys remove
   GET      /customer/me/migration-destinations                                     destinations list
   GET      /customer/me/migrations                                                 migrations list
   POST     /customer/me/migrations                                                 migrate
@@ -2722,6 +3581,8 @@ exports[`screen: 'api list' > es 120 plain 1`] = `
   POST     /customer/me/migrations/{uuid}/discovery-review                         migrations review
   POST     /customer/me/migrations/{uuid}/retry                                    migrations retry
   POST     /customer/me/migrations/{uuid}/upload-url                               migrate
+  GET      /customer/me/wallet                                                     balance
+  GET      /customer/me/wallet/entries                                             balance entries
   GET      /customer/migrations                                                    partner migrations list
   POST     /customer/migrations                                                    api
   GET      /customer/migrations/{requestUuid}                                      partner migrations show
@@ -2766,6 +3627,27 @@ exports[`screen: 'api list' > es 120 plain 1`] = `
   POST     /customer/provisions/{uuid}/wordpress/themes/{slug}/update              wordpress update theme
   GET      /customer/provisions/domains/availability                               domains check
   POST     /customer/provisions/simple                                             partner servers create
+  GET      /customer/usage/accounts                                                partner usage list
+  POST     /customer/usage/accounts                                                api
+  DELETE   /customer/usage/accounts/{usageAccountUuid}                             api
+  GET      /customer/usage/accounts/{usageAccountUuid}                             partner usage show
+  PATCH    /customer/usage/accounts/{usageAccountUuid}                             partner usage limits
+  GET      /customer/usage/accounts/{usageAccountUuid}/ai/keys                     partner usage keys
+  POST     /customer/usage/accounts/{usageAccountUuid}/gpu/hibernate-all           partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageAccountUuid}/gpu/instances               partner usage machines
+  POST     /customer/usage/accounts/{usageAccountUuid}/reactivate                  partner usage reactivate
+  POST     /customer/usage/accounts/{usageAccountUuid}/sso-link                    partner usage open
+  POST     /customer/usage/accounts/{usageAccountUuid}/suspend                     partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/usage                                   partner usage spend
+  GET      /customer/usage/accounts/by-external-service/{externalServiceId}        partner usage find
+  GET      /customer/usage/catalog                                                 partner usage catalog
+  POST     /customer/usage/ceilings                                                api
+  POST     /customer/usage/identity-link-intents                                   api
+  POST     /customer/usage/identity-link-intents/{intentId}/exchange               api
+  GET      /customer/usage/settlements                                             partner usage settlements
+  POST     /customer/usage/settlements/confirm                                     api
+  GET      /customer/usage/wallet                                                  partner usage balance
+  GET      /customer/usage/wallet/entries                                          partner usage balance entries
   POST     /customer/vibe/accounts                                                 partner vibe create
   DELETE   /customer/vibe/accounts/{accountId}                                     partner vibe terminate
   GET      /customer/vibe/accounts/{accountId}                                     partner vibe show
@@ -2800,7 +3682,7 @@ exports[`screen: 'api list' > es 120 plain 1`] = `
   PATCH    /customer/webhook-endpoints/{id}                                        partner webhooks update
   POST     /customer/webhook-endpoints/{id}/rotate-secret                          partner webhooks rotate-secret
 
-  101 rutas · 75 con comando propio
+  150 rutas · 113 con comando propio
   Cualquier ruta responde con "bladecp api <ruta>"."
 `;
 
@@ -2822,6 +3704,32 @@ exports[`screen: 'api list' > pt-BR 40 color 1`] = `
   GET
   GET
   GET
+  POST
+  DELETE
+  PATCH
+  GET
+  PUT
+  GET
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
+  POST
+  GET
+  POST
+  POST
+  DELETE
+  POST
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
   GET
   POST
   GET
@@ -2832,6 +3740,8 @@ exports[`screen: 'api list' > pt-BR 40 color 1`] = `
   POST
   POST
   POST
+  GET
+  GET
   GET
   POST
   GET
@@ -2876,6 +3786,27 @@ exports[`screen: 'api list' > pt-BR 40 color 1`] = `
   POST
   GET
   POST
+  GET
+  POST
+  DELETE
+  GET
+  PATCH
+  GET
+  POST
+  GET
+  POST
+  POST
+  POST
+  GET
+  GET
+  GET
+  POST
+  POST
+  POST
+  GET
+  POST
+  GET
+  GET
   POST
   DELETE
   GET
@@ -2910,7 +3841,7 @@ exports[`screen: 'api list' > pt-BR 40 color 1`] = `
   PATCH
   POST
 
-  101 rotas · 75 com comando próprio
+  150 rotas · 113 com comando próprio
   Qualquer rota responde com
   "bladecp api <rota>".
 
@@ -2931,96 +3862,145 @@ exports[`screen: 'api list' > pt-BR 40 color 1`] = `
 14: 2-4 fa78bfa
 15: 2-4 fa78bfa
 16: 2-4 fa78bfa
-17: 2-4 fa78bfa
-18: 2-5 fa78bfa
-19: 2-4 fa78bfa
-20: 2-5 fa78bfa
-21: 2-5 fa78bfa
-22: 2-5 fa78bfa
-23: 2-5 fa78bfa
-24: 2-5 fa78bfa
-25: 2-5 fa78bfa
-26: 2-5 fa78bfa
-27: 2-4 fa78bfa
-28: 2-5 fa78bfa
+17: 2-5 fa78bfa
+18: 2-7 fa78bfa
+19: 2-6 fa78bfa
+20: 2-4 fa78bfa
+21: 2-4 fa78bfa
+22: 2-4 fa78bfa
+23: 2-4 fa78bfa
+24: 2-4 fa78bfa
+25: 2-4 fa78bfa
+26: 2-4 fa78bfa
+27: 2-5 fa78bfa
+28: 2-7 fa78bfa
 29: 2-4 fa78bfa
 30: 2-5 fa78bfa
-31: 2-5 fa78bfa
+31: 2-4 fa78bfa
 32: 2-5 fa78bfa
 33: 2-5 fa78bfa
-34: 2-5 fa78bfa
+34: 2-7 fa78bfa
 35: 2-5 fa78bfa
-36: 2-5 fa78bfa
-37: 2-5 fa78bfa
-38: 2-5 fa78bfa
-39: 2-5 fa78bfa
+36: 2-4 fa78bfa
+37: 2-4 fa78bfa
+38: 2-4 fa78bfa
+39: 2-4 fa78bfa
 40: 2-5 fa78bfa
-41: 2-5 fa78bfa
+41: 2-7 fa78bfa
 42: 2-4 fa78bfa
-43: 2-5 fa78bfa
-44: 2-4 fa78bfa
+43: 2-4 fa78bfa
+44: 2-5 fa78bfa
 45: 2-4 fa78bfa
-46: 2-4 fa78bfa
-47: 2-4 fa78bfa
-48: 2-4 fa78bfa
+46: 2-5 fa78bfa
+47: 2-5 fa78bfa
+48: 2-5 fa78bfa
 49: 2-5 fa78bfa
-50: 2-7 fa78bfa
-51: 2-4 fa78bfa
-52: 2-6 fa78bfa
-53: 2-5 fa78bfa
-54: 2-5 fa78bfa
+50: 2-5 fa78bfa
+51: 2-5 fa78bfa
+52: 2-5 fa78bfa
+53: 2-4 fa78bfa
+54: 2-4 fa78bfa
 55: 2-4 fa78bfa
 56: 2-5 fa78bfa
-57: 2-7 fa78bfa
-58: 2-6 fa78bfa
+57: 2-4 fa78bfa
+58: 2-5 fa78bfa
 59: 2-5 fa78bfa
 60: 2-5 fa78bfa
 61: 2-5 fa78bfa
-62: 2-4 fa78bfa
-63: 2-4 fa78bfa
-64: 2-4 fa78bfa
+62: 2-5 fa78bfa
+63: 2-5 fa78bfa
+64: 2-5 fa78bfa
 65: 2-5 fa78bfa
 66: 2-5 fa78bfa
 67: 2-5 fa78bfa
 68: 2-5 fa78bfa
-69: 2-4 fa78bfa
-70: 2-5 fa78bfa
+69: 2-5 fa78bfa
+70: 2-4 fa78bfa
 71: 2-5 fa78bfa
-72: 2-7 fa78bfa
+72: 2-4 fa78bfa
 73: 2-4 fa78bfa
-74: 2-6 fa78bfa
-75: 2-5 fa78bfa
-76: 2-5 fa78bfa
+74: 2-4 fa78bfa
+75: 2-4 fa78bfa
+76: 2-4 fa78bfa
 77: 2-5 fa78bfa
-78: 2-5 fa78bfa
+78: 2-7 fa78bfa
 79: 2-4 fa78bfa
-80: 2-5 fa78bfa
+80: 2-6 fa78bfa
 81: 2-5 fa78bfa
-82: 2-4 fa78bfa
-83: 2-5 fa78bfa
+82: 2-5 fa78bfa
+83: 2-4 fa78bfa
 84: 2-5 fa78bfa
-85: 2-4 fa78bfa
-86: 2-5 fa78bfa
+85: 2-7 fa78bfa
+86: 2-6 fa78bfa
 87: 2-5 fa78bfa
 88: 2-5 fa78bfa
 89: 2-5 fa78bfa
-90: 2-5 fa78bfa
-91: 2-5 fa78bfa
-92: 2-5 fa78bfa
+90: 2-4 fa78bfa
+91: 2-4 fa78bfa
+92: 2-4 fa78bfa
 93: 2-5 fa78bfa
 94: 2-5 fa78bfa
 95: 2-5 fa78bfa
-96: 2-4 fa78bfa
-97: 2-5 fa78bfa
-98: 2-4 fa78bfa
-99: 2-5 fa78bfa
-100: 2-7 fa78bfa
-101: 2-4 fa78bfa
-102: 2-6 fa78bfa
-103: 2-5 fa78bfa
-105: 2-35 f8b8b98
-106: 2-27 f8b8b98
-107: 2-22 f8b8b98"
+96: 2-5 fa78bfa
+97: 2-4 fa78bfa
+98: 2-5 fa78bfa
+99: 2-4 fa78bfa
+100: 2-5 fa78bfa
+101: 2-7 fa78bfa
+102: 2-4 fa78bfa
+103: 2-6 fa78bfa
+104: 2-4 fa78bfa
+105: 2-5 fa78bfa
+106: 2-4 fa78bfa
+107: 2-5 fa78bfa
+108: 2-5 fa78bfa
+109: 2-5 fa78bfa
+110: 2-4 fa78bfa
+111: 2-4 fa78bfa
+112: 2-4 fa78bfa
+113: 2-5 fa78bfa
+114: 2-5 fa78bfa
+115: 2-5 fa78bfa
+116: 2-4 fa78bfa
+117: 2-5 fa78bfa
+118: 2-4 fa78bfa
+119: 2-4 fa78bfa
+120: 2-5 fa78bfa
+121: 2-7 fa78bfa
+122: 2-4 fa78bfa
+123: 2-6 fa78bfa
+124: 2-5 fa78bfa
+125: 2-5 fa78bfa
+126: 2-5 fa78bfa
+127: 2-5 fa78bfa
+128: 2-4 fa78bfa
+129: 2-5 fa78bfa
+130: 2-5 fa78bfa
+131: 2-4 fa78bfa
+132: 2-5 fa78bfa
+133: 2-5 fa78bfa
+134: 2-4 fa78bfa
+135: 2-5 fa78bfa
+136: 2-5 fa78bfa
+137: 2-5 fa78bfa
+138: 2-5 fa78bfa
+139: 2-5 fa78bfa
+140: 2-5 fa78bfa
+141: 2-5 fa78bfa
+142: 2-5 fa78bfa
+143: 2-5 fa78bfa
+144: 2-5 fa78bfa
+145: 2-4 fa78bfa
+146: 2-5 fa78bfa
+147: 2-4 fa78bfa
+148: 2-5 fa78bfa
+149: 2-7 fa78bfa
+150: 2-4 fa78bfa
+151: 2-6 fa78bfa
+152: 2-5 fa78bfa
+154: 2-36 f8b8b98
+155: 2-27 f8b8b98
+156: 2-22 f8b8b98"
 `;
 
 exports[`screen: 'api list' > pt-BR 40 plain 1`] = `
@@ -3041,6 +4021,32 @@ exports[`screen: 'api list' > pt-BR 40 plain 1`] = `
   GET
   GET
   GET
+  POST
+  DELETE
+  PATCH
+  GET
+  PUT
+  GET
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
+  POST
+  GET
+  POST
+  POST
+  DELETE
+  POST
+  GET
+  GET
+  GET
+  GET
+  POST
+  DELETE
+  GET
   GET
   POST
   GET
@@ -3051,6 +4057,8 @@ exports[`screen: 'api list' > pt-BR 40 plain 1`] = `
   POST
   POST
   POST
+  GET
+  GET
   GET
   POST
   GET
@@ -3095,6 +4103,27 @@ exports[`screen: 'api list' > pt-BR 40 plain 1`] = `
   POST
   GET
   POST
+  GET
+  POST
+  DELETE
+  GET
+  PATCH
+  GET
+  POST
+  GET
+  POST
+  POST
+  POST
+  GET
+  GET
+  GET
+  POST
+  POST
+  POST
+  GET
+  POST
+  GET
+  GET
   POST
   DELETE
   GET
@@ -3129,7 +4158,7 @@ exports[`screen: 'api list' > pt-BR 40 plain 1`] = `
   PATCH
   POST
 
-  101 rotas · 75 com comando próprio
+  150 rotas · 113 com comando próprio
   Qualquer rota responde com
   "bladecp api <rota>"."
 `;
@@ -3151,6 +4180,32 @@ exports[`screen: 'api list' > pt-BR 80 color 1`] = `
   GET      /customer/marketplace/substrate-…   partner marketplace invoices
   GET      /customer/marketplace/summary       partner marketplace summary
   GET      /customer/me                        whoami
+  GET      /customer/me/ai/keys                ai keys list
+  POST     /customer/me/ai/keys                ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}         ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}         ai keys update
+  GET      /customer/me/ai/limits              ai limits
+  PUT      /customer/me/ai/limits              ai limits set
+  GET      /customer/me/ai/models              ai models
+  GET      /customer/me/ai/notices             api
+  GET      /customer/me/ai/usage               ai usage
+  GET      /customer/me/gpu/catalog            gpu catalog
+  GET      /customer/me/gpu/instances          gpu list
+  POST     /customer/me/gpu/instances          gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}   gpu delete
+  GET      /customer/me/gpu/instances/{uuid}   gpu show
+  POST     /customer/me/gpu/instances/{uuid…   gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   gpu reboot
+  POST     /customer/me/gpu/instances/{uuid…   gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/ssh-keys           gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys           gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}    gpu ssh-keys remove
   GET      /customer/me/migration-destinati…   destinations list
   GET      /customer/me/migrations             migrations list
   POST     /customer/me/migrations             migrate
@@ -3162,6 +4217,8 @@ exports[`screen: 'api list' > pt-BR 80 color 1`] = `
   POST     /customer/me/migrations/{uuid}/d…   migrations review
   POST     /customer/me/migrations/{uuid}/r…   migrations retry
   POST     /customer/me/migrations/{uuid}/u…   migrate
+  GET      /customer/me/wallet                 balance
+  GET      /customer/me/wallet/entries         balance entries
   GET      /customer/migrations                partner migrations list
   POST     /customer/migrations                api
   GET      /customer/migrations/{requestUui…   partner migrations show
@@ -3206,6 +4263,27 @@ exports[`screen: 'api list' > pt-BR 80 color 1`] = `
   POST     /customer/provisions/{uuid}/word…   wordpress update theme
   GET      /customer/provisions/domains/ava…   domains check
   POST     /customer/provisions/simple         partner servers create
+  GET      /customer/usage/accounts            partner usage list
+  POST     /customer/usage/accounts            api
+  DELETE   /customer/usage/accounts/{usageA…   api
+  GET      /customer/usage/accounts/{usageA…   partner usage show
+  PATCH    /customer/usage/accounts/{usageA…   partner usage limits
+  GET      /customer/usage/accounts/{usageA…   partner usage keys
+  POST     /customer/usage/accounts/{usageA…   partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageA…   partner usage machines
+  POST     /customer/usage/accounts/{usageA…   partner usage reactivate
+  POST     /customer/usage/accounts/{usageA…   partner usage open
+  POST     /customer/usage/accounts/{usageA…   partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/…   partner usage spend
+  GET      /customer/usage/accounts/by-exte…   partner usage find
+  GET      /customer/usage/catalog             partner usage catalog
+  POST     /customer/usage/ceilings            api
+  POST     /customer/usage/identity-link-in…   api
+  POST     /customer/usage/identity-link-in…   api
+  GET      /customer/usage/settlements         partner usage settlements
+  POST     /customer/usage/settlements/conf…   api
+  GET      /customer/usage/wallet              partner usage balance
+  GET      /customer/usage/wallet/entries      partner usage balance entries
   POST     /customer/vibe/accounts             partner vibe create
   DELETE   /customer/vibe/accounts/{account…   partner vibe terminate
   GET      /customer/vibe/accounts/{account…   partner vibe show
@@ -3240,7 +4318,7 @@ exports[`screen: 'api list' > pt-BR 80 color 1`] = `
   PATCH    /customer/webhook-endpoints/{id}    partner webhooks update
   POST     /customer/webhook-endpoints/{id}…   partner webhooks rotate-secret
 
-  101 rotas · 75 com comando próprio
+  150 rotas · 113 com comando próprio
   Qualquer rota responde com "bladecp api <rota>".
 
 --- styles ---
@@ -3259,96 +4337,145 @@ exports[`screen: 'api list' > pt-BR 80 color 1`] = `
 13: 2-4 fa78bfa | 47-53 f6366f1 | 55-65 f6366f1 | 67-74 f6366f1
 14: 2-4 fa78bfa | 47-53 f6366f1 | 55-65 f6366f1 | 67-73 f6366f1
 15: 2-4 fa78bfa | 47-52 f6366f1
-16: 2-4 fa78bfa | 47-58 f6366f1 | 60-63 f6366f1
-17: 2-4 fa78bfa | 47-56 f6366f1 | 58-61 f6366f1
-18: 2-5 fa78bfa | 47-53 f6366f1
-19: 2-4 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
-20: 2-5 fa78bfa | 47-56 f6366f1 | 58-64 f6366f1
-21: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
-22: 2-5 fa78bfa | 47-53 f6366f1
-23: 2-5 fa78bfa | 47-53 f6366f1
-24: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
-25: 2-5 fa78bfa | 47-56 f6366f1 | 58-62 f6366f1
-26: 2-5 fa78bfa | 47-53 f6366f1
-27: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
-28: 2-5 fa78bfa | 47-49 f62627a
-29: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
-30: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-72 f6366f1
-31: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-77 f6366f1
-32: 2-5 fa78bfa | 47-49 f62627a
-33: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
-34: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-74 f6366f1
+16: 2-4 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-58 f6366f1
+17: 2-5 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-60 f6366f1
+18: 2-7 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-60 f6366f1
+19: 2-6 fa78bfa | 47-48 f6366f1 | 50-53 f6366f1 | 55-60 f6366f1
+20: 2-4 fa78bfa | 47-48 f6366f1 | 50-55 f6366f1
+21: 2-4 fa78bfa | 47-48 f6366f1 | 50-55 f6366f1 | 57-59 f6366f1
+22: 2-4 fa78bfa | 47-48 f6366f1 | 50-55 f6366f1
+23: 2-4 fa78bfa | 47-49 f62627a
+24: 2-4 fa78bfa | 47-48 f6366f1 | 50-54 f6366f1
+25: 2-4 fa78bfa | 47-49 f6366f1 | 51-57 f6366f1
+26: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+27: 2-5 fa78bfa | 47-49 f6366f1 | 51-56 f6366f1
+28: 2-7 fa78bfa | 47-49 f6366f1 | 51-56 f6366f1
+29: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+30: 2-5 fa78bfa | 47-49 f6366f1 | 51-59 f6366f1
+31: 2-4 fa78bfa | 47-49 f62627a
+32: 2-5 fa78bfa | 47-49 f6366f1 | 51-56 f6366f1
+33: 2-5 fa78bfa | 47-49 f6366f1 | 51-57 f6366f1
+34: 2-7 fa78bfa | 47-49 f62627a
 35: 2-5 fa78bfa | 47-49 f62627a
-36: 2-5 fa78bfa | 47-49 f62627a
-37: 2-5 fa78bfa | 47-49 f62627a
-38: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
-39: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-70 f6366f1
-40: 2-5 fa78bfa | 47-49 f62627a
-41: 2-5 fa78bfa | 47-49 f62627a
-42: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-78 f6366f1
-43: 2-5 fa78bfa | 47-49 f62627a
-44: 2-4 fa78bfa | 47-53 f6366f1 | 55-63 f6366f1
-45: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
-46: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
-47: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
-48: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-49: 2-5 fa78bfa | 47-49 f62627a
-50: 2-7 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
-51: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-52: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
-53: 2-5 fa78bfa | 47-50 f6366f1 | 52-58 f6366f1
-54: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
-55: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-56: 2-5 fa78bfa | 47-53 f6366f1 | 55-57 f6366f1
-57: 2-7 fa78bfa | 47-53 f6366f1 | 55-60 f6366f1
-58: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
-59: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
-60: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
-61: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-71 f6366f1
-62: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
-63: 2-4 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1
-64: 2-4 fa78bfa | 47-55 f6366f1 | 57-60 f6366f1
-65: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-67 f6366f1
-66: 2-5 fa78bfa | 47-55 f6366f1 | 57-65 f6366f1
-67: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-69 f6366f1
-68: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-68 f6366f1
-69: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
-70: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
-71: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
-72: 2-7 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-68 f6366f1
-73: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-74: 2-6 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-75: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-69 f6366f1
-76: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
-77: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-78: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-66 f6366f1
-79: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
-80: 2-5 fa78bfa | 47-49 f62627a
-81: 2-5 fa78bfa | 47-49 f62627a
-82: 2-4 fa78bfa | 47-49 f62627a
-83: 2-5 fa78bfa | 47-49 f62627a
-84: 2-5 fa78bfa | 47-49 f62627a
-85: 2-4 fa78bfa | 47-49 f62627a
-86: 2-5 fa78bfa | 47-49 f62627a
-87: 2-5 fa78bfa | 47-49 f62627a
-88: 2-5 fa78bfa | 47-49 f62627a
-89: 2-5 fa78bfa | 47-49 f62627a
-90: 2-5 fa78bfa | 47-49 f62627a
-91: 2-5 fa78bfa | 47-49 f62627a
-92: 2-5 fa78bfa | 47-49 f62627a
-93: 2-5 fa78bfa | 47-49 f62627a
-94: 2-5 fa78bfa | 47-49 f62627a
-95: 2-5 fa78bfa | 47-49 f62627a
-96: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-73 f6366f1
-97: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-98: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
-99: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-100: 2-7 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-101: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
-102: 2-6 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
-103: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-76 f6366f1
-105: 2-35 f8b8b98
-106: 2-49 f8b8b98"
+36: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+37: 2-4 fa78bfa | 47-49 f6366f1 | 51-54 f6366f1
+38: 2-4 fa78bfa | 47-49 f62627a
+39: 2-4 fa78bfa | 47-49 f6366f1 | 51-58 f6366f1 | 60-63 f6366f1
+40: 2-5 fa78bfa | 47-49 f6366f1 | 51-58 f6366f1 | 60-62 f6366f1
+41: 2-7 fa78bfa | 47-49 f6366f1 | 51-58 f6366f1 | 60-65 f6366f1
+42: 2-4 fa78bfa | 47-58 f6366f1 | 60-63 f6366f1
+43: 2-4 fa78bfa | 47-56 f6366f1 | 58-61 f6366f1
+44: 2-5 fa78bfa | 47-53 f6366f1
+45: 2-4 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
+46: 2-5 fa78bfa | 47-56 f6366f1 | 58-64 f6366f1
+47: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
+48: 2-5 fa78bfa | 47-53 f6366f1
+49: 2-5 fa78bfa | 47-53 f6366f1
+50: 2-5 fa78bfa | 47-56 f6366f1 | 58-63 f6366f1
+51: 2-5 fa78bfa | 47-56 f6366f1 | 58-62 f6366f1
+52: 2-5 fa78bfa | 47-53 f6366f1
+53: 2-4 fa78bfa | 47-53 f6366f1
+54: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
+55: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
+56: 2-5 fa78bfa | 47-49 f62627a
+57: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-69 f6366f1
+58: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-72 f6366f1
+59: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-77 f6366f1
+60: 2-5 fa78bfa | 47-49 f62627a
+61: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
+62: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-74 f6366f1
+63: 2-5 fa78bfa | 47-49 f62627a
+64: 2-5 fa78bfa | 47-49 f62627a
+65: 2-5 fa78bfa | 47-49 f62627a
+66: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-71 f6366f1
+67: 2-5 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-70 f6366f1
+68: 2-5 fa78bfa | 47-49 f62627a
+69: 2-5 fa78bfa | 47-49 f62627a
+70: 2-4 fa78bfa | 47-53 f6366f1 | 55-64 f6366f1 | 66-78 f6366f1
+71: 2-5 fa78bfa | 47-49 f62627a
+72: 2-4 fa78bfa | 47-53 f6366f1 | 55-63 f6366f1
+73: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
+74: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
+75: 2-4 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1
+76: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+77: 2-5 fa78bfa | 47-49 f62627a
+78: 2-7 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
+79: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+80: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
+81: 2-5 fa78bfa | 47-50 f6366f1 | 52-58 f6366f1
+82: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
+83: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+84: 2-5 fa78bfa | 47-53 f6366f1 | 55-57 f6366f1
+85: 2-7 fa78bfa | 47-53 f6366f1 | 55-60 f6366f1
+86: 2-6 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
+87: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-66 f6366f1
+88: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-69 f6366f1
+89: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-71 f6366f1
+90: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1
+91: 2-4 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1
+92: 2-4 fa78bfa | 47-55 f6366f1 | 57-60 f6366f1
+93: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-67 f6366f1
+94: 2-5 fa78bfa | 47-55 f6366f1 | 57-65 f6366f1
+95: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-69 f6366f1
+96: 2-5 fa78bfa | 47-55 f6366f1 | 57-62 f6366f1 | 64-68 f6366f1
+97: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1
+98: 2-5 fa78bfa | 47-53 f6366f1 | 55-61 f6366f1 | 63-68 f6366f1
+99: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+100: 2-5 fa78bfa | 47-49 f62627a
+101: 2-7 fa78bfa | 47-49 f62627a
+102: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+103: 2-6 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-66 f6366f1
+104: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+105: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-73 f6366f1
+106: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-68 f6366f1
+107: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-70 f6366f1
+108: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+109: 2-5 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1
+110: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-65 f6366f1
+111: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-64 f6366f1
+112: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1
+113: 2-5 fa78bfa | 47-49 f62627a
+114: 2-5 fa78bfa | 47-49 f62627a
+115: 2-5 fa78bfa | 47-49 f62627a
+116: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-71 f6366f1
+117: 2-5 fa78bfa | 47-49 f62627a
+118: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1
+119: 2-4 fa78bfa | 47-53 f6366f1 | 55-59 f6366f1 | 61-67 f6366f1 | 69-75 f6366f1
+120: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
+121: 2-7 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-68 f6366f1
+122: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+123: 2-6 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+124: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-69 f6366f1
+125: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-65 f6366f1
+126: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+127: 2-5 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-66 f6366f1
+128: 2-4 fa78bfa | 47-53 f6366f1 | 55-58 f6366f1 | 60-63 f6366f1
+129: 2-5 fa78bfa | 47-49 f62627a
+130: 2-5 fa78bfa | 47-49 f62627a
+131: 2-4 fa78bfa | 47-49 f62627a
+132: 2-5 fa78bfa | 47-49 f62627a
+133: 2-5 fa78bfa | 47-49 f62627a
+134: 2-4 fa78bfa | 47-49 f62627a
+135: 2-5 fa78bfa | 47-49 f62627a
+136: 2-5 fa78bfa | 47-49 f62627a
+137: 2-5 fa78bfa | 47-49 f62627a
+138: 2-5 fa78bfa | 47-49 f62627a
+139: 2-5 fa78bfa | 47-49 f62627a
+140: 2-5 fa78bfa | 47-49 f62627a
+141: 2-5 fa78bfa | 47-49 f62627a
+142: 2-5 fa78bfa | 47-49 f62627a
+143: 2-5 fa78bfa | 47-49 f62627a
+144: 2-5 fa78bfa | 47-49 f62627a
+145: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-73 f6366f1
+146: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+147: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
+148: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+149: 2-7 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+150: 2-4 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-67 f6366f1
+151: 2-6 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-69 f6366f1
+152: 2-5 fa78bfa | 47-53 f6366f1 | 55-62 f6366f1 | 64-76 f6366f1
+154: 2-36 f8b8b98
+155: 2-49 f8b8b98"
 `;
 
 exports[`screen: 'api list' > pt-BR 80 plain 1`] = `
@@ -3368,6 +4495,32 @@ exports[`screen: 'api list' > pt-BR 80 plain 1`] = `
   GET      /customer/marketplace/substrate-…   partner marketplace invoices
   GET      /customer/marketplace/summary       partner marketplace summary
   GET      /customer/me                        whoami
+  GET      /customer/me/ai/keys                ai keys list
+  POST     /customer/me/ai/keys                ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}         ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}         ai keys update
+  GET      /customer/me/ai/limits              ai limits
+  PUT      /customer/me/ai/limits              ai limits set
+  GET      /customer/me/ai/models              ai models
+  GET      /customer/me/ai/notices             api
+  GET      /customer/me/ai/usage               ai usage
+  GET      /customer/me/gpu/catalog            gpu catalog
+  GET      /customer/me/gpu/instances          gpu list
+  POST     /customer/me/gpu/instances          gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}   gpu delete
+  GET      /customer/me/gpu/instances/{uuid}   gpu show
+  POST     /customer/me/gpu/instances/{uuid…   gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   gpu reboot
+  POST     /customer/me/gpu/instances/{uuid…   gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid…   api
+  POST     /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   gpu show
+  GET      /customer/me/gpu/instances/{uuid…   api
+  GET      /customer/me/gpu/ssh-keys           gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys           gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}    gpu ssh-keys remove
   GET      /customer/me/migration-destinati…   destinations list
   GET      /customer/me/migrations             migrations list
   POST     /customer/me/migrations             migrate
@@ -3379,6 +4532,8 @@ exports[`screen: 'api list' > pt-BR 80 plain 1`] = `
   POST     /customer/me/migrations/{uuid}/d…   migrations review
   POST     /customer/me/migrations/{uuid}/r…   migrations retry
   POST     /customer/me/migrations/{uuid}/u…   migrate
+  GET      /customer/me/wallet                 balance
+  GET      /customer/me/wallet/entries         balance entries
   GET      /customer/migrations                partner migrations list
   POST     /customer/migrations                api
   GET      /customer/migrations/{requestUui…   partner migrations show
@@ -3423,6 +4578,27 @@ exports[`screen: 'api list' > pt-BR 80 plain 1`] = `
   POST     /customer/provisions/{uuid}/word…   wordpress update theme
   GET      /customer/provisions/domains/ava…   domains check
   POST     /customer/provisions/simple         partner servers create
+  GET      /customer/usage/accounts            partner usage list
+  POST     /customer/usage/accounts            api
+  DELETE   /customer/usage/accounts/{usageA…   api
+  GET      /customer/usage/accounts/{usageA…   partner usage show
+  PATCH    /customer/usage/accounts/{usageA…   partner usage limits
+  GET      /customer/usage/accounts/{usageA…   partner usage keys
+  POST     /customer/usage/accounts/{usageA…   partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageA…   partner usage machines
+  POST     /customer/usage/accounts/{usageA…   partner usage reactivate
+  POST     /customer/usage/accounts/{usageA…   partner usage open
+  POST     /customer/usage/accounts/{usageA…   partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/…   partner usage spend
+  GET      /customer/usage/accounts/by-exte…   partner usage find
+  GET      /customer/usage/catalog             partner usage catalog
+  POST     /customer/usage/ceilings            api
+  POST     /customer/usage/identity-link-in…   api
+  POST     /customer/usage/identity-link-in…   api
+  GET      /customer/usage/settlements         partner usage settlements
+  POST     /customer/usage/settlements/conf…   api
+  GET      /customer/usage/wallet              partner usage balance
+  GET      /customer/usage/wallet/entries      partner usage balance entries
   POST     /customer/vibe/accounts             partner vibe create
   DELETE   /customer/vibe/accounts/{account…   partner vibe terminate
   GET      /customer/vibe/accounts/{account…   partner vibe show
@@ -3457,7 +4633,7 @@ exports[`screen: 'api list' > pt-BR 80 plain 1`] = `
   PATCH    /customer/webhook-endpoints/{id}    partner webhooks update
   POST     /customer/webhook-endpoints/{id}…   partner webhooks rotate-secret
 
-  101 rotas · 75 com comando próprio
+  150 rotas · 113 com comando próprio
   Qualquer rota responde com "bladecp api <rota>"."
 `;
 
@@ -3478,6 +4654,32 @@ exports[`screen: 'api list' > pt-BR 120 color 1`] = `
   GET      /customer/marketplace/substrate-invoices                                partner marketplace invoices
   GET      /customer/marketplace/summary                                           partner marketplace summary
   GET      /customer/me                                                            whoami
+  GET      /customer/me/ai/keys                                                    ai keys list
+  POST     /customer/me/ai/keys                                                    ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}                                             ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}                                             ai keys update
+  GET      /customer/me/ai/limits                                                  ai limits
+  PUT      /customer/me/ai/limits                                                  ai limits set
+  GET      /customer/me/ai/models                                                  ai models
+  GET      /customer/me/ai/notices                                                 api
+  GET      /customer/me/ai/usage                                                   ai usage
+  GET      /customer/me/gpu/catalog                                                gpu catalog
+  GET      /customer/me/gpu/instances                                              gpu list
+  POST     /customer/me/gpu/instances                                              gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}                                       gpu delete
+  GET      /customer/me/gpu/instances/{uuid}                                       gpu show
+  POST     /customer/me/gpu/instances/{uuid}/hibernate                             gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid}/history                               api
+  POST     /customer/me/gpu/instances/{uuid}/reboot                                gpu reboot
+  POST     /customer/me/gpu/instances/{uuid}/restore                               gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  POST     /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  GET      /customer/me/gpu/instances/{uuid}/sessions                              gpu show
+  GET      /customer/me/gpu/instances/{uuid}/spend                                 gpu show
+  GET      /customer/me/gpu/instances/{uuid}/usage                                 api
+  GET      /customer/me/gpu/ssh-keys                                               gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys                                               gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}                                        gpu ssh-keys remove
   GET      /customer/me/migration-destinations                                     destinations list
   GET      /customer/me/migrations                                                 migrations list
   POST     /customer/me/migrations                                                 migrate
@@ -3489,6 +4691,8 @@ exports[`screen: 'api list' > pt-BR 120 color 1`] = `
   POST     /customer/me/migrations/{uuid}/discovery-review                         migrations review
   POST     /customer/me/migrations/{uuid}/retry                                    migrations retry
   POST     /customer/me/migrations/{uuid}/upload-url                               migrate
+  GET      /customer/me/wallet                                                     balance
+  GET      /customer/me/wallet/entries                                             balance entries
   GET      /customer/migrations                                                    partner migrations list
   POST     /customer/migrations                                                    api
   GET      /customer/migrations/{requestUuid}                                      partner migrations show
@@ -3533,6 +4737,27 @@ exports[`screen: 'api list' > pt-BR 120 color 1`] = `
   POST     /customer/provisions/{uuid}/wordpress/themes/{slug}/update              wordpress update theme
   GET      /customer/provisions/domains/availability                               domains check
   POST     /customer/provisions/simple                                             partner servers create
+  GET      /customer/usage/accounts                                                partner usage list
+  POST     /customer/usage/accounts                                                api
+  DELETE   /customer/usage/accounts/{usageAccountUuid}                             api
+  GET      /customer/usage/accounts/{usageAccountUuid}                             partner usage show
+  PATCH    /customer/usage/accounts/{usageAccountUuid}                             partner usage limits
+  GET      /customer/usage/accounts/{usageAccountUuid}/ai/keys                     partner usage keys
+  POST     /customer/usage/accounts/{usageAccountUuid}/gpu/hibernate-all           partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageAccountUuid}/gpu/instances               partner usage machines
+  POST     /customer/usage/accounts/{usageAccountUuid}/reactivate                  partner usage reactivate
+  POST     /customer/usage/accounts/{usageAccountUuid}/sso-link                    partner usage open
+  POST     /customer/usage/accounts/{usageAccountUuid}/suspend                     partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/usage                                   partner usage spend
+  GET      /customer/usage/accounts/by-external-service/{externalServiceId}        partner usage find
+  GET      /customer/usage/catalog                                                 partner usage catalog
+  POST     /customer/usage/ceilings                                                api
+  POST     /customer/usage/identity-link-intents                                   api
+  POST     /customer/usage/identity-link-intents/{intentId}/exchange               api
+  GET      /customer/usage/settlements                                             partner usage settlements
+  POST     /customer/usage/settlements/confirm                                     api
+  GET      /customer/usage/wallet                                                  partner usage balance
+  GET      /customer/usage/wallet/entries                                          partner usage balance entries
   POST     /customer/vibe/accounts                                                 partner vibe create
   DELETE   /customer/vibe/accounts/{accountId}                                     partner vibe terminate
   GET      /customer/vibe/accounts/{accountId}                                     partner vibe show
@@ -3567,7 +4792,7 @@ exports[`screen: 'api list' > pt-BR 120 color 1`] = `
   PATCH    /customer/webhook-endpoints/{id}                                        partner webhooks update
   POST     /customer/webhook-endpoints/{id}/rotate-secret                          partner webhooks rotate-secret
 
-  101 rotas · 75 com comando próprio
+  150 rotas · 113 com comando próprio
   Qualquer rota responde com "bladecp api <rota>".
 
 --- styles ---
@@ -3586,96 +4811,145 @@ exports[`screen: 'api list' > pt-BR 120 color 1`] = `
 13: 2-4 fa78bfa | 83-89 f6366f1 | 91-101 f6366f1 | 103-110 f6366f1
 14: 2-4 fa78bfa | 83-89 f6366f1 | 91-101 f6366f1 | 103-109 f6366f1
 15: 2-4 fa78bfa | 83-88 f6366f1
-16: 2-4 fa78bfa | 83-94 f6366f1 | 96-99 f6366f1
-17: 2-4 fa78bfa | 83-92 f6366f1 | 94-97 f6366f1
-18: 2-5 fa78bfa | 83-89 f6366f1
-19: 2-4 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
-20: 2-5 fa78bfa | 83-92 f6366f1 | 94-100 f6366f1
-21: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
-22: 2-5 fa78bfa | 83-89 f6366f1
-23: 2-5 fa78bfa | 83-89 f6366f1
-24: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
-25: 2-5 fa78bfa | 83-92 f6366f1 | 94-98 f6366f1
-26: 2-5 fa78bfa | 83-89 f6366f1
-27: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
-28: 2-5 fa78bfa | 83-85 f62627a
-29: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
-30: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-108 f6366f1
-31: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-113 f6366f1
-32: 2-5 fa78bfa | 83-85 f62627a
-33: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
-34: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-110 f6366f1
+16: 2-4 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-94 f6366f1
+17: 2-5 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-96 f6366f1
+18: 2-7 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-96 f6366f1
+19: 2-6 fa78bfa | 83-84 f6366f1 | 86-89 f6366f1 | 91-96 f6366f1
+20: 2-4 fa78bfa | 83-84 f6366f1 | 86-91 f6366f1
+21: 2-4 fa78bfa | 83-84 f6366f1 | 86-91 f6366f1 | 93-95 f6366f1
+22: 2-4 fa78bfa | 83-84 f6366f1 | 86-91 f6366f1
+23: 2-4 fa78bfa | 83-85 f62627a
+24: 2-4 fa78bfa | 83-84 f6366f1 | 86-90 f6366f1
+25: 2-4 fa78bfa | 83-85 f6366f1 | 87-93 f6366f1
+26: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+27: 2-5 fa78bfa | 83-85 f6366f1 | 87-92 f6366f1
+28: 2-7 fa78bfa | 83-85 f6366f1 | 87-92 f6366f1
+29: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+30: 2-5 fa78bfa | 83-85 f6366f1 | 87-95 f6366f1
+31: 2-4 fa78bfa | 83-85 f62627a
+32: 2-5 fa78bfa | 83-85 f6366f1 | 87-92 f6366f1
+33: 2-5 fa78bfa | 83-85 f6366f1 | 87-93 f6366f1
+34: 2-7 fa78bfa | 83-85 f62627a
 35: 2-5 fa78bfa | 83-85 f62627a
-36: 2-5 fa78bfa | 83-85 f62627a
-37: 2-5 fa78bfa | 83-85 f62627a
-38: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
-39: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-106 f6366f1
-40: 2-5 fa78bfa | 83-85 f62627a
-41: 2-5 fa78bfa | 83-85 f62627a
-42: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-114 f6366f1
-43: 2-5 fa78bfa | 83-85 f62627a
-44: 2-4 fa78bfa | 83-89 f6366f1 | 91-99 f6366f1
-45: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
-46: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
-47: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
-48: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-49: 2-5 fa78bfa | 83-85 f62627a
-50: 2-7 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
-51: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-52: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
-53: 2-5 fa78bfa | 83-86 f6366f1 | 88-94 f6366f1
-54: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
-55: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-56: 2-5 fa78bfa | 83-89 f6366f1 | 91-93 f6366f1
-57: 2-7 fa78bfa | 83-89 f6366f1 | 91-96 f6366f1
-58: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
-59: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
-60: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
-61: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-107 f6366f1
-62: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
-63: 2-4 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1
-64: 2-4 fa78bfa | 83-91 f6366f1 | 93-96 f6366f1
-65: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-103 f6366f1
-66: 2-5 fa78bfa | 83-91 f6366f1 | 93-101 f6366f1
-67: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-105 f6366f1
-68: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-104 f6366f1
-69: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
-70: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
-71: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
-72: 2-7 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-104 f6366f1
-73: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-74: 2-6 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-75: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-105 f6366f1
-76: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
-77: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-78: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-102 f6366f1
-79: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
-80: 2-5 fa78bfa | 83-85 f62627a
-81: 2-5 fa78bfa | 83-85 f62627a
-82: 2-4 fa78bfa | 83-85 f62627a
-83: 2-5 fa78bfa | 83-85 f62627a
-84: 2-5 fa78bfa | 83-85 f62627a
-85: 2-4 fa78bfa | 83-85 f62627a
-86: 2-5 fa78bfa | 83-85 f62627a
-87: 2-5 fa78bfa | 83-85 f62627a
-88: 2-5 fa78bfa | 83-85 f62627a
-89: 2-5 fa78bfa | 83-85 f62627a
-90: 2-5 fa78bfa | 83-85 f62627a
-91: 2-5 fa78bfa | 83-85 f62627a
-92: 2-5 fa78bfa | 83-85 f62627a
-93: 2-5 fa78bfa | 83-85 f62627a
-94: 2-5 fa78bfa | 83-85 f62627a
-95: 2-5 fa78bfa | 83-85 f62627a
-96: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-109 f6366f1
-97: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-98: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
-99: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-100: 2-7 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-101: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
-102: 2-6 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
-103: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-112 f6366f1
-105: 2-35 f8b8b98
-106: 2-49 f8b8b98"
+36: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+37: 2-4 fa78bfa | 83-85 f6366f1 | 87-90 f6366f1
+38: 2-4 fa78bfa | 83-85 f62627a
+39: 2-4 fa78bfa | 83-85 f6366f1 | 87-94 f6366f1 | 96-99 f6366f1
+40: 2-5 fa78bfa | 83-85 f6366f1 | 87-94 f6366f1 | 96-98 f6366f1
+41: 2-7 fa78bfa | 83-85 f6366f1 | 87-94 f6366f1 | 96-101 f6366f1
+42: 2-4 fa78bfa | 83-94 f6366f1 | 96-99 f6366f1
+43: 2-4 fa78bfa | 83-92 f6366f1 | 94-97 f6366f1
+44: 2-5 fa78bfa | 83-89 f6366f1
+45: 2-4 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
+46: 2-5 fa78bfa | 83-92 f6366f1 | 94-100 f6366f1
+47: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
+48: 2-5 fa78bfa | 83-89 f6366f1
+49: 2-5 fa78bfa | 83-89 f6366f1
+50: 2-5 fa78bfa | 83-92 f6366f1 | 94-99 f6366f1
+51: 2-5 fa78bfa | 83-92 f6366f1 | 94-98 f6366f1
+52: 2-5 fa78bfa | 83-89 f6366f1
+53: 2-4 fa78bfa | 83-89 f6366f1
+54: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
+55: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
+56: 2-5 fa78bfa | 83-85 f62627a
+57: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-105 f6366f1
+58: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-108 f6366f1
+59: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-113 f6366f1
+60: 2-5 fa78bfa | 83-85 f62627a
+61: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
+62: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-110 f6366f1
+63: 2-5 fa78bfa | 83-85 f62627a
+64: 2-5 fa78bfa | 83-85 f62627a
+65: 2-5 fa78bfa | 83-85 f62627a
+66: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-107 f6366f1
+67: 2-5 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-106 f6366f1
+68: 2-5 fa78bfa | 83-85 f62627a
+69: 2-5 fa78bfa | 83-85 f62627a
+70: 2-4 fa78bfa | 83-89 f6366f1 | 91-100 f6366f1 | 102-114 f6366f1
+71: 2-5 fa78bfa | 83-85 f62627a
+72: 2-4 fa78bfa | 83-89 f6366f1 | 91-99 f6366f1
+73: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
+74: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
+75: 2-4 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1
+76: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+77: 2-5 fa78bfa | 83-85 f62627a
+78: 2-7 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
+79: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+80: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
+81: 2-5 fa78bfa | 83-86 f6366f1 | 88-94 f6366f1
+82: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
+83: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+84: 2-5 fa78bfa | 83-89 f6366f1 | 91-93 f6366f1
+85: 2-7 fa78bfa | 83-89 f6366f1 | 91-96 f6366f1
+86: 2-6 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
+87: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-102 f6366f1
+88: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-105 f6366f1
+89: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-107 f6366f1
+90: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1
+91: 2-4 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1
+92: 2-4 fa78bfa | 83-91 f6366f1 | 93-96 f6366f1
+93: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-103 f6366f1
+94: 2-5 fa78bfa | 83-91 f6366f1 | 93-101 f6366f1
+95: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-105 f6366f1
+96: 2-5 fa78bfa | 83-91 f6366f1 | 93-98 f6366f1 | 100-104 f6366f1
+97: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1
+98: 2-5 fa78bfa | 83-89 f6366f1 | 91-97 f6366f1 | 99-104 f6366f1
+99: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+100: 2-5 fa78bfa | 83-85 f62627a
+101: 2-7 fa78bfa | 83-85 f62627a
+102: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+103: 2-6 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-102 f6366f1
+104: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+105: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-109 f6366f1
+106: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-104 f6366f1
+107: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-106 f6366f1
+108: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+109: 2-5 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1
+110: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-101 f6366f1
+111: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-100 f6366f1
+112: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1
+113: 2-5 fa78bfa | 83-85 f62627a
+114: 2-5 fa78bfa | 83-85 f62627a
+115: 2-5 fa78bfa | 83-85 f62627a
+116: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-107 f6366f1
+117: 2-5 fa78bfa | 83-85 f62627a
+118: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1
+119: 2-4 fa78bfa | 83-89 f6366f1 | 91-95 f6366f1 | 97-103 f6366f1 | 105-111 f6366f1
+120: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
+121: 2-7 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-104 f6366f1
+122: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+123: 2-6 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+124: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-105 f6366f1
+125: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-101 f6366f1
+126: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+127: 2-5 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-102 f6366f1
+128: 2-4 fa78bfa | 83-89 f6366f1 | 91-94 f6366f1 | 96-99 f6366f1
+129: 2-5 fa78bfa | 83-85 f62627a
+130: 2-5 fa78bfa | 83-85 f62627a
+131: 2-4 fa78bfa | 83-85 f62627a
+132: 2-5 fa78bfa | 83-85 f62627a
+133: 2-5 fa78bfa | 83-85 f62627a
+134: 2-4 fa78bfa | 83-85 f62627a
+135: 2-5 fa78bfa | 83-85 f62627a
+136: 2-5 fa78bfa | 83-85 f62627a
+137: 2-5 fa78bfa | 83-85 f62627a
+138: 2-5 fa78bfa | 83-85 f62627a
+139: 2-5 fa78bfa | 83-85 f62627a
+140: 2-5 fa78bfa | 83-85 f62627a
+141: 2-5 fa78bfa | 83-85 f62627a
+142: 2-5 fa78bfa | 83-85 f62627a
+143: 2-5 fa78bfa | 83-85 f62627a
+144: 2-5 fa78bfa | 83-85 f62627a
+145: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-109 f6366f1
+146: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+147: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
+148: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+149: 2-7 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+150: 2-4 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-103 f6366f1
+151: 2-6 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-105 f6366f1
+152: 2-5 fa78bfa | 83-89 f6366f1 | 91-98 f6366f1 | 100-112 f6366f1
+154: 2-36 f8b8b98
+155: 2-49 f8b8b98"
 `;
 
 exports[`screen: 'api list' > pt-BR 120 plain 1`] = `
@@ -3695,6 +4969,32 @@ exports[`screen: 'api list' > pt-BR 120 plain 1`] = `
   GET      /customer/marketplace/substrate-invoices                                partner marketplace invoices
   GET      /customer/marketplace/summary                                           partner marketplace summary
   GET      /customer/me                                                            whoami
+  GET      /customer/me/ai/keys                                                    ai keys list
+  POST     /customer/me/ai/keys                                                    ai keys create
+  DELETE   /customer/me/ai/keys/{uuid}                                             ai keys revoke
+  PATCH    /customer/me/ai/keys/{uuid}                                             ai keys update
+  GET      /customer/me/ai/limits                                                  ai limits
+  PUT      /customer/me/ai/limits                                                  ai limits set
+  GET      /customer/me/ai/models                                                  ai models
+  GET      /customer/me/ai/notices                                                 api
+  GET      /customer/me/ai/usage                                                   ai usage
+  GET      /customer/me/gpu/catalog                                                gpu catalog
+  GET      /customer/me/gpu/instances                                              gpu list
+  POST     /customer/me/gpu/instances                                              gpu create
+  DELETE   /customer/me/gpu/instances/{uuid}                                       gpu delete
+  GET      /customer/me/gpu/instances/{uuid}                                       gpu show
+  POST     /customer/me/gpu/instances/{uuid}/hibernate                             gpu hibernate
+  GET      /customer/me/gpu/instances/{uuid}/history                               api
+  POST     /customer/me/gpu/instances/{uuid}/reboot                                gpu reboot
+  POST     /customer/me/gpu/instances/{uuid}/restore                               gpu restore
+  DELETE   /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  POST     /customer/me/gpu/instances/{uuid}/restore-waiting                       api
+  GET      /customer/me/gpu/instances/{uuid}/sessions                              gpu show
+  GET      /customer/me/gpu/instances/{uuid}/spend                                 gpu show
+  GET      /customer/me/gpu/instances/{uuid}/usage                                 api
+  GET      /customer/me/gpu/ssh-keys                                               gpu ssh-keys list
+  POST     /customer/me/gpu/ssh-keys                                               gpu ssh-keys add
+  DELETE   /customer/me/gpu/ssh-keys/{uuid}                                        gpu ssh-keys remove
   GET      /customer/me/migration-destinations                                     destinations list
   GET      /customer/me/migrations                                                 migrations list
   POST     /customer/me/migrations                                                 migrate
@@ -3706,6 +5006,8 @@ exports[`screen: 'api list' > pt-BR 120 plain 1`] = `
   POST     /customer/me/migrations/{uuid}/discovery-review                         migrations review
   POST     /customer/me/migrations/{uuid}/retry                                    migrations retry
   POST     /customer/me/migrations/{uuid}/upload-url                               migrate
+  GET      /customer/me/wallet                                                     balance
+  GET      /customer/me/wallet/entries                                             balance entries
   GET      /customer/migrations                                                    partner migrations list
   POST     /customer/migrations                                                    api
   GET      /customer/migrations/{requestUuid}                                      partner migrations show
@@ -3750,6 +5052,27 @@ exports[`screen: 'api list' > pt-BR 120 plain 1`] = `
   POST     /customer/provisions/{uuid}/wordpress/themes/{slug}/update              wordpress update theme
   GET      /customer/provisions/domains/availability                               domains check
   POST     /customer/provisions/simple                                             partner servers create
+  GET      /customer/usage/accounts                                                partner usage list
+  POST     /customer/usage/accounts                                                api
+  DELETE   /customer/usage/accounts/{usageAccountUuid}                             api
+  GET      /customer/usage/accounts/{usageAccountUuid}                             partner usage show
+  PATCH    /customer/usage/accounts/{usageAccountUuid}                             partner usage limits
+  GET      /customer/usage/accounts/{usageAccountUuid}/ai/keys                     partner usage keys
+  POST     /customer/usage/accounts/{usageAccountUuid}/gpu/hibernate-all           partner usage hibernate-all
+  GET      /customer/usage/accounts/{usageAccountUuid}/gpu/instances               partner usage machines
+  POST     /customer/usage/accounts/{usageAccountUuid}/reactivate                  partner usage reactivate
+  POST     /customer/usage/accounts/{usageAccountUuid}/sso-link                    partner usage open
+  POST     /customer/usage/accounts/{usageAccountUuid}/suspend                     partner usage suspend
+  GET      /customer/usage/accounts/{uuid}/usage                                   partner usage spend
+  GET      /customer/usage/accounts/by-external-service/{externalServiceId}        partner usage find
+  GET      /customer/usage/catalog                                                 partner usage catalog
+  POST     /customer/usage/ceilings                                                api
+  POST     /customer/usage/identity-link-intents                                   api
+  POST     /customer/usage/identity-link-intents/{intentId}/exchange               api
+  GET      /customer/usage/settlements                                             partner usage settlements
+  POST     /customer/usage/settlements/confirm                                     api
+  GET      /customer/usage/wallet                                                  partner usage balance
+  GET      /customer/usage/wallet/entries                                          partner usage balance entries
   POST     /customer/vibe/accounts                                                 partner vibe create
   DELETE   /customer/vibe/accounts/{accountId}                                     partner vibe terminate
   GET      /customer/vibe/accounts/{accountId}                                     partner vibe show
@@ -3784,7 +5107,7 @@ exports[`screen: 'api list' > pt-BR 120 plain 1`] = `
   PATCH    /customer/webhook-endpoints/{id}                                        partner webhooks update
   POST     /customer/webhook-endpoints/{id}/rotate-secret                          partner webhooks rotate-secret
 
-  101 rotas · 75 com comando próprio
+  150 rotas · 113 com comando próprio
   Qualquer rota responde com "bladecp api <rota>"."
 `;
 

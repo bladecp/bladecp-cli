@@ -38,7 +38,27 @@ exports[`screen: 'help partner webhooks create' > en 40 color 1`] = `
   vibe.account.plan_changed,
   vibe.account.suspended,
   vibe.account.reactivated,
-  vibe.account.terminated.
+  vibe.account.terminated. GPU and AI
+  models sold through WHMCS:
+  usage.account.created,
+  usage.account.updated,
+  usage.account.suspended,
+  usage.account.reactivated,
+  usage.account.terminated,
+  usage.ceiling.low,
+  usage.ceiling.exhausted,
+  usage.ceiling.restored,
+  usage.ceiling.stale,
+  usage.settlements.ready,
+  usage.catalog.changed,
+  partner.wallet.low,
+  partner.wallet.depleted,
+  partner.wallet.restored,
+  gpu.instance.created,
+  gpu.instance.state_changed,
+  gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Each event has a stable ID. A
   delivery can arrive more than once,
   so your system should skip an ID it
@@ -108,35 +128,55 @@ exports[`screen: 'help partner webhooks create' > en 40 color 1`] = `
 34: 2-27 f8b8b98
 35: 2-24 f8b8b98
 36: 2-26 f8b8b98
-37: 2-25 f8b8b98
-38: 2-30 f8b8b98
-39: 2-36 f8b8b98
-40: 2-36 f8b8b98
-41: 2-19 f8b8b98
-43: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-44: 2-2 fa78bfa
-50: 4-38 f8b8b98
-51: 4-25 f8b8b98
-53: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
-54: 2-7 f6366f1
-55: 4-34 f8b8b98
-56: 4-22 f8b8b98
-57: 2-10 f6366f1 | 12-16 f6366f1
-58: 4-23 f8b8b98
-59: 4-27 f8b8b98
-60: 2-7 f6366f1 | 9-21 f6366f1
-61: 4-24 f8b8b98
-62: 2-8 f6366f1
-63: 4-34 f8b8b98
-64: 4-27 f8b8b98
-65: 2-10 f6366f1
-66: 4-18 f8b8b98
-67: 2-4 f6366f1 | 6-11 f6366f1
-68: 4-12 f8b8b98
-69: 2-4 f6366f1 | 6-14 f6366f1
-70: 4-19 f8b8b98
-72: 2-9 f8b8b98 | 12-18 f6366f1 | 20-26 f6366f1 | 28-35 f6366f1
-73: 2-14 f6366f1 | 16-25 f6366f1"
+37: 2-36 f8b8b98
+38: 2-27 f8b8b98
+39: 2-23 f8b8b98
+40: 2-23 f8b8b98
+41: 2-25 f8b8b98
+42: 2-27 f8b8b98
+43: 2-26 f8b8b98
+44: 2-19 f8b8b98
+45: 2-25 f8b8b98
+46: 2-24 f8b8b98
+47: 2-21 f8b8b98
+48: 2-25 f8b8b98
+49: 2-23 f8b8b98
+50: 2-20 f8b8b98
+51: 2-25 f8b8b98
+52: 2-25 f8b8b98
+53: 2-22 f8b8b98
+54: 2-28 f8b8b98
+55: 2-25 f8b8b98
+56: 2-38 f8b8b98
+57: 2-36 f8b8b98
+58: 2-30 f8b8b98
+59: 2-36 f8b8b98
+60: 2-36 f8b8b98
+61: 2-19 f8b8b98
+63: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+64: 2-2 fa78bfa
+70: 4-38 f8b8b98
+71: 4-25 f8b8b98
+73: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
+74: 2-7 f6366f1
+75: 4-34 f8b8b98
+76: 4-22 f8b8b98
+77: 2-10 f6366f1 | 12-16 f6366f1
+78: 4-23 f8b8b98
+79: 4-27 f8b8b98
+80: 2-7 f6366f1 | 9-21 f6366f1
+81: 4-24 f8b8b98
+82: 2-8 f6366f1
+83: 4-34 f8b8b98
+84: 4-27 f8b8b98
+85: 2-10 f6366f1
+86: 4-18 f8b8b98
+87: 2-4 f6366f1 | 6-11 f6366f1
+88: 4-12 f8b8b98
+89: 2-4 f6366f1 | 6-14 f6366f1
+90: 4-19 f8b8b98
+92: 2-9 f8b8b98 | 12-18 f6366f1 | 20-26 f6366f1 | 28-35 f6366f1
+93: 2-14 f6366f1 | 16-25 f6366f1"
 `;
 
 exports[`screen: 'help partner webhooks create' > en 40 plain 1`] = `
@@ -177,7 +217,27 @@ exports[`screen: 'help partner webhooks create' > en 40 plain 1`] = `
   vibe.account.plan_changed,
   vibe.account.suspended,
   vibe.account.reactivated,
-  vibe.account.terminated.
+  vibe.account.terminated. GPU and AI
+  models sold through WHMCS:
+  usage.account.created,
+  usage.account.updated,
+  usage.account.suspended,
+  usage.account.reactivated,
+  usage.account.terminated,
+  usage.ceiling.low,
+  usage.ceiling.exhausted,
+  usage.ceiling.restored,
+  usage.ceiling.stale,
+  usage.settlements.ready,
+  usage.catalog.changed,
+  partner.wallet.low,
+  partner.wallet.depleted,
+  partner.wallet.restored,
+  gpu.instance.created,
+  gpu.instance.state_changed,
+  gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Each event has a stable ID. A
   delivery can arrive more than once,
   so your system should skip an ID it
@@ -236,7 +296,14 @@ exports[`screen: 'help partner webhooks create' > en 80 color 1`] = `
   provision.suspended, provision.unsuspended, provision.terminated,
   invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded,
   vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended,
-  vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.reactivated, vibe.account.terminated. GPU and AI models sold
+  through WHMCS: usage.account.created, usage.account.updated,
+  usage.account.suspended, usage.account.reactivated, usage.account.terminated,
+  usage.ceiling.low, usage.ceiling.exhausted, usage.ceiling.restored,
+  usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored,
+  gpu.instance.created, gpu.instance.state_changed, gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created, ai.key.revoked, ai.key.cap_reached.
   Each event has a stable ID. A delivery can arrive more than once, so your
   system should skip an ID it already processed.
 
@@ -273,22 +340,29 @@ exports[`screen: 'help partner webhooks create' > en 80 color 1`] = `
 16: 2-66 f8b8b98
 17: 2-78 f8b8b98
 18: 2-75 f8b8b98
-19: 2-51 f8b8b98
-20: 2-74 f8b8b98
-21: 2-47 f8b8b98
-23: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-24: 2-2 fa78bfa
-26: 4-61 f8b8b98
-28: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-29: 2-7 f6366f1 | 25-75 f8b8b98
-30: 2-10 f6366f1 | 12-16 f6366f1 | 25-69 f8b8b98
-31: 2-7 f6366f1 | 9-21 f6366f1 | 25-45 f8b8b98
-32: 2-8 f6366f1 | 25-73 f8b8b98
-33: 25-30 f8b8b98
-34: 2-10 f6366f1 | 25-39 f8b8b98
-35: 2-4 f6366f1 | 6-11 f6366f1 | 25-33 f8b8b98
-36: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
-38: 2-9 f8b8b98 | 12-18 f6366f1 | 20-26 f6366f1 | 28-35 f6366f1 | 37-49 f6366f1 | 51-60 f6366f1"
+19: 2-74 f8b8b98
+20: 2-61 f8b8b98
+21: 2-78 f8b8b98
+22: 2-68 f8b8b98
+23: 2-69 f8b8b98
+24: 2-70 f8b8b98
+25: 2-75 f8b8b98
+26: 2-74 f8b8b98
+27: 2-74 f8b8b98
+28: 2-47 f8b8b98
+30: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+31: 2-2 fa78bfa
+33: 4-61 f8b8b98
+35: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+36: 2-7 f6366f1 | 25-75 f8b8b98
+37: 2-10 f6366f1 | 12-16 f6366f1 | 25-69 f8b8b98
+38: 2-7 f6366f1 | 9-21 f6366f1 | 25-45 f8b8b98
+39: 2-8 f6366f1 | 25-73 f8b8b98
+40: 25-30 f8b8b98
+41: 2-10 f6366f1 | 25-39 f8b8b98
+42: 2-4 f6366f1 | 6-11 f6366f1 | 25-33 f8b8b98
+43: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+45: 2-9 f8b8b98 | 12-18 f6366f1 | 20-26 f6366f1 | 28-35 f6366f1 | 37-49 f6366f1 | 51-60 f6366f1"
 `;
 
 exports[`screen: 'help partner webhooks create' > en 80 plain 1`] = `
@@ -311,7 +385,14 @@ exports[`screen: 'help partner webhooks create' > en 80 plain 1`] = `
   provision.suspended, provision.unsuspended, provision.terminated,
   invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded,
   vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended,
-  vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.reactivated, vibe.account.terminated. GPU and AI models sold
+  through WHMCS: usage.account.created, usage.account.updated,
+  usage.account.suspended, usage.account.reactivated, usage.account.terminated,
+  usage.ceiling.low, usage.ceiling.exhausted, usage.ceiling.restored,
+  usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored,
+  gpu.instance.created, gpu.instance.state_changed, gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created, ai.key.revoked, ai.key.cap_reached.
   Each event has a stable ID. A delivery can arrive more than once, so your
   system should skip an ID it already processed.
 
@@ -351,7 +432,13 @@ exports[`screen: 'help partner webhooks create' > en 120 color 1`] = `
   Event types: provision.created, provision.status.changed, provision.suspended,
   provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded,
   subscription.downgraded, vibe.account.activated, vibe.account.plan_changed,
-  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated. GPU and AI models sold
+  through WHMCS: usage.account.created, usage.account.updated, usage.account.suspended,
+  usage.account.reactivated, usage.account.terminated, usage.ceiling.low, usage.ceiling.exhausted,
+  usage.ceiling.restored, usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored, gpu.instance.created,
+  gpu.instance.state_changed, gpu.instance.hibernated, gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Each event has a stable ID. A delivery can arrive more than once, so your system should skip an
   ID it already processed.
 
@@ -385,21 +472,27 @@ exports[`screen: 'help partner webhooks create' > en 120 color 1`] = `
 14: 2-79 f8b8b98
 15: 2-98 f8b8b98
 16: 2-76 f8b8b98
-17: 2-75 f8b8b98
-18: 2-96 f8b8b98
-19: 2-25 f8b8b98
-21: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-22: 2-2 fa78bfa
-24: 4-61 f8b8b98
-26: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-27: 2-7 f6366f1 | 25-75 f8b8b98
-28: 2-10 f6366f1 | 12-16 f6366f1 | 25-69 f8b8b98
-29: 2-7 f6366f1 | 9-21 f6366f1 | 25-45 f8b8b98
-30: 2-8 f6366f1 | 25-80 f8b8b98
-31: 2-10 f6366f1 | 25-39 f8b8b98
-32: 2-4 f6366f1 | 6-11 f6366f1 | 25-33 f8b8b98
-33: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
-35: 2-9 f8b8b98 | 12-18 f6366f1 | 20-26 f6366f1 | 28-35 f6366f1 | 37-49 f6366f1 | 51-60 f6366f1"
+17: 2-98 f8b8b98
+18: 2-86 f8b8b98
+19: 2-97 f8b8b98
+20: 2-93 f8b8b98
+21: 2-92 f8b8b98
+22: 2-91 f8b8b98
+23: 2-36 f8b8b98
+24: 2-96 f8b8b98
+25: 2-25 f8b8b98
+27: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+28: 2-2 fa78bfa
+30: 4-61 f8b8b98
+32: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+33: 2-7 f6366f1 | 25-75 f8b8b98
+34: 2-10 f6366f1 | 12-16 f6366f1 | 25-69 f8b8b98
+35: 2-7 f6366f1 | 9-21 f6366f1 | 25-45 f8b8b98
+36: 2-8 f6366f1 | 25-80 f8b8b98
+37: 2-10 f6366f1 | 25-39 f8b8b98
+38: 2-4 f6366f1 | 6-11 f6366f1 | 25-33 f8b8b98
+39: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+41: 2-9 f8b8b98 | 12-18 f6366f1 | 20-26 f6366f1 | 28-35 f6366f1 | 37-49 f6366f1 | 51-60 f6366f1"
 `;
 
 exports[`screen: 'help partner webhooks create' > en 120 plain 1`] = `
@@ -420,7 +513,13 @@ exports[`screen: 'help partner webhooks create' > en 120 plain 1`] = `
   Event types: provision.created, provision.status.changed, provision.suspended,
   provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded,
   subscription.downgraded, vibe.account.activated, vibe.account.plan_changed,
-  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated. GPU and AI models sold
+  through WHMCS: usage.account.created, usage.account.updated, usage.account.suspended,
+  usage.account.reactivated, usage.account.terminated, usage.ceiling.low, usage.ceiling.exhausted,
+  usage.ceiling.restored, usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored, gpu.instance.created,
+  gpu.instance.state_changed, gpu.instance.hibernated, gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Each event has a stable ID. A delivery can arrive more than once, so your system should skip an
   ID it already processed.
 
@@ -480,7 +579,27 @@ exports[`screen: 'help partner webhooks create' > es 40 color 1`] = `
   vibe.account.plan_changed,
   vibe.account.suspended,
   vibe.account.reactivated,
-  vibe.account.terminated.
+  vibe.account.terminated. GPU y
+  modelos de IA vendidos por WHMCS:
+  usage.account.created,
+  usage.account.updated,
+  usage.account.suspended,
+  usage.account.reactivated,
+  usage.account.terminated,
+  usage.ceiling.low,
+  usage.ceiling.exhausted,
+  usage.ceiling.restored,
+  usage.ceiling.stale,
+  usage.settlements.ready,
+  usage.catalog.changed,
+  partner.wallet.low,
+  partner.wallet.depleted,
+  partner.wallet.restored,
+  gpu.instance.created,
+  gpu.instance.state_changed,
+  gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Cada evento tiene un ID estable. Una
   entrega puede llegar más de una vez,
   así que tu sistema debe ignorar un ID
@@ -551,35 +670,55 @@ exports[`screen: 'help partner webhooks create' > es 40 color 1`] = `
 35: 2-27 f8b8b98
 36: 2-24 f8b8b98
 37: 2-26 f8b8b98
-38: 2-25 f8b8b98
-39: 2-37 f8b8b98
-40: 2-37 f8b8b98
-41: 2-38 f8b8b98
-42: 2-16 f8b8b98
-44: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-45: 2-2 fa78bfa
-51: 4-38 f8b8b98
-52: 4-31 f8b8b98
-54: 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f414156 | 25-25 f3f3f53 | 26-26 f3c3c50 | 27-27 f3a3a4d | 28-28 f37374a | 29-29 f353547 | 30-30 f323243 | 31-31 f303040 | 32-32 f2d2d3d | 33-33 f2b2b3a | 34-34 f282837 | 35-35 f262634 | 36-36 f232331 | 37-37 f21212e | 38-38 f1e1e2b
-55: 2-7 f6366f1
-56: 4-35 f8b8b98
-57: 4-24 f8b8b98
-58: 2-10 f6366f1 | 12-16 f6366f1
-59: 4-38 f8b8b98
-60: 4-27 f8b8b98
-61: 2-7 f6366f1 | 9-21 f6366f1
-62: 4-25 f8b8b98
-63: 2-8 f6366f1
-64: 4-37 f8b8b98
-65: 4-27 f8b8b98
-66: 2-10 f6366f1
-67: 4-23 f8b8b98
-68: 2-4 f6366f1 | 6-11 f6366f1
-69: 4-19 f8b8b98
-70: 2-4 f6366f1 | 6-14 f6366f1
-71: 4-21 f8b8b98
-73: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1
-74: 2-14 f6366f1 | 16-25 f6366f1"
+38: 2-31 f8b8b98
+39: 2-34 f8b8b98
+40: 2-23 f8b8b98
+41: 2-23 f8b8b98
+42: 2-25 f8b8b98
+43: 2-27 f8b8b98
+44: 2-26 f8b8b98
+45: 2-19 f8b8b98
+46: 2-25 f8b8b98
+47: 2-24 f8b8b98
+48: 2-21 f8b8b98
+49: 2-25 f8b8b98
+50: 2-23 f8b8b98
+51: 2-20 f8b8b98
+52: 2-25 f8b8b98
+53: 2-25 f8b8b98
+54: 2-22 f8b8b98
+55: 2-28 f8b8b98
+56: 2-25 f8b8b98
+57: 2-38 f8b8b98
+58: 2-36 f8b8b98
+59: 2-37 f8b8b98
+60: 2-37 f8b8b98
+61: 2-38 f8b8b98
+62: 2-16 f8b8b98
+64: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+65: 2-2 fa78bfa
+71: 4-38 f8b8b98
+72: 4-31 f8b8b98
+74: 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f414156 | 25-25 f3f3f53 | 26-26 f3c3c50 | 27-27 f3a3a4d | 28-28 f37374a | 29-29 f353547 | 30-30 f323243 | 31-31 f303040 | 32-32 f2d2d3d | 33-33 f2b2b3a | 34-34 f282837 | 35-35 f262634 | 36-36 f232331 | 37-37 f21212e | 38-38 f1e1e2b
+75: 2-7 f6366f1
+76: 4-35 f8b8b98
+77: 4-24 f8b8b98
+78: 2-10 f6366f1 | 12-16 f6366f1
+79: 4-38 f8b8b98
+80: 4-27 f8b8b98
+81: 2-7 f6366f1 | 9-21 f6366f1
+82: 4-25 f8b8b98
+83: 2-8 f6366f1
+84: 4-37 f8b8b98
+85: 4-27 f8b8b98
+86: 2-10 f6366f1
+87: 4-23 f8b8b98
+88: 2-4 f6366f1 | 6-11 f6366f1
+89: 4-19 f8b8b98
+90: 2-4 f6366f1 | 6-14 f6366f1
+91: 4-21 f8b8b98
+93: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1
+94: 2-14 f6366f1 | 16-25 f6366f1"
 `;
 
 exports[`screen: 'help partner webhooks create' > es 40 plain 1`] = `
@@ -621,7 +760,27 @@ exports[`screen: 'help partner webhooks create' > es 40 plain 1`] = `
   vibe.account.plan_changed,
   vibe.account.suspended,
   vibe.account.reactivated,
-  vibe.account.terminated.
+  vibe.account.terminated. GPU y
+  modelos de IA vendidos por WHMCS:
+  usage.account.created,
+  usage.account.updated,
+  usage.account.suspended,
+  usage.account.reactivated,
+  usage.account.terminated,
+  usage.ceiling.low,
+  usage.ceiling.exhausted,
+  usage.ceiling.restored,
+  usage.ceiling.stale,
+  usage.settlements.ready,
+  usage.catalog.changed,
+  partner.wallet.low,
+  partner.wallet.depleted,
+  partner.wallet.restored,
+  gpu.instance.created,
+  gpu.instance.state_changed,
+  gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Cada evento tiene un ID estable. Una
   entrega puede llegar más de una vez,
   así que tu sistema debe ignorar un ID
@@ -681,7 +840,14 @@ exports[`screen: 'help partner webhooks create' > es 80 color 1`] = `
   provision.suspended, provision.unsuspended, provision.terminated,
   invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded,
   vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended,
-  vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.reactivated, vibe.account.terminated. GPU y modelos de IA
+  vendidos por WHMCS: usage.account.created, usage.account.updated,
+  usage.account.suspended, usage.account.reactivated, usage.account.terminated,
+  usage.ceiling.low, usage.ceiling.exhausted, usage.ceiling.restored,
+  usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored,
+  gpu.instance.created, gpu.instance.state_changed, gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created, ai.key.revoked, ai.key.cap_reached.
   Cada evento tiene un ID estable. Una entrega puede llegar más de una vez, así
   que tu sistema debe ignorar un ID que ya procesó.
 
@@ -720,23 +886,30 @@ exports[`screen: 'help partner webhooks create' > es 80 color 1`] = `
 17: 2-66 f8b8b98
 18: 2-78 f8b8b98
 19: 2-75 f8b8b98
-20: 2-51 f8b8b98
-21: 2-78 f8b8b98
-22: 2-50 f8b8b98
-24: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-25: 2-2 fa78bfa
-27: 4-67 f8b8b98
-29: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
-30: 2-7 f6366f1 | 25-78 f8b8b98
-31: 2-10 f6366f1 | 12-16 f6366f1 | 25-59 f8b8b98
-32: 25-48 f8b8b98
-33: 2-7 f6366f1 | 9-21 f6366f1 | 25-46 f8b8b98
-34: 2-8 f6366f1 | 25-74 f8b8b98
-35: 25-32 f8b8b98
-36: 2-10 f6366f1 | 25-44 f8b8b98
-37: 2-4 f6366f1 | 6-11 f6366f1 | 25-40 f8b8b98
-38: 2-4 f6366f1 | 6-14 f6366f1 | 25-42 f8b8b98
-40: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1 | 40-52 f6366f1 | 54-63 f6366f1"
+20: 2-71 f8b8b98
+21: 2-66 f8b8b98
+22: 2-78 f8b8b98
+23: 2-68 f8b8b98
+24: 2-69 f8b8b98
+25: 2-70 f8b8b98
+26: 2-75 f8b8b98
+27: 2-74 f8b8b98
+28: 2-78 f8b8b98
+29: 2-50 f8b8b98
+31: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+32: 2-2 fa78bfa
+34: 4-67 f8b8b98
+36: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
+37: 2-7 f6366f1 | 25-78 f8b8b98
+38: 2-10 f6366f1 | 12-16 f6366f1 | 25-59 f8b8b98
+39: 25-48 f8b8b98
+40: 2-7 f6366f1 | 9-21 f6366f1 | 25-46 f8b8b98
+41: 2-8 f6366f1 | 25-74 f8b8b98
+42: 25-32 f8b8b98
+43: 2-10 f6366f1 | 25-44 f8b8b98
+44: 2-4 f6366f1 | 6-11 f6366f1 | 25-40 f8b8b98
+45: 2-4 f6366f1 | 6-14 f6366f1 | 25-42 f8b8b98
+47: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1 | 40-52 f6366f1 | 54-63 f6366f1"
 `;
 
 exports[`screen: 'help partner webhooks create' > es 80 plain 1`] = `
@@ -760,7 +933,14 @@ exports[`screen: 'help partner webhooks create' > es 80 plain 1`] = `
   provision.suspended, provision.unsuspended, provision.terminated,
   invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded,
   vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended,
-  vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.reactivated, vibe.account.terminated. GPU y modelos de IA
+  vendidos por WHMCS: usage.account.created, usage.account.updated,
+  usage.account.suspended, usage.account.reactivated, usage.account.terminated,
+  usage.ceiling.low, usage.ceiling.exhausted, usage.ceiling.restored,
+  usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored,
+  gpu.instance.created, gpu.instance.state_changed, gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created, ai.key.revoked, ai.key.cap_reached.
   Cada evento tiene un ID estable. Una entrega puede llegar más de una vez, así
   que tu sistema debe ignorar un ID que ya procesó.
 
@@ -801,7 +981,13 @@ exports[`screen: 'help partner webhooks create' > es 120 color 1`] = `
   Tipos de evento: provision.created, provision.status.changed, provision.suspended,
   provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded,
   subscription.downgraded, vibe.account.activated, vibe.account.plan_changed,
-  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated. GPU y modelos de IA
+  vendidos por WHMCS: usage.account.created, usage.account.updated, usage.account.suspended,
+  usage.account.reactivated, usage.account.terminated, usage.ceiling.low, usage.ceiling.exhausted,
+  usage.ceiling.restored, usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored, gpu.instance.created,
+  gpu.instance.state_changed, gpu.instance.hibernated, gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Cada evento tiene un ID estable. Una entrega puede llegar más de una vez, así que tu sistema debe
   ignorar un ID que ya procesó.
 
@@ -835,21 +1021,27 @@ exports[`screen: 'help partner webhooks create' > es 120 color 1`] = `
 14: 2-83 f8b8b98
 15: 2-98 f8b8b98
 16: 2-76 f8b8b98
-17: 2-75 f8b8b98
-18: 2-98 f8b8b98
-19: 2-30 f8b8b98
-21: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-22: 2-2 fa78bfa
-24: 4-67 f8b8b98
-26: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
-27: 2-7 f6366f1 | 25-78 f8b8b98
-28: 2-10 f6366f1 | 12-16 f6366f1 | 25-84 f8b8b98
-29: 2-7 f6366f1 | 9-21 f6366f1 | 25-46 f8b8b98
-30: 2-8 f6366f1 | 25-83 f8b8b98
-31: 2-10 f6366f1 | 25-44 f8b8b98
-32: 2-4 f6366f1 | 6-11 f6366f1 | 25-40 f8b8b98
-33: 2-4 f6366f1 | 6-14 f6366f1 | 25-42 f8b8b98
-35: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1 | 40-52 f6366f1 | 54-63 f6366f1"
+17: 2-95 f8b8b98
+18: 2-91 f8b8b98
+19: 2-97 f8b8b98
+20: 2-93 f8b8b98
+21: 2-92 f8b8b98
+22: 2-91 f8b8b98
+23: 2-36 f8b8b98
+24: 2-98 f8b8b98
+25: 2-30 f8b8b98
+27: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+28: 2-2 fa78bfa
+30: 4-67 f8b8b98
+32: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
+33: 2-7 f6366f1 | 25-78 f8b8b98
+34: 2-10 f6366f1 | 12-16 f6366f1 | 25-84 f8b8b98
+35: 2-7 f6366f1 | 9-21 f6366f1 | 25-46 f8b8b98
+36: 2-8 f6366f1 | 25-83 f8b8b98
+37: 2-10 f6366f1 | 25-44 f8b8b98
+38: 2-4 f6366f1 | 6-11 f6366f1 | 25-40 f8b8b98
+39: 2-4 f6366f1 | 6-14 f6366f1 | 25-42 f8b8b98
+41: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1 | 40-52 f6366f1 | 54-63 f6366f1"
 `;
 
 exports[`screen: 'help partner webhooks create' > es 120 plain 1`] = `
@@ -870,7 +1062,13 @@ exports[`screen: 'help partner webhooks create' > es 120 plain 1`] = `
   Tipos de evento: provision.created, provision.status.changed, provision.suspended,
   provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded,
   subscription.downgraded, vibe.account.activated, vibe.account.plan_changed,
-  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated. GPU y modelos de IA
+  vendidos por WHMCS: usage.account.created, usage.account.updated, usage.account.suspended,
+  usage.account.reactivated, usage.account.terminated, usage.ceiling.low, usage.ceiling.exhausted,
+  usage.ceiling.restored, usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored, gpu.instance.created,
+  gpu.instance.state_changed, gpu.instance.hibernated, gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Cada evento tiene un ID estable. Una entrega puede llegar más de una vez, así que tu sistema debe
   ignorar un ID que ya procesó.
 
@@ -929,7 +1127,27 @@ exports[`screen: 'help partner webhooks create' > pt-BR 40 color 1`] = `
   vibe.account.plan_changed,
   vibe.account.suspended,
   vibe.account.reactivated,
-  vibe.account.terminated.
+  vibe.account.terminated. GPU e
+  modelos de IA vendidos pelo WHMCS:
+  usage.account.created,
+  usage.account.updated,
+  usage.account.suspended,
+  usage.account.reactivated,
+  usage.account.terminated,
+  usage.ceiling.low,
+  usage.ceiling.exhausted,
+  usage.ceiling.restored,
+  usage.ceiling.stale,
+  usage.settlements.ready,
+  usage.catalog.changed,
+  partner.wallet.low,
+  partner.wallet.depleted,
+  partner.wallet.restored,
+  gpu.instance.created,
+  gpu.instance.state_changed,
+  gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Cada evento tem um ID estável. Uma
   entrega pode chegar mais de uma vez,
   então o seu sistema deve ignorar um
@@ -999,35 +1217,55 @@ exports[`screen: 'help partner webhooks create' > pt-BR 40 color 1`] = `
 34: 2-27 f8b8b98
 35: 2-24 f8b8b98
 36: 2-26 f8b8b98
-37: 2-25 f8b8b98
+37: 2-31 f8b8b98
 38: 2-35 f8b8b98
-39: 2-37 f8b8b98
-40: 2-36 f8b8b98
-41: 2-21 f8b8b98
-43: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-44: 2-2 fa78bfa
-50: 4-34 f8b8b98
-51: 4-35 f8b8b98
-53: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
-54: 2-7 f6366f1
-55: 4-35 f8b8b98
-56: 4-25 f8b8b98
-57: 2-10 f6366f1 | 12-16 f6366f1
-58: 4-26 f8b8b98
-59: 4-27 f8b8b98
-60: 2-7 f6366f1 | 9-21 f6366f1
-61: 4-23 f8b8b98
-62: 2-8 f6366f1
-63: 4-38 f8b8b98
-64: 4-26 f8b8b98
-65: 2-10 f6366f1
-66: 4-22 f8b8b98
-67: 2-4 f6366f1 | 6-11 f6366f1
-68: 4-18 f8b8b98
-69: 2-4 f6366f1 | 6-14 f6366f1
-70: 4-19 f8b8b98
-72: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1
-73: 2-14 f6366f1 | 16-25 f6366f1"
+39: 2-23 f8b8b98
+40: 2-23 f8b8b98
+41: 2-25 f8b8b98
+42: 2-27 f8b8b98
+43: 2-26 f8b8b98
+44: 2-19 f8b8b98
+45: 2-25 f8b8b98
+46: 2-24 f8b8b98
+47: 2-21 f8b8b98
+48: 2-25 f8b8b98
+49: 2-23 f8b8b98
+50: 2-20 f8b8b98
+51: 2-25 f8b8b98
+52: 2-25 f8b8b98
+53: 2-22 f8b8b98
+54: 2-28 f8b8b98
+55: 2-25 f8b8b98
+56: 2-38 f8b8b98
+57: 2-36 f8b8b98
+58: 2-35 f8b8b98
+59: 2-37 f8b8b98
+60: 2-36 f8b8b98
+61: 2-21 f8b8b98
+63: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+64: 2-2 fa78bfa
+70: 4-34 f8b8b98
+71: 4-35 f8b8b98
+73: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
+74: 2-7 f6366f1
+75: 4-35 f8b8b98
+76: 4-25 f8b8b98
+77: 2-10 f6366f1 | 12-16 f6366f1
+78: 4-26 f8b8b98
+79: 4-27 f8b8b98
+80: 2-7 f6366f1 | 9-21 f6366f1
+81: 4-23 f8b8b98
+82: 2-8 f6366f1
+83: 4-38 f8b8b98
+84: 4-26 f8b8b98
+85: 2-10 f6366f1
+86: 4-22 f8b8b98
+87: 2-4 f6366f1 | 6-11 f6366f1
+88: 4-18 f8b8b98
+89: 2-4 f6366f1 | 6-14 f6366f1
+90: 4-19 f8b8b98
+92: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1
+93: 2-14 f6366f1 | 16-25 f6366f1"
 `;
 
 exports[`screen: 'help partner webhooks create' > pt-BR 40 plain 1`] = `
@@ -1068,7 +1306,27 @@ exports[`screen: 'help partner webhooks create' > pt-BR 40 plain 1`] = `
   vibe.account.plan_changed,
   vibe.account.suspended,
   vibe.account.reactivated,
-  vibe.account.terminated.
+  vibe.account.terminated. GPU e
+  modelos de IA vendidos pelo WHMCS:
+  usage.account.created,
+  usage.account.updated,
+  usage.account.suspended,
+  usage.account.reactivated,
+  usage.account.terminated,
+  usage.ceiling.low,
+  usage.ceiling.exhausted,
+  usage.ceiling.restored,
+  usage.ceiling.stale,
+  usage.settlements.ready,
+  usage.catalog.changed,
+  partner.wallet.low,
+  partner.wallet.depleted,
+  partner.wallet.restored,
+  gpu.instance.created,
+  gpu.instance.state_changed,
+  gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Cada evento tem um ID estável. Uma
   entrega pode chegar mais de uma vez,
   então o seu sistema deve ignorar um
@@ -1128,7 +1386,14 @@ exports[`screen: 'help partner webhooks create' > pt-BR 80 color 1`] = `
   provision.suspended, provision.unsuspended, provision.terminated,
   invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded,
   vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended,
-  vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.reactivated, vibe.account.terminated. GPU e modelos de IA
+  vendidos pelo WHMCS: usage.account.created, usage.account.updated,
+  usage.account.suspended, usage.account.reactivated, usage.account.terminated,
+  usage.ceiling.low, usage.ceiling.exhausted, usage.ceiling.restored,
+  usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored,
+  gpu.instance.created, gpu.instance.state_changed, gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created, ai.key.revoked, ai.key.cap_reached.
   Cada evento tem um ID estável. Uma entrega pode chegar mais de uma vez, então
   o seu sistema deve ignorar um ID que já processou.
 
@@ -1167,23 +1432,30 @@ exports[`screen: 'help partner webhooks create' > pt-BR 80 color 1`] = `
 17: 2-66 f8b8b98
 18: 2-78 f8b8b98
 19: 2-75 f8b8b98
-20: 2-51 f8b8b98
-21: 2-78 f8b8b98
-22: 2-51 f8b8b98
-24: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-25: 2-2 fa78bfa
-27: 4-67 f8b8b98
-29: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-30: 2-7 f6366f1 | 25-68 f8b8b98
-31: 25-34 f8b8b98
-32: 2-10 f6366f1 | 12-16 f6366f1 | 25-72 f8b8b98
-33: 2-7 f6366f1 | 9-21 f6366f1 | 25-44 f8b8b98
-34: 2-8 f6366f1 | 25-74 f8b8b98
-35: 25-32 f8b8b98
-36: 2-10 f6366f1 | 25-43 f8b8b98
-37: 2-4 f6366f1 | 6-11 f6366f1 | 25-39 f8b8b98
-38: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
-40: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1 | 40-52 f6366f1 | 54-63 f6366f1"
+20: 2-71 f8b8b98
+21: 2-67 f8b8b98
+22: 2-78 f8b8b98
+23: 2-68 f8b8b98
+24: 2-69 f8b8b98
+25: 2-70 f8b8b98
+26: 2-75 f8b8b98
+27: 2-74 f8b8b98
+28: 2-78 f8b8b98
+29: 2-51 f8b8b98
+31: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+32: 2-2 fa78bfa
+34: 4-67 f8b8b98
+36: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+37: 2-7 f6366f1 | 25-68 f8b8b98
+38: 25-34 f8b8b98
+39: 2-10 f6366f1 | 12-16 f6366f1 | 25-72 f8b8b98
+40: 2-7 f6366f1 | 9-21 f6366f1 | 25-44 f8b8b98
+41: 2-8 f6366f1 | 25-74 f8b8b98
+42: 25-32 f8b8b98
+43: 2-10 f6366f1 | 25-43 f8b8b98
+44: 2-4 f6366f1 | 6-11 f6366f1 | 25-39 f8b8b98
+45: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+47: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1 | 40-52 f6366f1 | 54-63 f6366f1"
 `;
 
 exports[`screen: 'help partner webhooks create' > pt-BR 80 plain 1`] = `
@@ -1207,7 +1479,14 @@ exports[`screen: 'help partner webhooks create' > pt-BR 80 plain 1`] = `
   provision.suspended, provision.unsuspended, provision.terminated,
   invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded,
   vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended,
-  vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.reactivated, vibe.account.terminated. GPU e modelos de IA
+  vendidos pelo WHMCS: usage.account.created, usage.account.updated,
+  usage.account.suspended, usage.account.reactivated, usage.account.terminated,
+  usage.ceiling.low, usage.ceiling.exhausted, usage.ceiling.restored,
+  usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored,
+  gpu.instance.created, gpu.instance.state_changed, gpu.instance.hibernated,
+  gpu.instance.deleted, ai.key.created, ai.key.revoked, ai.key.cap_reached.
   Cada evento tem um ID estável. Uma entrega pode chegar mais de uma vez, então
   o seu sistema deve ignorar um ID que já processou.
 
@@ -1248,7 +1527,13 @@ exports[`screen: 'help partner webhooks create' > pt-BR 120 color 1`] = `
   Tipos de evento: provision.created, provision.status.changed, provision.suspended,
   provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded,
   subscription.downgraded, vibe.account.activated, vibe.account.plan_changed,
-  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated. GPU e modelos de IA
+  vendidos pelo WHMCS: usage.account.created, usage.account.updated, usage.account.suspended,
+  usage.account.reactivated, usage.account.terminated, usage.ceiling.low, usage.ceiling.exhausted,
+  usage.ceiling.restored, usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored, gpu.instance.created,
+  gpu.instance.state_changed, gpu.instance.hibernated, gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Cada evento tem um ID estável. Uma entrega pode chegar mais de uma vez, então o seu sistema deve
   ignorar um ID que já processou.
 
@@ -1282,21 +1567,27 @@ exports[`screen: 'help partner webhooks create' > pt-BR 120 color 1`] = `
 14: 2-83 f8b8b98
 15: 2-98 f8b8b98
 16: 2-76 f8b8b98
-17: 2-75 f8b8b98
-18: 2-97 f8b8b98
-19: 2-32 f8b8b98
-21: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-22: 2-2 fa78bfa
-24: 4-67 f8b8b98
-26: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-27: 2-7 f6366f1 | 25-79 f8b8b98
-28: 2-10 f6366f1 | 12-16 f6366f1 | 25-72 f8b8b98
-29: 2-7 f6366f1 | 9-21 f6366f1 | 25-44 f8b8b98
-30: 2-8 f6366f1 | 25-83 f8b8b98
-31: 2-10 f6366f1 | 25-43 f8b8b98
-32: 2-4 f6366f1 | 6-11 f6366f1 | 25-39 f8b8b98
-33: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
-35: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1 | 40-52 f6366f1 | 54-63 f6366f1"
+17: 2-95 f8b8b98
+18: 2-92 f8b8b98
+19: 2-97 f8b8b98
+20: 2-93 f8b8b98
+21: 2-92 f8b8b98
+22: 2-91 f8b8b98
+23: 2-36 f8b8b98
+24: 2-97 f8b8b98
+25: 2-32 f8b8b98
+27: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+28: 2-2 fa78bfa
+30: 4-67 f8b8b98
+32: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+33: 2-7 f6366f1 | 25-79 f8b8b98
+34: 2-10 f6366f1 | 12-16 f6366f1 | 25-72 f8b8b98
+35: 2-7 f6366f1 | 9-21 f6366f1 | 25-44 f8b8b98
+36: 2-8 f6366f1 | 25-83 f8b8b98
+37: 2-10 f6366f1 | 25-43 f8b8b98
+38: 2-4 f6366f1 | 6-11 f6366f1 | 25-39 f8b8b98
+39: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+41: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-38 f6366f1 | 40-52 f6366f1 | 54-63 f6366f1"
 `;
 
 exports[`screen: 'help partner webhooks create' > pt-BR 120 plain 1`] = `
@@ -1317,7 +1608,13 @@ exports[`screen: 'help partner webhooks create' > pt-BR 120 plain 1`] = `
   Tipos de evento: provision.created, provision.status.changed, provision.suspended,
   provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded,
   subscription.downgraded, vibe.account.activated, vibe.account.plan_changed,
-  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated.
+  vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated. GPU e modelos de IA
+  vendidos pelo WHMCS: usage.account.created, usage.account.updated, usage.account.suspended,
+  usage.account.reactivated, usage.account.terminated, usage.ceiling.low, usage.ceiling.exhausted,
+  usage.ceiling.restored, usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed,
+  partner.wallet.low, partner.wallet.depleted, partner.wallet.restored, gpu.instance.created,
+  gpu.instance.state_changed, gpu.instance.hibernated, gpu.instance.deleted, ai.key.created,
+  ai.key.revoked, ai.key.cap_reached.
   Cada evento tem um ID estável. Uma entrega pode chegar mais de uma vez, então o seu sistema deve
   ignorar um ID que já processou.
 

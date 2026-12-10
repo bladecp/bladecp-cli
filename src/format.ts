@@ -248,3 +248,77 @@ export function normalizeDomain(value: string): string {
 export function isValidDomain(value: string): boolean {
   return DOMAIN_PATTERN.test(value);
 }
+
+// ------------------------------------------------------------------ money
+
+/** The balance and the prices of GPU and AI models come in micros: 1 cent = 10,000 micros. */
+export const MICROS_PER_UNIT = 1_000_000;
+const MICROS_PER_CENT = 10_000;
+/** A hundredth of a cent: the finest step shown (as the Hub does). */
+const FINE_STEP_MICROS = 100;
+
+/**
+ * How an amount in micros reads:
+ * - `balance`: rounded down to the cent, never more than the person has;
+ * - `amount`: what moved or was spent, to the nearest cent, and with up to
+ *   four decimals under one cent (a few tokens cost that);
+ * - `rate`: a price per hour or per million tokens, with up to four decimals
+ *   when it is not a whole cent.
+ */
+export type MoneyKind = 'balance' | 'amount' | 'rate';
+
+function moneyFormat(lang: Lang, currency: string, digits: number): (value: number) => string {
+  try {
+    const format = new Intl.NumberFormat(lang, {
+      style: 'currency',
+      currency,
+      minimumFractionDigits: 2,
+      maximumFractionDigits: Math.max(2, digits),
+    });
+    return (value) => format.format(value);
+  } catch {
+    // A code Intl does not know: the code, then the number.
+    const number = new Intl.NumberFormat(lang, {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: Math.max(2, digits),
+    });
+    return (value) => `${safeText(currency)} ${number.format(value)}`;
+  }
+}
+
+/** An amount in micros in the currency of the balance ("R$ 412,50", "US$ 0.0042"). */
+export function formatMicros(
+  lang: Lang,
+  micros: number | null | undefined,
+  currency: string | null | undefined,
+  kind: MoneyKind = 'amount',
+): string {
+  if (typeof micros !== 'number' || !Number.isFinite(micros)) return '-';
+  const code = (currency ?? '').trim().toUpperCase() || 'USD';
+  const sign = micros < 0 ? -1 : 1;
+  const abs = Math.abs(micros);
+  if (kind === 'balance') {
+    const cents = Math.floor(Math.max(0, micros) / MICROS_PER_CENT);
+    return moneyFormat(lang, code, 2)(cents / 100);
+  }
+  if (kind === 'rate' || (abs > 0 && abs < MICROS_PER_CENT)) {
+    const steps = Math.round(abs / FINE_STEP_MICROS);
+    if (steps === 0 && abs > 0) return moneyFormat(lang, code, 4)(sign * 0.0001);
+    return moneyFormat(lang, code, 4)((sign * steps) / 10_000);
+  }
+  const cents = Math.round(abs / MICROS_PER_CENT);
+  return moneyFormat(lang, code, 2)((sign * cents) / 100);
+}
+
+/**
+ * An amount the person typed ("20", "20.5", "20,50") in micros, exactly
+ * (no floating point). Null when it is not an amount with up to 6 decimals.
+ */
+export function parseAmountMicros(input: string): number | null {
+  const value = input.trim().replace(',', '.');
+  const match = /^(\d{1,9})(?:\.(\d{1,6}))?$/.exec(value);
+  if (!match) return null;
+  const whole = Number(match[1]);
+  const fraction = Number((match[2] ?? '').padEnd(6, '0') || '0');
+  return whole * MICROS_PER_UNIT + fraction;
+}

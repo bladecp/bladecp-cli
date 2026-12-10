@@ -6,15 +6,19 @@ import { describe, expect, it } from 'vitest';
 
 import { COMMANDS, GROUP_DEFAULTS, isGroup, OPTIONS, resolveCommand, TOPICS } from '../src/args.js';
 import { HANDLERS } from '../src/commands/handlers.js';
+import * as ai from '../src/commands/specs/ai.js';
 import * as api from '../src/commands/specs/api.js';
 import * as apps from '../src/commands/specs/apps.js';
+import * as balance from '../src/commands/specs/balance.js';
 import * as components from '../src/commands/specs/components.js';
 import * as domains from '../src/commands/specs/domains.js';
+import * as gpu from '../src/commands/specs/gpu.js';
 import { GROUPS } from '../src/commands/specs/index.js';
 import * as partner from '../src/commands/specs/partner.js';
 import * as partnerMarketplace from '../src/commands/specs/partner-marketplace.js';
 import * as partnerMigrations from '../src/commands/specs/partner-migrations.js';
 import * as partnerServers from '../src/commands/specs/partner-servers.js';
+import * as partnerUsage from '../src/commands/specs/partner-usage.js';
 import * as partnerVibe from '../src/commands/specs/partner-vibe.js';
 import * as partnerWebhooks from '../src/commands/specs/partner-webhooks.js';
 import * as wordpress from '../src/commands/specs/wordpress.js';
@@ -22,14 +26,18 @@ import { en } from '../src/i18n/en.js';
 import { GROUP_CATALOGS } from '../src/i18n/groups/index.js';
 
 const SPEC_FILES = {
+  ai,
   api,
   apps,
+  balance,
   components,
   domains,
+  gpu,
   partner,
   partnerMarketplace,
   partnerMigrations,
   partnerServers,
+  partnerUsage,
   partnerVibe,
   partnerWebhooks,
   wordpress,

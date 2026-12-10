@@ -138,4 +138,65 @@ export const COVERAGE: Record<OperationId, Coverage> = {
   'postMigrationsByRequestUuidBilling-linkClaim-required': MACHINE,
   postMigrationsClaimsVerify: MACHINE,
   postMigrationsByRequestUuidCommercial: MACHINE,
+
+  // GPU machines (the card metrics, the history and the wait for a card that
+  // comes back are details the Hub shows; `bladecp api` reaches them)
+  getMeGpuCatalog: { command: 'gpu.catalog' },
+  getMeGpuInstances: { command: 'gpu.list' },
+  getMeGpuInstancesByUuid: { command: 'gpu.show' },
+  getMeGpuInstancesByUuidSessions: { command: 'gpu.show' },
+  getMeGpuInstancesByUuidSpend: { command: 'gpu.show' },
+  getMeGpuInstancesByUuidUsage: { api: 'advanced' },
+  getMeGpuInstancesByUuidHistory: { api: 'advanced' },
+  postMeGpuInstances: { command: 'gpu.create' },
+  postMeGpuInstancesByUuidHibernate: { command: 'gpu.hibernate' },
+  postMeGpuInstancesByUuidRestore: { command: 'gpu.restore' },
+  postMeGpuInstancesByUuidReboot: { command: 'gpu.reboot' },
+  'postMeGpuInstancesByUuidRestore-waiting': { api: 'advanced' },
+  'deleteMeGpuInstancesByUuidRestore-waiting': { api: 'advanced' },
+  deleteMeGpuInstancesByUuid: { command: 'gpu.delete' },
+  'getMeGpuSsh-keys': { command: 'gpu.ssh-keys.list' },
+  'postMeGpuSsh-keys': { command: 'gpu.ssh-keys.add' },
+  'deleteMeGpuSsh-keysByUuid': { command: 'gpu.ssh-keys.remove' },
+
+  // AI models
+  getMeAiModels: { command: 'ai.models' },
+  getMeAiNotices: { api: 'advanced' },
+  getMeAiKeys: { command: 'ai.keys.list' },
+  postMeAiKeys: { command: 'ai.keys.create' },
+  patchMeAiKeysByUuid: { command: 'ai.keys.update' },
+  deleteMeAiKeysByUuid: { command: 'ai.keys.revoke' },
+  getMeAiUsage: { command: 'ai.usage' },
+  getMeAiLimits: { command: 'ai.limits' },
+  putMeAiLimits: { command: 'ai.limits.set' },
+
+  // Balance (top-ups only in the Hub)
+  getMeWallet: { command: 'balance' },
+  getMeWalletEntries: { command: 'balance.entries' },
+
+  // Partner: GPU and AI models usage accounts
+  getUsageAccounts: { command: 'partner.usage.list' },
+  getUsageAccountsByUsageAccountUuid: { command: 'partner.usage.show' },
+  'getUsageAccountsBy-external-serviceByExternalServiceId': { command: 'partner.usage.find' },
+  patchUsageAccountsByUsageAccountUuid: { command: 'partner.usage.limits' },
+  postUsageAccountsByUsageAccountUuidSuspend: { command: 'partner.usage.suspend' },
+  postUsageAccountsByUsageAccountUuidReactivate: { command: 'partner.usage.reactivate' },
+  'postUsageAccountsByUsageAccountUuidSso-link': { command: 'partner.usage.open' },
+  getUsageAccountsByUuidUsage: { command: 'partner.usage.spend' },
+  getUsageAccountsByUsageAccountUuidGpuInstances: { command: 'partner.usage.machines' },
+  'postUsageAccountsByUsageAccountUuidGpuHibernate-all': { command: 'partner.usage.hibernate-all' },
+  getUsageAccountsByUsageAccountUuidAiKeys: { command: 'partner.usage.keys' },
+  getUsageSettlements: { command: 'partner.usage.settlements' },
+  getUsageCatalog: { command: 'partner.usage.catalog' },
+  getUsageWallet: { command: 'partner.usage.balance' },
+  getUsageWalletEntries: { command: 'partner.usage.balance.entries' },
+
+  // Partner: usage flows of the WHMCS module (the account is born from a customer identity)
+  postUsageAccounts: MACHINE,
+  postUsageCeilings: MACHINE,
+  postUsageSettlementsConfirm: MACHINE,
+  // Ending an account follows the WHMCS service: only the module ends it.
+  deleteUsageAccountsByUsageAccountUuid: MACHINE,
+  'postUsageIdentity-link-intents': MACHINE,
+  'postUsageIdentity-link-intentsByIntentIdExchange': MACHINE,
 };

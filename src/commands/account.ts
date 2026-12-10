@@ -95,6 +95,15 @@ const SCOPE_KEYS: Record<string, MessageKey> = {
   'vibe:write': 'scope.vibeWrite',
   'vibe:lifecycle': 'scope.vibeLifecycle',
   'vibe:sso': 'scope.vibeSso',
+  'gpu:read': 'scope.gpuRead',
+  'gpu:write': 'scope.gpuWrite',
+  'ai:read': 'scope.aiRead',
+  'ai:write': 'scope.aiWrite',
+  'wallet:read': 'scope.walletRead',
+  'usage:read': 'scope.usageRead',
+  'usage:write': 'scope.usageWrite',
+  'usage:lifecycle': 'scope.usageLifecycle',
+  'usage:sso': 'scope.usageSso',
 };
 
 /** Permissions of a key in words; unknown scopes as the API sent them. */

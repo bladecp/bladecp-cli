@@ -26,6 +26,7 @@ const GROUP_TITLES: Record<HelpGroup, MessageKey> = {
   account: 'help.group.account',
   servers: 'help.group.servers',
   sites: 'help.group.sites',
+  usage: 'help.group.usage',
   migrations: 'help.group.migrations',
   partner: 'help.group.partner',
   automation: 'help.group.automation',

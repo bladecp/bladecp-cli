@@ -32,6 +32,8 @@ export interface MockAnswer {
   status: number;
   body?: unknown;
   headers?: Record<string, string>;
+  /** Closes the connection without an answer (the work was still done). */
+  drop?: boolean;
 }
 
 /** Answers the paths of one group and returns undefined for the rest. */
@@ -356,7 +358,9 @@ export class MockApi {
     const method = req.method ?? 'GET';
     const raw = await this.readBody(req);
     let body: unknown = null;
-    if (method !== 'PUT' && raw.length > 0) {
+    // PUT is an upload part (raw bytes) unless it says it is JSON.
+    const jsonPut = method === 'PUT' && String(req.headers['content-type'] ?? '').includes('json');
+    if ((method !== 'PUT' || jsonPut) && raw.length > 0) {
       try {
         body = JSON.parse(raw.toString('utf8'));
       } catch {
@@ -368,7 +372,7 @@ export class MockApi {
       path: url.pathname,
       search: url.search,
       headers: req.headers,
-      body: method === 'PUT' ? raw.length : body,
+      body: method === 'PUT' && !jsonPut ? raw.length : body,
     });
 
     // Fake Hub connect page: approves immediately and redirects back.
@@ -523,6 +527,10 @@ export class MockApi {
         headers: req.headers,
       });
       if (!answer) continue;
+      if (answer.drop) {
+        res.destroy();
+        return;
+      }
       if (answer.body === undefined) {
         res.writeHead(answer.status, answer.headers ?? {});
         res.end();

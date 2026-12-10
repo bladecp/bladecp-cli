@@ -150,10 +150,13 @@ export async function partnerOnly<T>(api: BladecpApi, run: () => Promise<T>): Pr
   try {
     return await run();
   } catch (error) {
-    if (!(error instanceof ApiError) || error.status !== 403) throw error;
-    let partner = true;
+    if (!(error instanceof ApiError)) throw error;
+    // The usage routes answer 404 not_a_partner instead of 403.
+    const notPartner = error.status === 404 && error.apiCode === 'not_a_partner';
+    if (error.status !== 403 && !notPartner) throw error;
+    let partner = !notPartner;
     try {
-      partner = (await api.me()).scopes.includes('partner:read');
+      if (partner) partner = (await api.me()).scopes.includes('partner:read');
     } catch {
       // Keep the original error when the key cannot even be read.
     }

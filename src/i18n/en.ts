@@ -359,6 +359,10 @@ export const en = {
   'scope.vibeWrite': 'create and change Vibe accounts',
   'scope.vibeLifecycle': 'suspend and reactivate Vibe accounts',
   'scope.vibeSso': 'open Vibe as the account holder',
+  'scope.usageRead': 'read GPU and AI usage accounts, settlements and the partner balance',
+  'scope.usageWrite': 'create usage accounts, report the credit of each customer and change limits',
+  'scope.usageLifecycle': 'suspend, reactivate, end and hibernate usage accounts',
+  'scope.usageSso': 'open the Panel of a usage account',
   'serverStatus.active': 'active',
   'serverStatus.pending': 'pending',
   'serverStatus.provisioning': 'being prepared',
@@ -883,14 +887,84 @@ export const en = {
   'analyze.warn.work_volume_tight':
     'The backup and its database together are close to the 75 GB the import holds at once.',
   'analyze.warn.other': 'Note: {code}',
+  // GPU, AI models and balance (errors of the API, scopes, help).
+  'help.group.usage': 'GPU, AI models and balance',
+  'scope.gpuRead': 'read GPU machines',
+  'scope.aiRead': 'read AI model keys and usage',
+  'scope.walletRead': 'read the balance and statement',
+  'scope.gpuWrite': 'create and change GPU machines (spends money)',
+  'scope.aiWrite': 'create and change AI model keys (spends money)',
+  'error.insufficientScopeNamed': 'Your API key does not have the permission {scopes}.',
+  'error.insufficientBalance': 'The balance does not cover this.',
+  'error.insufficientBalanceAmount': 'The balance does not cover this: {missing} is missing.',
+  'error.walletRequired': 'This needs a balance, and the account has none yet.',
+  'error.spendActionsDisabled': 'Actions that spend money are turned off for this account.',
+  'error.usageAccessBlocked': 'GPU and AI models are not available to this account.',
+  'error.oauthNotAllowed': 'This sign-in only reads. It cannot make this change.',
+  'error.gpuApprovalRequired': 'Machines with more than one card need approval first.',
+  'error.gpuRequestPending': 'Your request for machines with more than one card is being reviewed.',
+  'error.gpuConditionPending':
+    'Your request for machines with more than one card was approved with a condition that is still open.',
+  'error.gpuConcurrencyLimit':
+    'The account already has as many machines on as it may. Hibernate or delete one first.',
+  'error.gpuNoStock': 'No card is in stock right now. Try again later.',
+  'error.gpuNameTaken': 'Another machine already has this name.',
+  'error.gpuOutOfStock':
+    'This card is out of stock right now. Try again later or pick another one.',
+  'error.gpuFlavorUnavailable': 'This card is not offered anymore. See "bladecp gpu catalog".',
+  'error.gpuInvalidState': 'The machine cannot do this in its current state.',
+  'error.walletFrozen': 'The balance is frozen. Talk to BladeCP support.',
+  'error.gpuChangeClosed': 'This can no longer be changed.',
+  'error.fxRateMissing':
+    'Prices in this currency are not available right now. Try again later or use another currency.',
+  'error.sshKeyRequired':
+    'A machine needs at least one SSH key. Add one with "bladecp gpu ssh-keys add <file>".',
+  'error.sshKeyNotFound': 'One of the SSH keys was not found. See "bladecp gpu ssh-keys".',
+  'error.userDataTooLarge': 'The start script is too large.',
+  'error.invalidParameter': 'The API did not accept a value of the request: {message}',
+  'error.modelKeyCapReached':
+    'The account already has as many model keys as it may. Revoke one first.',
+  'error.modelKeyLost':
+    'The connection dropped after the model key {name} was created, and its text cannot be shown again.',
+  'error.modelKeyUnknown':
+    'The connection dropped while the model key {name} was being created, and the CLI could not check whether it was.',
+  'error.modelKeyNameInUse': 'Another model key already has this name.',
+  'error.unknownModels': 'Some of these models are not in the catalog. See "bladecp ai models".',
+  'error.usageNotEnrolled':
+    'This partner does not sell GPU and AI models yet. Talk to BladeCP to join.',
+  'error.usageEnrollmentInactive': 'Selling GPU and AI models is paused for this partner.',
+  'error.staleResourceVersion':
+    'The account changed while you were editing it. Run the command again.',
+  'error.usageAccountTerminated': 'This usage account has ended and cannot be changed.',
+  'error.suspendedByBladecp':
+    'BladeCP suspended this account, so only BladeCP can reactivate it. Open a ticket with BladeCP.',
+  'error.usageAccountNotEligible':
+    'The Panel cannot be opened for this account or product right now (ended, or the product is not active).',
+  'error.unknownFlavor':
+    'Some of these cards are not in your catalog. See "bladecp partner usage catalog".',
+  'error.currencyNotAllowed': 'This currency is not allowed for your usage accounts.',
+  'error.providerUnavailable':
+    'The GPU provider is not answering right now. Try again in a few minutes.',
+  'error.capacityPaused': 'New machines are paused for a moment. Try again later.',
+  'hint.topUp': 'Top up in the BladeCP Hub: {topUpUrl}',
+  'hint.spendActions': 'Turn them on in the BladeCP Hub, under API keys: {url}',
+  'hint.spendScope':
+    'Turn on actions that spend money in the BladeCP Hub, under API keys ({url}), then run "bladecp login" again for a key that can do this.',
+  'hint.gpuAccess': 'Ask for it in the BladeCP Hub, on the GPU page.',
+  'hint.support': 'Talk to BladeCP support in the Hub.',
   // The command groups (src/i18n/groups/).
   ...GROUP_CATALOGS.api.en,
   ...GROUP_CATALOGS.domains.en,
   ...GROUP_CATALOGS.apps.en,
   ...GROUP_CATALOGS.wordpress.en,
   ...GROUP_CATALOGS.components.en,
+  ...GROUP_CATALOGS.usageCommon.en,
+  ...GROUP_CATALOGS.gpu.en,
+  ...GROUP_CATALOGS.ai.en,
+  ...GROUP_CATALOGS.balance.en,
   ...GROUP_CATALOGS.partner.en,
   ...GROUP_CATALOGS.partnerServers.en,
+  ...GROUP_CATALOGS.partnerUsage.en,
   ...GROUP_CATALOGS.partnerVibe.en,
   ...GROUP_CATALOGS.partnerMarketplace.en,
   ...GROUP_CATALOGS.partnerWebhooks.en,

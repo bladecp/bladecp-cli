@@ -20,7 +20,7 @@ export const en = {
   'partnerWebhooks.help.createDesc':
     'Adds an HTTPS address that receives the events you choose. The signing secret shows only once: store it in your system to check the BladeCP-Signature header of each delivery against the exact body.',
   'partnerWebhooks.help.events':
-    'Event types: provision.created, provision.status.changed, provision.suspended, provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded, vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated.',
+    'Event types: provision.created, provision.status.changed, provision.suspended, provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded, vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated. GPU and AI models sold through WHMCS: usage.account.created, usage.account.updated, usage.account.suspended, usage.account.reactivated, usage.account.terminated, usage.ceiling.low, usage.ceiling.exhausted, usage.ceiling.restored, usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed, partner.wallet.low, partner.wallet.depleted, partner.wallet.restored, gpu.instance.created, gpu.instance.state_changed, gpu.instance.hibernated, gpu.instance.deleted, ai.key.created, ai.key.revoked, ai.key.cap_reached.',
   'partnerWebhooks.help.dedupe':
     'Each event has a stable ID. A delivery can arrive more than once, so your system should skip an ID it already processed.',
   'partnerWebhooks.help.updateDesc':
@@ -173,7 +173,7 @@ export const ptBR: Record<keyof typeof en, string> = {
   'partnerWebhooks.help.createDesc':
     'Adiciona um endereço HTTPS que recebe os eventos escolhidos. O segredo de assinatura aparece uma única vez: guarde-o no seu sistema para conferir o cabeçalho BladeCP-Signature de cada entrega com o corpo exato.',
   'partnerWebhooks.help.events':
-    'Tipos de evento: provision.created, provision.status.changed, provision.suspended, provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded, vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated.',
+    'Tipos de evento: provision.created, provision.status.changed, provision.suspended, provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded, vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated. GPU e modelos de IA vendidos pelo WHMCS: usage.account.created, usage.account.updated, usage.account.suspended, usage.account.reactivated, usage.account.terminated, usage.ceiling.low, usage.ceiling.exhausted, usage.ceiling.restored, usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed, partner.wallet.low, partner.wallet.depleted, partner.wallet.restored, gpu.instance.created, gpu.instance.state_changed, gpu.instance.hibernated, gpu.instance.deleted, ai.key.created, ai.key.revoked, ai.key.cap_reached.',
   'partnerWebhooks.help.dedupe':
     'Cada evento tem um ID estável. Uma entrega pode chegar mais de uma vez, então o seu sistema deve ignorar um ID que já processou.',
   'partnerWebhooks.help.updateDesc':
@@ -323,7 +323,7 @@ export const es: Record<keyof typeof en, string> = {
   'partnerWebhooks.help.createDesc':
     'Añade una dirección HTTPS que recibe los eventos que elijas. El secreto de firma se muestra una sola vez: guárdalo en tu sistema para comprobar el encabezado BladeCP-Signature de cada entrega con el cuerpo exacto.',
   'partnerWebhooks.help.events':
-    'Tipos de evento: provision.created, provision.status.changed, provision.suspended, provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded, vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated.',
+    'Tipos de evento: provision.created, provision.status.changed, provision.suspended, provision.unsuspended, provision.terminated, invoice.paid, invoice.failed, subscription.upgraded, subscription.downgraded, vibe.account.activated, vibe.account.plan_changed, vibe.account.suspended, vibe.account.reactivated, vibe.account.terminated. GPU y modelos de IA vendidos por WHMCS: usage.account.created, usage.account.updated, usage.account.suspended, usage.account.reactivated, usage.account.terminated, usage.ceiling.low, usage.ceiling.exhausted, usage.ceiling.restored, usage.ceiling.stale, usage.settlements.ready, usage.catalog.changed, partner.wallet.low, partner.wallet.depleted, partner.wallet.restored, gpu.instance.created, gpu.instance.state_changed, gpu.instance.hibernated, gpu.instance.deleted, ai.key.created, ai.key.revoked, ai.key.cap_reached.',
   'partnerWebhooks.help.dedupe':
     'Cada evento tiene un ID estable. Una entrega puede llegar más de una vez, así que tu sistema debe ignorar un ID que ya procesó.',
   'partnerWebhooks.help.updateDesc':

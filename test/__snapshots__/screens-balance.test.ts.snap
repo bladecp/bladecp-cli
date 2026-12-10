@@ -1,0 +1,3189 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`screen: 'balance entries bad filter' > en 40 color 1`] = `
+"
+  ✕  Invalid filter "cards". Use
+     topups, gpu or models.
+ ━━━━━━━━━━━━━━━━━━━━──────────────────
+  exit 2 · usage
+
+--- styles ---
+1: 2-2 ff43f5e | 5-11 B | 13-18 B | 20-27 B | 29-31 B
+2: 5-11 B | 13-15 B | 17-18 B | 20-26 B
+3: 1-10 ff43f5e | 11-11 fea3d5b | 12-12 fe03c59 | 13-13 fd63a56 | 14-14 fcc3954 | 15-15 fc33752 | 16-16 fba364f | 17-17 fb0344d | 18-18 fa7334b | 19-19 f9e3149 | 20-20 f953046 | 21-21 f8d2e44 | 22-22 f842d42 | 23-23 f7c2c40 | 24-24 f742a3e | 25-25 f6b293c | 26-26 f64283a | 27-27 f5c2638 | 28-28 f552536 | 29-29 f4d2434 | 30-30 f462333 | 31-31 f402231 | 32-32 f39212f | 33-33 f33202e | 34-34 f2d1f2c | 35-35 f281e2b | 36-36 f231d2a | 37-37 f1f1c29 | 38-38 f1c1c28
+4: 2-5 f62627a | 7-7 f62627a | 9-9 f62627a | 11-15 f62627a"
+`;
+
+exports[`screen: 'balance entries bad filter' > en 40 plain 1`] = `
+"
+  ✕  Invalid filter "cards". Use
+     topups, gpu or models.
+ ──────────────────────────────────────
+  exit 2 · usage"
+`;
+
+exports[`screen: 'balance entries bad filter' > en 80 color 1`] = `
+"
+  ✕  Invalid filter "cards". Use topups, gpu or models.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  exit 2 · usage
+
+--- styles ---
+1: 2-2 ff43f5e | 5-11 B | 13-18 B | 20-27 B | 29-31 B | 33-39 B | 41-43 B | 45-46 B | 48-54 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-5 f62627a | 7-7 f62627a | 9-9 f62627a | 11-15 f62627a"
+`;
+
+exports[`screen: 'balance entries bad filter' > en 80 plain 1`] = `
+"
+  ✕  Invalid filter "cards". Use topups, gpu or models.
+ ────────────────────────────────────────────────────────────────
+  exit 2 · usage"
+`;
+
+exports[`screen: 'balance entries bad filter' > en 120 color 1`] = `
+"
+  ✕  Invalid filter "cards". Use topups, gpu or models.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  exit 2 · usage
+
+--- styles ---
+1: 2-2 ff43f5e | 5-11 B | 13-18 B | 20-27 B | 29-31 B | 33-39 B | 41-43 B | 45-46 B | 48-54 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-5 f62627a | 7-7 f62627a | 9-9 f62627a | 11-15 f62627a"
+`;
+
+exports[`screen: 'balance entries bad filter' > en 120 plain 1`] = `
+"
+  ✕  Invalid filter "cards". Use topups, gpu or models.
+ ────────────────────────────────────────────────────────────────
+  exit 2 · usage"
+`;
+
+exports[`screen: 'balance entries bad filter' > es 40 color 1`] = `
+"
+  ✕  Filtro no válido "cards". Usa
+     topups, gpu o models.
+ ━━━━━━━━━━━━━━━━━━━━──────────────────
+  salida 2 · usage
+
+--- styles ---
+1: 2-2 ff43f5e | 5-10 B | 12-13 B | 15-20 B | 22-29 B | 31-33 B
+2: 5-11 B | 13-15 B | 17-17 B | 19-25 B
+3: 1-10 ff43f5e | 11-11 fea3d5b | 12-12 fe03c59 | 13-13 fd63a56 | 14-14 fcc3954 | 15-15 fc33752 | 16-16 fba364f | 17-17 fb0344d | 18-18 fa7334b | 19-19 f9e3149 | 20-20 f953046 | 21-21 f8d2e44 | 22-22 f842d42 | 23-23 f7c2c40 | 24-24 f742a3e | 25-25 f6b293c | 26-26 f64283a | 27-27 f5c2638 | 28-28 f552536 | 29-29 f4d2434 | 30-30 f462333 | 31-31 f402231 | 32-32 f39212f | 33-33 f33202e | 34-34 f2d1f2c | 35-35 f281e2b | 36-36 f231d2a | 37-37 f1f1c29 | 38-38 f1c1c28
+4: 2-7 f62627a | 9-9 f62627a | 11-11 f62627a | 13-17 f62627a"
+`;
+
+exports[`screen: 'balance entries bad filter' > es 40 plain 1`] = `
+"
+  ✕  Filtro no válido "cards". Usa
+     topups, gpu o models.
+ ──────────────────────────────────────
+  salida 2 · usage"
+`;
+
+exports[`screen: 'balance entries bad filter' > es 80 color 1`] = `
+"
+  ✕  Filtro no válido "cards". Usa topups, gpu o models.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  salida 2 · usage
+
+--- styles ---
+1: 2-2 ff43f5e | 5-10 B | 12-13 B | 15-20 B | 22-29 B | 31-33 B | 35-41 B | 43-45 B | 47-47 B | 49-55 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-7 f62627a | 9-9 f62627a | 11-11 f62627a | 13-17 f62627a"
+`;
+
+exports[`screen: 'balance entries bad filter' > es 80 plain 1`] = `
+"
+  ✕  Filtro no válido "cards". Usa topups, gpu o models.
+ ────────────────────────────────────────────────────────────────
+  salida 2 · usage"
+`;
+
+exports[`screen: 'balance entries bad filter' > es 120 color 1`] = `
+"
+  ✕  Filtro no válido "cards". Usa topups, gpu o models.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  salida 2 · usage
+
+--- styles ---
+1: 2-2 ff43f5e | 5-10 B | 12-13 B | 15-20 B | 22-29 B | 31-33 B | 35-41 B | 43-45 B | 47-47 B | 49-55 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-7 f62627a | 9-9 f62627a | 11-11 f62627a | 13-17 f62627a"
+`;
+
+exports[`screen: 'balance entries bad filter' > es 120 plain 1`] = `
+"
+  ✕  Filtro no válido "cards". Usa topups, gpu o models.
+ ────────────────────────────────────────────────────────────────
+  salida 2 · usage"
+`;
+
+exports[`screen: 'balance entries bad filter' > pt-BR 40 color 1`] = `
+"
+  ✕  Filtro inválido "cards". Use
+     topups, gpu ou models.
+ ━━━━━━━━━━━━━━━━━━━━──────────────────
+  saída 2 · usage
+
+--- styles ---
+1: 2-2 ff43f5e | 5-10 B | 12-19 B | 21-28 B | 30-32 B
+2: 5-11 B | 13-15 B | 17-18 B | 20-26 B
+3: 1-10 ff43f5e | 11-11 fea3d5b | 12-12 fe03c59 | 13-13 fd63a56 | 14-14 fcc3954 | 15-15 fc33752 | 16-16 fba364f | 17-17 fb0344d | 18-18 fa7334b | 19-19 f9e3149 | 20-20 f953046 | 21-21 f8d2e44 | 22-22 f842d42 | 23-23 f7c2c40 | 24-24 f742a3e | 25-25 f6b293c | 26-26 f64283a | 27-27 f5c2638 | 28-28 f552536 | 29-29 f4d2434 | 30-30 f462333 | 31-31 f402231 | 32-32 f39212f | 33-33 f33202e | 34-34 f2d1f2c | 35-35 f281e2b | 36-36 f231d2a | 37-37 f1f1c29 | 38-38 f1c1c28
+4: 2-6 f62627a | 8-8 f62627a | 10-10 f62627a | 12-16 f62627a"
+`;
+
+exports[`screen: 'balance entries bad filter' > pt-BR 40 plain 1`] = `
+"
+  ✕  Filtro inválido "cards". Use
+     topups, gpu ou models.
+ ──────────────────────────────────────
+  saída 2 · usage"
+`;
+
+exports[`screen: 'balance entries bad filter' > pt-BR 80 color 1`] = `
+"
+  ✕  Filtro inválido "cards". Use topups, gpu ou models.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  saída 2 · usage
+
+--- styles ---
+1: 2-2 ff43f5e | 5-10 B | 12-19 B | 21-28 B | 30-32 B | 34-40 B | 42-44 B | 46-47 B | 49-55 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-6 f62627a | 8-8 f62627a | 10-10 f62627a | 12-16 f62627a"
+`;
+
+exports[`screen: 'balance entries bad filter' > pt-BR 80 plain 1`] = `
+"
+  ✕  Filtro inválido "cards". Use topups, gpu ou models.
+ ────────────────────────────────────────────────────────────────
+  saída 2 · usage"
+`;
+
+exports[`screen: 'balance entries bad filter' > pt-BR 120 color 1`] = `
+"
+  ✕  Filtro inválido "cards". Use topups, gpu ou models.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  saída 2 · usage
+
+--- styles ---
+1: 2-2 ff43f5e | 5-10 B | 12-19 B | 21-28 B | 30-32 B | 34-40 B | 42-44 B | 46-47 B | 49-55 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-6 f62627a | 8-8 f62627a | 10-10 f62627a | 12-16 f62627a"
+`;
+
+exports[`screen: 'balance entries bad filter' > pt-BR 120 plain 1`] = `
+"
+  ✕  Filtro inválido "cards". Use topups, gpu ou models.
+ ────────────────────────────────────────────────────────────────
+  saída 2 · usage"
+`;
+
+exports[`screen: 'balance entries top-ups' > en 40 color 1`] = `
+"
+  DATE                       AMOUNT
+ ━━━━━━━━━━━━━━━━━━━─────────────────
+  Dec 9, 2026, 6:05 PM   + R$200.00
+
+  1 entry
+
+--- styles ---
+1: 2-21 f8b8b98 | 25-34 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fd4c7fd | 3-3 fe2dafd | 4-4 feae5fe | 5-5 fdcd2fd | 6-6 fcec0fc | 7-7 fc0adfb | 8-8 fb39bfb | 9-9 fa58afa | 10-10 f9883f8 | 11-11 f8b7cf6 | 12-12 f7e75f5 | 13-13 f716ef3 | 14-14 f6467f1 | 15-15 f6061ef | 16-16 f5c5bed | 17-17 f5855eb | 18-18 f554fe9 | 19-19 f514ae6 | 20-20 f4d45e0 | 21-21 f4841ce | 22-22 f433dbe | 23-23 f3e39ad | 24-24 f39359d | 25-25 f35318d | 26-26 f302d7e | 27-27 f2d2b70 | 28-28 f2a2863 | 29-29 f272557 | 30-30 f24234b | 31-31 f22213f | 32-32 f1f1f35 | 33-33 f1d1d2c | 34-36 f1c1c28
+3: 2-21 f8b8b98 | 25-25 f22c55e | 27-34 f22c55e
+5: 2-8 f8b8b98"
+`;
+
+exports[`screen: 'balance entries top-ups' > en 40 plain 1`] = `
+"
+  DATE                       AMOUNT
+ ────────────────────────────────────
+  Dec 9, 2026, 6:05 PM   + R$200.00
+
+  1 entry"
+`;
+
+exports[`screen: 'balance entries top-ups' > en 80 color 1`] = `
+"
+  DATE                   TYPE     DETAIL       AMOUNT    BALANCE
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────
+  Dec 9, 2026, 6:05 PM   top-up   pix      + R$200.00   R$453.21
+
+  1 entry
+
+--- styles ---
+1: 2-21 f8b8b98 | 25-30 f8b8b98 | 34-39 f8b8b98 | 43-52 f8b8b98 | 56-63 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fcdbffc | 3-3 fd5c9fd | 4-4 fddd3fd | 5-5 fe4ddfe | 6-6 fece8fe | 7-7 fe6e0fe | 8-8 fdfd6fd | 9-9 fd7cbfd | 10-10 fcfc1fc | 11-11 fc8b7fc | 12-12 fc0adfb | 13-13 fb9a3fb | 14-14 fb199fb | 15-15 faa8ffa | 16-16 fa288f9 | 17-17 f9b85f8 | 18-18 f9481f7 | 19-19 f8d7df7 | 20-20 f8679f6 | 21-21 f7f75f5 | 22-22 f7871f4 | 23-23 f716df3 | 24-24 f6a6af2 | 25-25 f6366f1 | 26-26 f6163f0 | 27-27 f5f5fef | 28-28 f5d5ced | 29-29 f5b59ec | 30-30 f5956eb | 31-31 f5753ea | 32-32 f5550e9 | 33-33 f534de7 | 34-34 f514ae6 | 35-35 f4f47e5 | 36-36 f4d44dd | 37-37 f4a42d4 | 38-38 f4740cb | 39-39 f443dc1 | 40-40 f423bb8 | 41-41 f3f39af | 42-42 f3c37a6 | 43-43 f3a359d | 44-44 f373395 | 45-45 f34318c | 46-46 f322f83 | 47-47 f302d7c | 48-48 f2e2b74 | 49-49 f2c2a6d | 50-50 f2b2966 | 51-51 f29275f | 52-52 f272658 | 53-53 f262451 | 54-54 f24234b | 55-55 f232245 | 56-56 f21213e | 57-57 f201f39 | 58-58 f1f1e33 | 59-59 f1d1d2e | 60-60 f1c1c2a | 61-65 f1c1c28
+3: 2-21 f8b8b98 | 34-36 f8b8b98 | 43-43 f22c55e | 45-52 f22c55e | 56-63 f8b8b98
+5: 2-8 f8b8b98"
+`;
+
+exports[`screen: 'balance entries top-ups' > en 80 plain 1`] = `
+"
+  DATE                   TYPE     DETAIL       AMOUNT    BALANCE
+ ─────────────────────────────────────────────────────────────────
+  Dec 9, 2026, 6:05 PM   top-up   pix      + R$200.00   R$453.21
+
+  1 entry"
+`;
+
+exports[`screen: 'balance entries top-ups' > en 120 color 1`] = `
+"
+  DATE                   TYPE     DETAIL       AMOUNT    BALANCE
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────
+  Dec 9, 2026, 6:05 PM   top-up   pix      + R$200.00   R$453.21
+
+  1 entry
+
+--- styles ---
+1: 2-21 f8b8b98 | 25-30 f8b8b98 | 34-39 f8b8b98 | 43-52 f8b8b98 | 56-63 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fcdbffc | 3-3 fd5c9fd | 4-4 fddd3fd | 5-5 fe4ddfe | 6-6 fece8fe | 7-7 fe6e0fe | 8-8 fdfd6fd | 9-9 fd7cbfd | 10-10 fcfc1fc | 11-11 fc8b7fc | 12-12 fc0adfb | 13-13 fb9a3fb | 14-14 fb199fb | 15-15 faa8ffa | 16-16 fa288f9 | 17-17 f9b85f8 | 18-18 f9481f7 | 19-19 f8d7df7 | 20-20 f8679f6 | 21-21 f7f75f5 | 22-22 f7871f4 | 23-23 f716df3 | 24-24 f6a6af2 | 25-25 f6366f1 | 26-26 f6163f0 | 27-27 f5f5fef | 28-28 f5d5ced | 29-29 f5b59ec | 30-30 f5956eb | 31-31 f5753ea | 32-32 f5550e9 | 33-33 f534de7 | 34-34 f514ae6 | 35-35 f4f47e5 | 36-36 f4d44dd | 37-37 f4a42d4 | 38-38 f4740cb | 39-39 f443dc1 | 40-40 f423bb8 | 41-41 f3f39af | 42-42 f3c37a6 | 43-43 f3a359d | 44-44 f373395 | 45-45 f34318c | 46-46 f322f83 | 47-47 f302d7c | 48-48 f2e2b74 | 49-49 f2c2a6d | 50-50 f2b2966 | 51-51 f29275f | 52-52 f272658 | 53-53 f262451 | 54-54 f24234b | 55-55 f232245 | 56-56 f21213e | 57-57 f201f39 | 58-58 f1f1e33 | 59-59 f1d1d2e | 60-60 f1c1c2a | 61-65 f1c1c28
+3: 2-21 f8b8b98 | 34-36 f8b8b98 | 43-43 f22c55e | 45-52 f22c55e | 56-63 f8b8b98
+5: 2-8 f8b8b98"
+`;
+
+exports[`screen: 'balance entries top-ups' > en 120 plain 1`] = `
+"
+  DATE                   TYPE     DETAIL       AMOUNT    BALANCE
+ ─────────────────────────────────────────────────────────────────
+  Dec 9, 2026, 6:05 PM   top-up   pix      + R$200.00   R$453.21
+
+  1 entry"
+`;
+
+exports[`screen: 'balance entries top-ups' > es 40 color 1`] = `
+"
+  FECHA                      MONTO
+ ━━━━━━━━━━━━━━━━━━─────────────────
+  9 dic 2026, 18:05   + 200,00 BRL
+
+  1 movimiento
+
+--- styles ---
+1: 2-18 f8b8b98 | 22-33 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fd4c8fd | 3-3 fe3dbfd | 4-4 fe9e4fe | 5-5 fdad0fd | 6-6 fccbdfc | 7-7 fbeaafb | 8-8 fb097fb | 9-9 fa288f9 | 10-10 f9481f8 | 11-11 f877af6 | 12-12 f7a72f4 | 13-13 f6d6bf2 | 14-14 f6264f0 | 15-15 f5e5eee | 16-16 f5a58ec | 17-17 f5752ea | 18-18 f534de7 | 19-19 f5047e5 | 20-20 f4a42d6 | 21-21 f453ec5 | 22-22 f403ab3 | 23-23 f3b36a3 | 24-24 f363292 | 25-25 f312e82 | 26-26 f2e2b74 | 27-27 f2b2966 | 28-28 f282659 | 29-29 f25234d | 30-30 f222141 | 31-31 f1f1f36 | 32-32 f1d1d2c | 33-35 f1c1c28
+3: 2-18 f8b8b98 | 22-22 f22c55e | 24-29 f22c55e | 31-33 f22c55e
+5: 2-13 f8b8b98"
+`;
+
+exports[`screen: 'balance entries top-ups' > es 40 plain 1`] = `
+"
+  FECHA                      MONTO
+ ───────────────────────────────────
+  9 dic 2026, 18:05   + 200,00 BRL
+
+  1 movimiento"
+`;
+
+exports[`screen: 'balance entries top-ups' > es 80 color 1`] = `
+"
+  FECHA               TIPO      DETALLE          MONTO        SALDO
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────────────
+  9 dic 2026, 18:05   recarga   pix       + 200,00 BRL   453,21 BRL
+
+  1 movimiento
+
+--- styles ---
+1: 2-18 f8b8b98 | 22-28 f8b8b98 | 32-38 f8b8b98 | 42-53 f8b8b98 | 57-66 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fcdbefc | 3-3 fd4c8fd | 4-4 fdcd2fd | 5-5 fe3dcfd | 6-6 feae5fe | 7-7 fe8e3fe | 8-8 fe1d9fd | 9-9 fdacffd | 10-10 fd2c5fc | 11-11 fcbbbfc | 12-12 fc4b2fc | 13-13 fbda8fb | 14-14 fb59efb | 15-15 fae95fa | 16-16 fa78bfa | 17-17 fa087f9 | 18-18 f9984f8 | 19-19 f9380f7 | 20-20 f8c7cf6 | 21-21 f8579f6 | 22-22 f7e75f5 | 23-23 f7871f4 | 24-24 f716ef3 | 25-25 f6a6af2 | 26-26 f6466f1 | 27-27 f6163f0 | 28-28 f5f60ef | 29-29 f5d5dee | 30-30 f5c5aed | 31-31 f5a57eb | 32-32 f5854ea | 33-33 f5651e9 | 34-34 f544ee8 | 35-35 f524be7 | 36-36 f5048e6 | 37-37 f4e46e3 | 38-38 f4c43da | 39-39 f4941d1 | 40-40 f463fc8 | 41-41 f443dbf | 42-42 f413bb7 | 43-43 f3f39ae | 44-44 f3c37a6 | 45-45 f39359d | 46-46 f373395 | 47-47 f34318d | 48-48 f322f84 | 49-49 f302d7d | 50-50 f2e2c76 | 51-51 f2d2a6f | 52-52 f2b2968 | 53-53 f2a2861 | 54-54 f28265b | 55-55 f262554 | 56-56 f25244e | 57-57 f232248 | 58-58 f222142 | 59-59 f21203c | 60-60 f1f1f37 | 61-61 f1e1e32 | 62-62 f1d1d2d | 63-63 f1c1c29 | 64-68 f1c1c28
+3: 2-18 f8b8b98 | 32-34 f8b8b98 | 42-42 f22c55e | 44-49 f22c55e | 51-53 f22c55e | 57-66 f8b8b98
+5: 2-13 f8b8b98"
+`;
+
+exports[`screen: 'balance entries top-ups' > es 80 plain 1`] = `
+"
+  FECHA               TIPO      DETALLE          MONTO        SALDO
+ ────────────────────────────────────────────────────────────────────
+  9 dic 2026, 18:05   recarga   pix       + 200,00 BRL   453,21 BRL
+
+  1 movimiento"
+`;
+
+exports[`screen: 'balance entries top-ups' > es 120 color 1`] = `
+"
+  FECHA               TIPO      DETALLE          MONTO        SALDO
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────────────
+  9 dic 2026, 18:05   recarga   pix       + 200,00 BRL   453,21 BRL
+
+  1 movimiento
+
+--- styles ---
+1: 2-18 f8b8b98 | 22-28 f8b8b98 | 32-38 f8b8b98 | 42-53 f8b8b98 | 57-66 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fcdbefc | 3-3 fd4c8fd | 4-4 fdcd2fd | 5-5 fe3dcfd | 6-6 feae5fe | 7-7 fe8e3fe | 8-8 fe1d9fd | 9-9 fdacffd | 10-10 fd2c5fc | 11-11 fcbbbfc | 12-12 fc4b2fc | 13-13 fbda8fb | 14-14 fb59efb | 15-15 fae95fa | 16-16 fa78bfa | 17-17 fa087f9 | 18-18 f9984f8 | 19-19 f9380f7 | 20-20 f8c7cf6 | 21-21 f8579f6 | 22-22 f7e75f5 | 23-23 f7871f4 | 24-24 f716ef3 | 25-25 f6a6af2 | 26-26 f6466f1 | 27-27 f6163f0 | 28-28 f5f60ef | 29-29 f5d5dee | 30-30 f5c5aed | 31-31 f5a57eb | 32-32 f5854ea | 33-33 f5651e9 | 34-34 f544ee8 | 35-35 f524be7 | 36-36 f5048e6 | 37-37 f4e46e3 | 38-38 f4c43da | 39-39 f4941d1 | 40-40 f463fc8 | 41-41 f443dbf | 42-42 f413bb7 | 43-43 f3f39ae | 44-44 f3c37a6 | 45-45 f39359d | 46-46 f373395 | 47-47 f34318d | 48-48 f322f84 | 49-49 f302d7d | 50-50 f2e2c76 | 51-51 f2d2a6f | 52-52 f2b2968 | 53-53 f2a2861 | 54-54 f28265b | 55-55 f262554 | 56-56 f25244e | 57-57 f232248 | 58-58 f222142 | 59-59 f21203c | 60-60 f1f1f37 | 61-61 f1e1e32 | 62-62 f1d1d2d | 63-63 f1c1c29 | 64-68 f1c1c28
+3: 2-18 f8b8b98 | 32-34 f8b8b98 | 42-42 f22c55e | 44-49 f22c55e | 51-53 f22c55e | 57-66 f8b8b98
+5: 2-13 f8b8b98"
+`;
+
+exports[`screen: 'balance entries top-ups' > es 120 plain 1`] = `
+"
+  FECHA               TIPO      DETALLE          MONTO        SALDO
+ ────────────────────────────────────────────────────────────────────
+  9 dic 2026, 18:05   recarga   pix       + 200,00 BRL   453,21 BRL
+
+  1 movimiento"
+`;
+
+exports[`screen: 'balance entries top-ups' > pt-BR 40 color 1`] = `
+"
+        VALOR
+ ━━━━━━━───────
+  + R$ 200,00
+
+  1 lançamento
+
+--- styles ---
+1: 2-12 f8b8b98
+2: 1-1 fc6b4fc | 2-2 febe7fe | 3-3 fc9b8fc | 4-4 fa489fa | 5-5 f8176f5 | 6-6 f6264f0 | 7-7 f5854ea | 8-8 f4e45e2 | 9-9 f413ab5 | 10-10 f343089 | 11-11 f2a2864 | 12-12 f232244 | 13-13 f1c1c29 | 14-14 f1c1c28
+3: 2-2 f22c55e | 4-5 f22c55e | 7-12 f22c55e
+5: 2-13 f8b8b98"
+`;
+
+exports[`screen: 'balance entries top-ups' > pt-BR 40 plain 1`] = `
+"
+        VALOR
+ ──────────────
+  + R$ 200,00
+
+  1 lançamento"
+`;
+
+exports[`screen: 'balance entries top-ups' > pt-BR 80 color 1`] = `
+"
+  DATA                       TIPO      DETALHE         VALOR       SALDO
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────
+  9 de dez. de 2026, 18:05   recarga   pix       + R$ 200,00   R$ 453,21
+
+  1 lançamento
+
+--- styles ---
+1: 2-25 f8b8b98 | 29-35 f8b8b98 | 39-45 f8b8b98 | 49-59 f8b8b98 | 63-71 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fcdbdfc | 3-3 fd3c7fd | 4-4 fdad0fd | 5-5 fe1d9fd | 6-6 fe8e2fe | 7-7 febe7fe | 8-8 fe5defe | 9-9 fded4fd | 10-10 fd7cbfd | 11-11 fd0c2fc | 12-12 fc9b9fc | 13-13 fc3b0fc | 14-14 fbca7fb | 15-15 fb59efb | 16-16 faf95fa | 17-17 fa88cfa | 18-18 fa288f9 | 19-19 f9b85f8 | 20-20 f9581f8 | 21-21 f8e7ef7 | 22-22 f887af6 | 23-23 f8277f5 | 24-24 f7c73f4 | 25-25 f7570f3 | 26-26 f6f6df3 | 27-27 f6969f2 | 28-28 f6366f1 | 29-29 f6163f0 | 30-30 f5f60ef | 31-31 f5e5dee | 32-32 f5c5bed | 33-33 f5a58ec | 34-34 f5855eb | 35-35 f5752ea | 36-36 f554fe9 | 37-37 f534de7 | 38-38 f514ae6 | 39-39 f5047e5 | 40-40 f4e45e0 | 41-41 f4b43d8 | 42-42 f4941d0 | 43-43 f463fc7 | 44-44 f443dbf | 45-45 f413bb7 | 46-46 f3f39af | 47-47 f3c37a7 | 48-48 f3a359f | 49-49 f383398 | 50-50 f353290 | 51-51 f333088 | 52-52 f312e81 | 53-53 f2f2d7a | 54-54 f2e2b74 | 55-55 f2c2a6d | 56-56 f2b2967 | 57-57 f292760 | 58-58 f28265a | 59-59 f262554 | 60-60 f25244e | 61-61 f242349 | 62-62 f222243 | 63-63 f21203e | 64-64 f201f39 | 65-65 f1f1e34 | 66-66 f1e1d2f | 67-67 f1d1d2b | 68-73 f1c1c28
+3: 2-25 f8b8b98 | 39-41 f8b8b98 | 49-49 f22c55e | 51-52 f22c55e | 54-59 f22c55e | 63-71 f8b8b98
+5: 2-13 f8b8b98"
+`;
+
+exports[`screen: 'balance entries top-ups' > pt-BR 80 plain 1`] = `
+"
+  DATA                       TIPO      DETALHE         VALOR       SALDO
+ ─────────────────────────────────────────────────────────────────────────
+  9 de dez. de 2026, 18:05   recarga   pix       + R$ 200,00   R$ 453,21
+
+  1 lançamento"
+`;
+
+exports[`screen: 'balance entries top-ups' > pt-BR 120 color 1`] = `
+"
+  DATA                       TIPO      DETALHE         VALOR       SALDO
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────
+  9 de dez. de 2026, 18:05   recarga   pix       + R$ 200,00   R$ 453,21
+
+  1 lançamento
+
+--- styles ---
+1: 2-25 f8b8b98 | 29-35 f8b8b98 | 39-45 f8b8b98 | 49-59 f8b8b98 | 63-71 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fcdbdfc | 3-3 fd3c7fd | 4-4 fdad0fd | 5-5 fe1d9fd | 6-6 fe8e2fe | 7-7 febe7fe | 8-8 fe5defe | 9-9 fded4fd | 10-10 fd7cbfd | 11-11 fd0c2fc | 12-12 fc9b9fc | 13-13 fc3b0fc | 14-14 fbca7fb | 15-15 fb59efb | 16-16 faf95fa | 17-17 fa88cfa | 18-18 fa288f9 | 19-19 f9b85f8 | 20-20 f9581f8 | 21-21 f8e7ef7 | 22-22 f887af6 | 23-23 f8277f5 | 24-24 f7c73f4 | 25-25 f7570f3 | 26-26 f6f6df3 | 27-27 f6969f2 | 28-28 f6366f1 | 29-29 f6163f0 | 30-30 f5f60ef | 31-31 f5e5dee | 32-32 f5c5bed | 33-33 f5a58ec | 34-34 f5855eb | 35-35 f5752ea | 36-36 f554fe9 | 37-37 f534de7 | 38-38 f514ae6 | 39-39 f5047e5 | 40-40 f4e45e0 | 41-41 f4b43d8 | 42-42 f4941d0 | 43-43 f463fc7 | 44-44 f443dbf | 45-45 f413bb7 | 46-46 f3f39af | 47-47 f3c37a7 | 48-48 f3a359f | 49-49 f383398 | 50-50 f353290 | 51-51 f333088 | 52-52 f312e81 | 53-53 f2f2d7a | 54-54 f2e2b74 | 55-55 f2c2a6d | 56-56 f2b2967 | 57-57 f292760 | 58-58 f28265a | 59-59 f262554 | 60-60 f25244e | 61-61 f242349 | 62-62 f222243 | 63-63 f21203e | 64-64 f201f39 | 65-65 f1f1e34 | 66-66 f1e1d2f | 67-67 f1d1d2b | 68-73 f1c1c28
+3: 2-25 f8b8b98 | 39-41 f8b8b98 | 49-49 f22c55e | 51-52 f22c55e | 54-59 f22c55e | 63-71 f8b8b98
+5: 2-13 f8b8b98"
+`;
+
+exports[`screen: 'balance entries top-ups' > pt-BR 120 plain 1`] = `
+"
+  DATA                       TIPO      DETALHE         VALOR       SALDO
+ ─────────────────────────────────────────────────────────────────────────
+  9 de dez. de 2026, 18:05   recarga   pix       + R$ 200,00   R$ 453,21
+
+  1 lançamento"
+`;
+
+exports[`screen: 'balance entries' > en 40 color 1`] = `
+"
+  DATE                        AMOUNT
+ ━━━━━━━━━━━━━━━━━━━──────────────────
+  Dec 9, 2026, 11:02 PM     - R$9.87
+  Dec 9, 2026, 10:02 PM     - R$9.87
+  Dec 9, 2026, 9:02 PM      - R$9.87
+  Dec 9, 2026, 8:02 PM      - R$9.87
+  Dec 9, 2026, 7:02 PM      - R$1.23
+  Dec 9, 2026, 6:05 PM    + R$200.00
+  Dec 9, 2026, 5:02 PM      - R$9.87
+  Dec 9, 2026, 4:02 PM      - R$9.87
+
+  24 entries · page 1 of 3
+
+  Next page:
+  › bladecp balance entries --limit 8
+    --page 2
+
+--- styles ---
+1: 2-22 f8b8b98 | 26-35 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fd3c7fd | 3-3 fe1d9fd | 4-4 febe7fe | 5-5 fded4fd | 6-6 fd0c2fc | 7-7 fc3b0fc | 8-8 fb59efb | 9-9 fa88cfa | 10-10 f9b85f8 | 11-11 f8e7ef7 | 12-12 f8277f5 | 13-13 f7570f3 | 14-14 f6969f2 | 15-15 f6163f0 | 16-16 f5e5dee | 17-17 f5a58ec | 18-18 f5752ea | 19-19 f534de7 | 20-20 f5047e5 | 21-21 f4b43d8 | 22-22 f463fc7 | 23-23 f413bb7 | 24-24 f3c37a7 | 25-25 f383398 | 26-26 f333088 | 27-27 f2f2d7a | 28-28 f2c2a6d | 29-29 f292760 | 30-30 f262554 | 31-31 f242349 | 32-32 f21203e | 33-33 f1f1e34 | 34-34 f1d1d2b | 35-37 f1c1c28
+3: 2-22 f8b8b98
+4: 2-22 f8b8b98
+5: 2-21 f8b8b98
+6: 2-21 f8b8b98
+7: 2-21 f8b8b98
+8: 2-21 f8b8b98 | 26-26 f22c55e | 28-35 f22c55e
+9: 2-21 f8b8b98
+10: 2-21 f8b8b98
+12: 2-25 f8b8b98
+14: 2-11 f8b8b98
+15: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1 | 36-36 f6366f1
+16: 4-9 f6366f1 | 11-11 f6366f1"
+`;
+
+exports[`screen: 'balance entries' > en 40 plain 1`] = `
+"
+  DATE                        AMOUNT
+ ─────────────────────────────────────
+  Dec 9, 2026, 11:02 PM     - R$9.87
+  Dec 9, 2026, 10:02 PM     - R$9.87
+  Dec 9, 2026, 9:02 PM      - R$9.87
+  Dec 9, 2026, 8:02 PM      - R$9.87
+  Dec 9, 2026, 7:02 PM      - R$1.23
+  Dec 9, 2026, 6:05 PM    + R$200.00
+  Dec 9, 2026, 5:02 PM      - R$9.87
+  Dec 9, 2026, 4:02 PM      - R$9.87
+
+  24 entries · page 1 of 3
+
+  Next page:
+  › bladecp balance entries --limit 8
+    --page 2"
+`;
+
+exports[`screen: 'balance entries' > en 80 color 1`] = `
+"
+  DATE                    TYPE     DETAIL             AMOUNT    BALANCE
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────
+  Dec 9, 2026, 11:02 PM   usage    gpu-01, A100     - R$9.87   R$412.50
+  Dec 9, 2026, 10:02 PM   usage    gpu-01, A100     - R$9.87   R$422.37
+  Dec 9, 2026, 9:02 PM    usage    gpu-01, A100     - R$9.87   R$432.24
+  Dec 9, 2026, 8:02 PM    usage    gpu-01, A100     - R$9.87   R$442.11
+  Dec 9, 2026, 7:02 PM    usage    AI models        - R$1.23   R$451.98
+  Dec 9, 2026, 6:05 PM    top-up   pix            + R$200.00   R$453.21
+  Dec 9, 2026, 5:02 PM    usage    gpu-01, A100     - R$9.87   R$253.21
+  Dec 9, 2026, 4:02 PM    usage    gpu-01, A100     - R$9.87   R$263.08
+
+  24 entries · page 1 of 3
+
+  Next page:
+  › bladecp balance entries --limit 8 --page 2
+
+--- styles ---
+1: 2-22 f8b8b98 | 26-31 f8b8b98 | 35-46 f8b8b98 | 50-59 f8b8b98 | 63-70 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fcdbefc | 3-3 fd4c7fd | 4-4 fdad0fd | 5-5 fe1d9fd | 6-6 fe8e3fe | 7-7 febe6fe | 8-8 fe4ddfd | 9-9 fddd3fd | 10-10 fd6cafd | 11-11 fcfc1fc | 12-12 fc8b8fc | 13-13 fc1affc | 14-14 fbba5fb | 15-15 fb49cfb | 16-16 fad93fa | 17-17 fa68bfa | 18-18 fa087f9 | 19-19 f9a84f8 | 20-20 f9380f7 | 21-21 f8d7df7 | 22-22 f8679f6 | 23-23 f8076f5 | 24-24 f7a72f4 | 25-25 f736ff3 | 26-26 f6d6bf2 | 27-27 f6768f1 | 28-28 f6265f1 | 29-29 f6062ef | 30-30 f5f5fee | 31-31 f5d5ced | 32-32 f5b59ec | 33-33 f5956eb | 34-34 f5854ea | 35-35 f5651e9 | 36-36 f544ee8 | 37-37 f524be7 | 38-38 f5148e6 | 39-39 f4f46e4 | 40-40 f4c44dc | 41-41 f4a42d3 | 42-42 f4740cb | 43-43 f453ec3 | 44-44 f423cba | 45-45 f403ab2 | 46-46 f3d38aa | 47-47 f3b36a2 | 48-48 f39349a | 49-49 f363292 | 50-50 f34308b | 51-51 f322e83 | 52-52 f302d7c | 53-53 f2e2c75 | 54-54 f2d2a6f | 55-55 f2b2968 | 56-56 f2a2862 | 57-57 f28265c | 58-58 f272556 | 59-59 f252450 | 60-60 f24234a | 61-61 f232244 | 62-62 f21213f | 63-63 f201f39 | 64-64 f1f1e34 | 65-65 f1e1e30 | 66-66 f1d1d2b | 67-72 f1c1c28
+3: 2-22 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+4: 2-22 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+5: 2-21 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+6: 2-21 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+7: 2-21 f8b8b98 | 35-43 f8b8b98 | 63-70 f8b8b98
+8: 2-21 f8b8b98 | 35-37 f8b8b98 | 50-50 f22c55e | 52-59 f22c55e | 63-70 f8b8b98
+9: 2-21 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+10: 2-21 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+12: 2-25 f8b8b98
+14: 2-11 f8b8b98
+15: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1 | 36-36 f6366f1 | 38-43 f6366f1 | 45-45 f6366f1"
+`;
+
+exports[`screen: 'balance entries' > en 80 plain 1`] = `
+"
+  DATE                    TYPE     DETAIL             AMOUNT    BALANCE
+ ────────────────────────────────────────────────────────────────────────
+  Dec 9, 2026, 11:02 PM   usage    gpu-01, A100     - R$9.87   R$412.50
+  Dec 9, 2026, 10:02 PM   usage    gpu-01, A100     - R$9.87   R$422.37
+  Dec 9, 2026, 9:02 PM    usage    gpu-01, A100     - R$9.87   R$432.24
+  Dec 9, 2026, 8:02 PM    usage    gpu-01, A100     - R$9.87   R$442.11
+  Dec 9, 2026, 7:02 PM    usage    AI models        - R$1.23   R$451.98
+  Dec 9, 2026, 6:05 PM    top-up   pix            + R$200.00   R$453.21
+  Dec 9, 2026, 5:02 PM    usage    gpu-01, A100     - R$9.87   R$253.21
+  Dec 9, 2026, 4:02 PM    usage    gpu-01, A100     - R$9.87   R$263.08
+
+  24 entries · page 1 of 3
+
+  Next page:
+  › bladecp balance entries --limit 8 --page 2"
+`;
+
+exports[`screen: 'balance entries' > en 120 color 1`] = `
+"
+  DATE                    TYPE     DETAIL             AMOUNT    BALANCE
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────
+  Dec 9, 2026, 11:02 PM   usage    gpu-01, A100     - R$9.87   R$412.50
+  Dec 9, 2026, 10:02 PM   usage    gpu-01, A100     - R$9.87   R$422.37
+  Dec 9, 2026, 9:02 PM    usage    gpu-01, A100     - R$9.87   R$432.24
+  Dec 9, 2026, 8:02 PM    usage    gpu-01, A100     - R$9.87   R$442.11
+  Dec 9, 2026, 7:02 PM    usage    AI models        - R$1.23   R$451.98
+  Dec 9, 2026, 6:05 PM    top-up   pix            + R$200.00   R$453.21
+  Dec 9, 2026, 5:02 PM    usage    gpu-01, A100     - R$9.87   R$253.21
+  Dec 9, 2026, 4:02 PM    usage    gpu-01, A100     - R$9.87   R$263.08
+
+  24 entries · page 1 of 3
+
+  Next page:
+  › bladecp balance entries --limit 8 --page 2
+
+--- styles ---
+1: 2-22 f8b8b98 | 26-31 f8b8b98 | 35-46 f8b8b98 | 50-59 f8b8b98 | 63-70 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fcdbefc | 3-3 fd4c7fd | 4-4 fdad0fd | 5-5 fe1d9fd | 6-6 fe8e3fe | 7-7 febe6fe | 8-8 fe4ddfd | 9-9 fddd3fd | 10-10 fd6cafd | 11-11 fcfc1fc | 12-12 fc8b8fc | 13-13 fc1affc | 14-14 fbba5fb | 15-15 fb49cfb | 16-16 fad93fa | 17-17 fa68bfa | 18-18 fa087f9 | 19-19 f9a84f8 | 20-20 f9380f7 | 21-21 f8d7df7 | 22-22 f8679f6 | 23-23 f8076f5 | 24-24 f7a72f4 | 25-25 f736ff3 | 26-26 f6d6bf2 | 27-27 f6768f1 | 28-28 f6265f1 | 29-29 f6062ef | 30-30 f5f5fee | 31-31 f5d5ced | 32-32 f5b59ec | 33-33 f5956eb | 34-34 f5854ea | 35-35 f5651e9 | 36-36 f544ee8 | 37-37 f524be7 | 38-38 f5148e6 | 39-39 f4f46e4 | 40-40 f4c44dc | 41-41 f4a42d3 | 42-42 f4740cb | 43-43 f453ec3 | 44-44 f423cba | 45-45 f403ab2 | 46-46 f3d38aa | 47-47 f3b36a2 | 48-48 f39349a | 49-49 f363292 | 50-50 f34308b | 51-51 f322e83 | 52-52 f302d7c | 53-53 f2e2c75 | 54-54 f2d2a6f | 55-55 f2b2968 | 56-56 f2a2862 | 57-57 f28265c | 58-58 f272556 | 59-59 f252450 | 60-60 f24234a | 61-61 f232244 | 62-62 f21213f | 63-63 f201f39 | 64-64 f1f1e34 | 65-65 f1e1e30 | 66-66 f1d1d2b | 67-72 f1c1c28
+3: 2-22 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+4: 2-22 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+5: 2-21 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+6: 2-21 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+7: 2-21 f8b8b98 | 35-43 f8b8b98 | 63-70 f8b8b98
+8: 2-21 f8b8b98 | 35-37 f8b8b98 | 50-50 f22c55e | 52-59 f22c55e | 63-70 f8b8b98
+9: 2-21 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+10: 2-21 f8b8b98 | 35-46 f8b8b98 | 63-70 f8b8b98
+12: 2-25 f8b8b98
+14: 2-11 f8b8b98
+15: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1 | 36-36 f6366f1 | 38-43 f6366f1 | 45-45 f6366f1"
+`;
+
+exports[`screen: 'balance entries' > en 120 plain 1`] = `
+"
+  DATE                    TYPE     DETAIL             AMOUNT    BALANCE
+ ────────────────────────────────────────────────────────────────────────
+  Dec 9, 2026, 11:02 PM   usage    gpu-01, A100     - R$9.87   R$412.50
+  Dec 9, 2026, 10:02 PM   usage    gpu-01, A100     - R$9.87   R$422.37
+  Dec 9, 2026, 9:02 PM    usage    gpu-01, A100     - R$9.87   R$432.24
+  Dec 9, 2026, 8:02 PM    usage    gpu-01, A100     - R$9.87   R$442.11
+  Dec 9, 2026, 7:02 PM    usage    AI models        - R$1.23   R$451.98
+  Dec 9, 2026, 6:05 PM    top-up   pix            + R$200.00   R$453.21
+  Dec 9, 2026, 5:02 PM    usage    gpu-01, A100     - R$9.87   R$253.21
+  Dec 9, 2026, 4:02 PM    usage    gpu-01, A100     - R$9.87   R$263.08
+
+  24 entries · page 1 of 3
+
+  Next page:
+  › bladecp balance entries --limit 8 --page 2"
+`;
+
+exports[`screen: 'balance entries' > es 40 color 1`] = `
+"
+  FECHA                      MONTO
+ ━━━━━━━━━━━━━━━━━━─────────────────
+  9 dic 2026, 23:02     - 9,87 BRL
+  9 dic 2026, 22:02     - 9,87 BRL
+  9 dic 2026, 21:02     - 9,87 BRL
+  9 dic 2026, 20:02     - 9,87 BRL
+  9 dic 2026, 19:02     - 1,23 BRL
+  9 dic 2026, 18:05   + 200,00 BRL
+  9 dic 2026, 17:02     - 9,87 BRL
+  9 dic 2026, 16:02     - 9,87 BRL
+
+  24 movimientos · página 1 de 3
+
+  Página siguiente:
+  › bladecp balance entries --limit 8
+    --page 2
+
+--- styles ---
+1: 2-18 f8b8b98 | 22-33 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fd4c8fd | 3-3 fe3dbfd | 4-4 fe9e4fe | 5-5 fdad0fd | 6-6 fccbdfc | 7-7 fbeaafb | 8-8 fb097fb | 9-9 fa288f9 | 10-10 f9481f8 | 11-11 f877af6 | 12-12 f7a72f4 | 13-13 f6d6bf2 | 14-14 f6264f0 | 15-15 f5e5eee | 16-16 f5a58ec | 17-17 f5752ea | 18-18 f534de7 | 19-19 f5047e5 | 20-20 f4a42d6 | 21-21 f453ec5 | 22-22 f403ab3 | 23-23 f3b36a3 | 24-24 f363292 | 25-25 f312e82 | 26-26 f2e2b74 | 27-27 f2b2966 | 28-28 f282659 | 29-29 f25234d | 30-30 f222141 | 31-31 f1f1f36 | 32-32 f1d1d2c | 33-35 f1c1c28
+3: 2-18 f8b8b98
+4: 2-18 f8b8b98
+5: 2-18 f8b8b98
+6: 2-18 f8b8b98
+7: 2-18 f8b8b98
+8: 2-18 f8b8b98 | 22-22 f22c55e | 24-29 f22c55e | 31-33 f22c55e
+9: 2-18 f8b8b98
+10: 2-18 f8b8b98
+12: 2-31 f8b8b98
+14: 2-18 f8b8b98
+15: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1 | 36-36 f6366f1
+16: 4-9 f6366f1 | 11-11 f6366f1"
+`;
+
+exports[`screen: 'balance entries' > es 40 plain 1`] = `
+"
+  FECHA                      MONTO
+ ───────────────────────────────────
+  9 dic 2026, 23:02     - 9,87 BRL
+  9 dic 2026, 22:02     - 9,87 BRL
+  9 dic 2026, 21:02     - 9,87 BRL
+  9 dic 2026, 20:02     - 9,87 BRL
+  9 dic 2026, 19:02     - 1,23 BRL
+  9 dic 2026, 18:05   + 200,00 BRL
+  9 dic 2026, 17:02     - 9,87 BRL
+  9 dic 2026, 16:02     - 9,87 BRL
+
+  24 movimientos · página 1 de 3
+
+  Página siguiente:
+  › bladecp balance entries --limit 8
+    --page 2"
+`;
+
+exports[`screen: 'balance entries' > es 80 color 1`] = `
+"
+  FECHA               TIPO      DETALLE                MONTO        SALDO
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────
+  9 dic 2026, 23:02   uso       gpu-01, A100      - 9,87 BRL   412,50 BRL
+  9 dic 2026, 22:02   uso       gpu-01, A100      - 9,87 BRL   422,37 BRL
+  9 dic 2026, 21:02   uso       gpu-01, A100      - 9,87 BRL   432,24 BRL
+  9 dic 2026, 20:02   uso       gpu-01, A100      - 9,87 BRL   442,11 BRL
+  9 dic 2026, 19:02   uso       modelos de IA     - 1,23 BRL   451,98 BRL
+  9 dic 2026, 18:05   recarga   pix             + 200,00 BRL   453,21 BRL
+  9 dic 2026, 17:02   uso       gpu-01, A100      - 9,87 BRL   253,21 BRL
+  9 dic 2026, 16:02   uso       gpu-01, A100      - 9,87 BRL   263,08 BRL
+
+  24 movimientos · página 1 de 3
+
+  Página siguiente:
+  › bladecp balance entries --limit 8 --page 2
+
+--- styles ---
+1: 2-18 f8b8b98 | 22-28 f8b8b98 | 32-44 f8b8b98 | 48-59 f8b8b98 | 63-72 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fcdbdfc | 3-3 fd3c6fd | 4-4 fdacffd | 5-5 fe1d8fd | 6-6 fe7e1fe | 7-7 fece8fe | 8-8 fe5defe | 9-9 fded5fd | 10-10 fd8ccfd | 11-11 fd1c3fc | 12-12 fcabafc | 13-13 fc4b2fc | 14-14 fbda9fb | 15-15 fb7a0fb | 16-16 fb097fb | 17-17 fa98efa | 18-18 fa389f9 | 19-19 f9d85f9 | 20-20 f9682f8 | 21-21 f907ff7 | 22-22 f8a7bf6 | 23-23 f8478f5 | 24-24 f7e74f5 | 25-25 f7771f4 | 26-26 f716ef3 | 27-27 f6b6af2 | 28-28 f6567f1 | 29-29 f6264f0 | 30-30 f6061ef | 31-31 f5e5fee | 32-32 f5d5ced | 33-33 f5b59ec | 34-34 f5956eb | 35-35 f5753ea | 36-36 f5651e9 | 37-37 f544ee8 | 38-38 f524be7 | 39-39 f5149e6 | 40-40 f4f46e5 | 41-41 f4c44dd | 42-42 f4a42d4 | 43-43 f4840cc | 44-44 f453ec4 | 45-45 f433cbc | 46-46 f403ab4 | 47-47 f3e38ac | 48-48 f3c36a4 | 49-49 f39359d | 50-50 f373395 | 51-51 f35318d | 52-52 f322f86 | 53-53 f302e7f | 54-54 f2f2c78 | 55-55 f2d2b72 | 56-56 f2c2a6c | 57-57 f2a2865 | 58-58 f29275f | 59-59 f282659 | 60-60 f262553 | 61-61 f25244d | 62-62 f242248 | 63-63 f222142 | 64-64 f21203d | 65-65 f201f38 | 66-66 f1f1e33 | 67-67 f1e1d2f | 68-68 f1d1d2b | 69-74 f1c1c28
+3: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+4: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+5: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+6: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+7: 2-18 f8b8b98 | 32-44 f8b8b98 | 63-72 f8b8b98
+8: 2-18 f8b8b98 | 32-34 f8b8b98 | 48-48 f22c55e | 50-55 f22c55e | 57-59 f22c55e | 63-72 f8b8b98
+9: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+10: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+12: 2-31 f8b8b98
+14: 2-18 f8b8b98
+15: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1 | 36-36 f6366f1 | 38-43 f6366f1 | 45-45 f6366f1"
+`;
+
+exports[`screen: 'balance entries' > es 80 plain 1`] = `
+"
+  FECHA               TIPO      DETALLE                MONTO        SALDO
+ ──────────────────────────────────────────────────────────────────────────
+  9 dic 2026, 23:02   uso       gpu-01, A100      - 9,87 BRL   412,50 BRL
+  9 dic 2026, 22:02   uso       gpu-01, A100      - 9,87 BRL   422,37 BRL
+  9 dic 2026, 21:02   uso       gpu-01, A100      - 9,87 BRL   432,24 BRL
+  9 dic 2026, 20:02   uso       gpu-01, A100      - 9,87 BRL   442,11 BRL
+  9 dic 2026, 19:02   uso       modelos de IA     - 1,23 BRL   451,98 BRL
+  9 dic 2026, 18:05   recarga   pix             + 200,00 BRL   453,21 BRL
+  9 dic 2026, 17:02   uso       gpu-01, A100      - 9,87 BRL   253,21 BRL
+  9 dic 2026, 16:02   uso       gpu-01, A100      - 9,87 BRL   263,08 BRL
+
+  24 movimientos · página 1 de 3
+
+  Página siguiente:
+  › bladecp balance entries --limit 8 --page 2"
+`;
+
+exports[`screen: 'balance entries' > es 120 color 1`] = `
+"
+  FECHA               TIPO      DETALLE                MONTO        SALDO
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────
+  9 dic 2026, 23:02   uso       gpu-01, A100      - 9,87 BRL   412,50 BRL
+  9 dic 2026, 22:02   uso       gpu-01, A100      - 9,87 BRL   422,37 BRL
+  9 dic 2026, 21:02   uso       gpu-01, A100      - 9,87 BRL   432,24 BRL
+  9 dic 2026, 20:02   uso       gpu-01, A100      - 9,87 BRL   442,11 BRL
+  9 dic 2026, 19:02   uso       modelos de IA     - 1,23 BRL   451,98 BRL
+  9 dic 2026, 18:05   recarga   pix             + 200,00 BRL   453,21 BRL
+  9 dic 2026, 17:02   uso       gpu-01, A100      - 9,87 BRL   253,21 BRL
+  9 dic 2026, 16:02   uso       gpu-01, A100      - 9,87 BRL   263,08 BRL
+
+  24 movimientos · página 1 de 3
+
+  Página siguiente:
+  › bladecp balance entries --limit 8 --page 2
+
+--- styles ---
+1: 2-18 f8b8b98 | 22-28 f8b8b98 | 32-44 f8b8b98 | 48-59 f8b8b98 | 63-72 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fcdbdfc | 3-3 fd3c6fd | 4-4 fdacffd | 5-5 fe1d8fd | 6-6 fe7e1fe | 7-7 fece8fe | 8-8 fe5defe | 9-9 fded5fd | 10-10 fd8ccfd | 11-11 fd1c3fc | 12-12 fcabafc | 13-13 fc4b2fc | 14-14 fbda9fb | 15-15 fb7a0fb | 16-16 fb097fb | 17-17 fa98efa | 18-18 fa389f9 | 19-19 f9d85f9 | 20-20 f9682f8 | 21-21 f907ff7 | 22-22 f8a7bf6 | 23-23 f8478f5 | 24-24 f7e74f5 | 25-25 f7771f4 | 26-26 f716ef3 | 27-27 f6b6af2 | 28-28 f6567f1 | 29-29 f6264f0 | 30-30 f6061ef | 31-31 f5e5fee | 32-32 f5d5ced | 33-33 f5b59ec | 34-34 f5956eb | 35-35 f5753ea | 36-36 f5651e9 | 37-37 f544ee8 | 38-38 f524be7 | 39-39 f5149e6 | 40-40 f4f46e5 | 41-41 f4c44dd | 42-42 f4a42d4 | 43-43 f4840cc | 44-44 f453ec4 | 45-45 f433cbc | 46-46 f403ab4 | 47-47 f3e38ac | 48-48 f3c36a4 | 49-49 f39359d | 50-50 f373395 | 51-51 f35318d | 52-52 f322f86 | 53-53 f302e7f | 54-54 f2f2c78 | 55-55 f2d2b72 | 56-56 f2c2a6c | 57-57 f2a2865 | 58-58 f29275f | 59-59 f282659 | 60-60 f262553 | 61-61 f25244d | 62-62 f242248 | 63-63 f222142 | 64-64 f21203d | 65-65 f201f38 | 66-66 f1f1e33 | 67-67 f1e1d2f | 68-68 f1d1d2b | 69-74 f1c1c28
+3: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+4: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+5: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+6: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+7: 2-18 f8b8b98 | 32-44 f8b8b98 | 63-72 f8b8b98
+8: 2-18 f8b8b98 | 32-34 f8b8b98 | 48-48 f22c55e | 50-55 f22c55e | 57-59 f22c55e | 63-72 f8b8b98
+9: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+10: 2-18 f8b8b98 | 32-43 f8b8b98 | 63-72 f8b8b98
+12: 2-31 f8b8b98
+14: 2-18 f8b8b98
+15: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1 | 36-36 f6366f1 | 38-43 f6366f1 | 45-45 f6366f1"
+`;
+
+exports[`screen: 'balance entries' > es 120 plain 1`] = `
+"
+  FECHA               TIPO      DETALLE                MONTO        SALDO
+ ──────────────────────────────────────────────────────────────────────────
+  9 dic 2026, 23:02   uso       gpu-01, A100      - 9,87 BRL   412,50 BRL
+  9 dic 2026, 22:02   uso       gpu-01, A100      - 9,87 BRL   422,37 BRL
+  9 dic 2026, 21:02   uso       gpu-01, A100      - 9,87 BRL   432,24 BRL
+  9 dic 2026, 20:02   uso       gpu-01, A100      - 9,87 BRL   442,11 BRL
+  9 dic 2026, 19:02   uso       modelos de IA     - 1,23 BRL   451,98 BRL
+  9 dic 2026, 18:05   recarga   pix             + 200,00 BRL   453,21 BRL
+  9 dic 2026, 17:02   uso       gpu-01, A100      - 9,87 BRL   253,21 BRL
+  9 dic 2026, 16:02   uso       gpu-01, A100      - 9,87 BRL   263,08 BRL
+
+  24 movimientos · página 1 de 3
+
+  Página siguiente:
+  › bladecp balance entries --limit 8 --page 2"
+`;
+
+exports[`screen: 'balance entries' > pt-BR 40 color 1`] = `
+"
+        VALOR
+ ━━━━━━━───────
+    - R$ 9,87
+    - R$ 9,87
+    - R$ 9,87
+    - R$ 9,87
+    - R$ 1,23
+  + R$ 200,00
+    - R$ 9,87
+    - R$ 9,87
+
+  24 lançamentos · página 1 de 3
+
+  Próxima página:
+  › bladecp balance entries --limit 8
+    --page 2
+
+--- styles ---
+1: 2-12 f8b8b98
+2: 1-1 fc6b4fc | 2-2 febe7fe | 3-3 fc9b8fc | 4-4 fa489fa | 5-5 f8176f5 | 6-6 f6264f0 | 7-7 f5854ea | 8-8 f4e45e2 | 9-9 f413ab5 | 10-10 f343089 | 11-11 f2a2864 | 12-12 f232244 | 13-13 f1c1c29 | 14-14 f1c1c28
+8: 2-2 f22c55e | 4-5 f22c55e | 7-12 f22c55e
+12: 2-31 f8b8b98
+14: 2-16 f8b8b98
+15: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1 | 36-36 f6366f1
+16: 4-9 f6366f1 | 11-11 f6366f1"
+`;
+
+exports[`screen: 'balance entries' > pt-BR 40 plain 1`] = `
+"
+        VALOR
+ ──────────────
+    - R$ 9,87
+    - R$ 9,87
+    - R$ 9,87
+    - R$ 9,87
+    - R$ 1,23
+  + R$ 200,00
+    - R$ 9,87
+    - R$ 9,87
+
+  24 lançamentos · página 1 de 3
+
+  Próxima página:
+  › bladecp balance entries --limit 8
+    --page 2"
+`;
+
+exports[`screen: 'balance entries' > pt-BR 80 color 1`] = `
+"
+  DATA                       TIPO      DETALHE               VALOR       SALDO
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────────────
+  9 de dez. de 2026, 23:02   uso       gpu-01, A100      - R$ 9,87   R$ 412,50
+  9 de dez. de 2026, 22:02   uso       gpu-01, A100      - R$ 9,87   R$ 422,37
+  9 de dez. de 2026, 21:02   uso       gpu-01, A100      - R$ 9,87   R$ 432,24
+  9 de dez. de 2026, 20:02   uso       gpu-01, A100      - R$ 9,87   R$ 442,11
+  9 de dez. de 2026, 19:02   uso       modelos de IA     - R$ 1,23   R$ 451,98
+  9 de dez. de 2026, 18:05   recarga   pix             + R$ 200,00   R$ 453,21
+  9 de dez. de 2026, 17:02   uso       gpu-01, A100      - R$ 9,87   R$ 253,21
+  9 de dez. de 2026, 16:02   uso       gpu-01, A100      - R$ 9,87   R$ 263,08
+
+  24 lançamentos · página 1 de 3
+
+  Próxima página:
+  › bladecp balance entries --limit 8 --page 2
+
+--- styles ---
+1: 2-25 f8b8b98 | 29-35 f8b8b98 | 39-51 f8b8b98 | 55-65 f8b8b98 | 69-77 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fccbdfc | 3-3 fd2c5fc | 4-4 fd9cefd | 5-5 fdfd6fd | 6-6 fe5defe | 7-7 febe7fe | 8-8 fe8e3fe | 9-9 fe2dafd | 10-10 fdcd2fd | 11-11 fd5c9fd | 12-12 fcfc1fc | 13-13 fc9b8fc | 14-14 fc3b0fc | 15-15 fbca8fb | 16-16 fb6a0fb | 17-17 fb097fb | 18-18 faa8ffa | 19-19 fa489fa | 20-20 f9e86f9 | 21-21 f9883f8 | 22-22 f9280f7 | 23-23 f8c7df6 | 24-24 f8779f6 | 25-25 f8176f5 | 26-26 f7b73f4 | 27-27 f7570f3 | 28-28 f706df3 | 29-29 f6a6af2 | 30-30 f6467f1 | 31-31 f6264f0 | 32-32 f6061ef | 33-33 f5e5fee | 34-34 f5d5ced | 35-35 f5b59ec | 36-36 f5a57eb | 37-37 f5854ea | 38-38 f5652e9 | 39-39 f554fe8 | 40-40 f534de7 | 41-41 f524ae7 | 42-42 f5048e6 | 43-43 f4e45e2 | 44-44 f4c43db | 45-45 f4a42d3 | 46-46 f4740cb | 47-47 f453ec4 | 48-48 f433cbc | 49-49 f413ab5 | 50-50 f3e39ad | 51-51 f3c37a6 | 52-52 f3a359f | 53-53 f383398 | 54-54 f363290 | 55-55 f343089 | 56-56 f312e82 | 57-57 f302d7c | 58-58 f2e2c76 | 59-59 f2d2b70 | 60-60 f2c296a | 61-61 f2a2864 | 62-62 f29275f | 63-63 f282659 | 64-64 f262553 | 65-65 f25244e | 66-66 f242349 | 67-67 f232244 | 68-68 f21213f | 69-69 f20203a | 70-70 f1f1f35 | 71-71 f1e1e31 | 72-72 f1d1d2d | 73-73 f1c1c29 | 74-79 f1c1c28
+3: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+4: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+5: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+6: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+7: 2-25 f8b8b98 | 39-51 f8b8b98 | 69-77 f8b8b98
+8: 2-25 f8b8b98 | 39-41 f8b8b98 | 55-55 f22c55e | 57-58 f22c55e | 60-65 f22c55e | 69-77 f8b8b98
+9: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+10: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+12: 2-31 f8b8b98
+14: 2-16 f8b8b98
+15: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1 | 36-36 f6366f1 | 38-43 f6366f1 | 45-45 f6366f1"
+`;
+
+exports[`screen: 'balance entries' > pt-BR 80 plain 1`] = `
+"
+  DATA                       TIPO      DETALHE               VALOR       SALDO
+ ───────────────────────────────────────────────────────────────────────────────
+  9 de dez. de 2026, 23:02   uso       gpu-01, A100      - R$ 9,87   R$ 412,50
+  9 de dez. de 2026, 22:02   uso       gpu-01, A100      - R$ 9,87   R$ 422,37
+  9 de dez. de 2026, 21:02   uso       gpu-01, A100      - R$ 9,87   R$ 432,24
+  9 de dez. de 2026, 20:02   uso       gpu-01, A100      - R$ 9,87   R$ 442,11
+  9 de dez. de 2026, 19:02   uso       modelos de IA     - R$ 1,23   R$ 451,98
+  9 de dez. de 2026, 18:05   recarga   pix             + R$ 200,00   R$ 453,21
+  9 de dez. de 2026, 17:02   uso       gpu-01, A100      - R$ 9,87   R$ 253,21
+  9 de dez. de 2026, 16:02   uso       gpu-01, A100      - R$ 9,87   R$ 263,08
+
+  24 lançamentos · página 1 de 3
+
+  Próxima página:
+  › bladecp balance entries --limit 8 --page 2"
+`;
+
+exports[`screen: 'balance entries' > pt-BR 120 color 1`] = `
+"
+  DATA                       TIPO      DETALHE               VALOR       SALDO
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────────────
+  9 de dez. de 2026, 23:02   uso       gpu-01, A100      - R$ 9,87   R$ 412,50
+  9 de dez. de 2026, 22:02   uso       gpu-01, A100      - R$ 9,87   R$ 422,37
+  9 de dez. de 2026, 21:02   uso       gpu-01, A100      - R$ 9,87   R$ 432,24
+  9 de dez. de 2026, 20:02   uso       gpu-01, A100      - R$ 9,87   R$ 442,11
+  9 de dez. de 2026, 19:02   uso       modelos de IA     - R$ 1,23   R$ 451,98
+  9 de dez. de 2026, 18:05   recarga   pix             + R$ 200,00   R$ 453,21
+  9 de dez. de 2026, 17:02   uso       gpu-01, A100      - R$ 9,87   R$ 253,21
+  9 de dez. de 2026, 16:02   uso       gpu-01, A100      - R$ 9,87   R$ 263,08
+
+  24 lançamentos · página 1 de 3
+
+  Próxima página:
+  › bladecp balance entries --limit 8 --page 2
+
+--- styles ---
+1: 2-25 f8b8b98 | 29-35 f8b8b98 | 39-51 f8b8b98 | 55-65 f8b8b98 | 69-77 f8b8b98
+2: 1-1 fc6b4fc | 2-2 fccbdfc | 3-3 fd2c5fc | 4-4 fd9cefd | 5-5 fdfd6fd | 6-6 fe5defe | 7-7 febe7fe | 8-8 fe8e3fe | 9-9 fe2dafd | 10-10 fdcd2fd | 11-11 fd5c9fd | 12-12 fcfc1fc | 13-13 fc9b8fc | 14-14 fc3b0fc | 15-15 fbca8fb | 16-16 fb6a0fb | 17-17 fb097fb | 18-18 faa8ffa | 19-19 fa489fa | 20-20 f9e86f9 | 21-21 f9883f8 | 22-22 f9280f7 | 23-23 f8c7df6 | 24-24 f8779f6 | 25-25 f8176f5 | 26-26 f7b73f4 | 27-27 f7570f3 | 28-28 f706df3 | 29-29 f6a6af2 | 30-30 f6467f1 | 31-31 f6264f0 | 32-32 f6061ef | 33-33 f5e5fee | 34-34 f5d5ced | 35-35 f5b59ec | 36-36 f5a57eb | 37-37 f5854ea | 38-38 f5652e9 | 39-39 f554fe8 | 40-40 f534de7 | 41-41 f524ae7 | 42-42 f5048e6 | 43-43 f4e45e2 | 44-44 f4c43db | 45-45 f4a42d3 | 46-46 f4740cb | 47-47 f453ec4 | 48-48 f433cbc | 49-49 f413ab5 | 50-50 f3e39ad | 51-51 f3c37a6 | 52-52 f3a359f | 53-53 f383398 | 54-54 f363290 | 55-55 f343089 | 56-56 f312e82 | 57-57 f302d7c | 58-58 f2e2c76 | 59-59 f2d2b70 | 60-60 f2c296a | 61-61 f2a2864 | 62-62 f29275f | 63-63 f282659 | 64-64 f262553 | 65-65 f25244e | 66-66 f242349 | 67-67 f232244 | 68-68 f21213f | 69-69 f20203a | 70-70 f1f1f35 | 71-71 f1e1e31 | 72-72 f1d1d2d | 73-73 f1c1c29 | 74-79 f1c1c28
+3: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+4: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+5: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+6: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+7: 2-25 f8b8b98 | 39-51 f8b8b98 | 69-77 f8b8b98
+8: 2-25 f8b8b98 | 39-41 f8b8b98 | 55-55 f22c55e | 57-58 f22c55e | 60-65 f22c55e | 69-77 f8b8b98
+9: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+10: 2-25 f8b8b98 | 39-50 f8b8b98 | 69-77 f8b8b98
+12: 2-31 f8b8b98
+14: 2-16 f8b8b98
+15: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1 | 36-36 f6366f1 | 38-43 f6366f1 | 45-45 f6366f1"
+`;
+
+exports[`screen: 'balance entries' > pt-BR 120 plain 1`] = `
+"
+  DATA                       TIPO      DETALHE               VALOR       SALDO
+ ───────────────────────────────────────────────────────────────────────────────
+  9 de dez. de 2026, 23:02   uso       gpu-01, A100      - R$ 9,87   R$ 412,50
+  9 de dez. de 2026, 22:02   uso       gpu-01, A100      - R$ 9,87   R$ 422,37
+  9 de dez. de 2026, 21:02   uso       gpu-01, A100      - R$ 9,87   R$ 432,24
+  9 de dez. de 2026, 20:02   uso       gpu-01, A100      - R$ 9,87   R$ 442,11
+  9 de dez. de 2026, 19:02   uso       modelos de IA     - R$ 1,23   R$ 451,98
+  9 de dez. de 2026, 18:05   recarga   pix             + R$ 200,00   R$ 453,21
+  9 de dez. de 2026, 17:02   uso       gpu-01, A100      - R$ 9,87   R$ 253,21
+  9 de dez. de 2026, 16:02   uso       gpu-01, A100      - R$ 9,87   R$ 263,08
+
+  24 lançamentos · página 1 de 3
+
+  Próxima página:
+  › bladecp balance entries --limit 8 --page 2"
+`;
+
+exports[`screen: 'balance none yet' > en 40 color 1`] = `
+"
+  Balance   ○ no balance yet
+ ━━━━━━━━━━━━━─────────────────────────
+
+  The account has no balance yet.
+  The first top-up in the BladeCP
+  Hub creates it, in the currency
+  you choose.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et
+
+--- styles ---
+1: 2-8 B | 12-12 f62627a
+2: 1-1 f907ff7 | 2-2 fa88cfa | 3-3 fc1adfb | 4-4 fdad0fd | 5-5 fe5defe | 6-6 fcbbbfc | 7-7 fb299fb | 8-8 f9a84f8 | 9-9 f8377f5 | 10-10 f6d6bf2 | 11-11 f6061ef | 12-12 f5a57eb | 13-13 f544ee8 | 14-14 f4f46e4 | 15-15 f4740ca | 16-16 f403ab2 | 17-17 f39349c | 18-18 f332f87 | 19-19 f2e2c75 | 20-20 f2a2865 | 21-21 f272557 | 22-22 f24234a | 23-23 f21213f | 24-24 f1f1f36 | 25-25 f1e1d2f | 26-26 f1c1c2a | 27-38 f1c1c28
+4: 2-32 f8b8b98
+5: 2-32 f8b8b98
+6: 2-32 f8b8b98
+7: 2-12 f8b8b98
+9: 2-27 f8b8b98
+10: 2-2 fa78bfa | 4-39 f6366f1
+11: 0-1 f6366f1"
+`;
+
+exports[`screen: 'balance none yet' > en 40 plain 1`] = `
+"
+  Balance   ○ no balance yet
+ ──────────────────────────────────────
+
+  The account has no balance yet.
+  The first top-up in the BladeCP
+  Hub creates it, in the currency
+  you choose.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et"
+`;
+
+exports[`screen: 'balance none yet' > en 80 color 1`] = `
+"
+  Balance   ○ no balance yet
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+
+  The account has no balance yet. The first top-up in the BladeCP Hub
+  creates it, in the currency you choose.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+
+--- styles ---
+1: 2-8 B | 12-12 f62627a
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+4: 2-68 f8b8b98
+5: 2-40 f8b8b98
+7: 2-27 f8b8b98
+8: 2-2 fa78bfa | 4-41 f6366f1"
+`;
+
+exports[`screen: 'balance none yet' > en 80 plain 1`] = `
+"
+  Balance   ○ no balance yet
+ ──────────────────────────────────────────────────────────────────────────────
+
+  The account has no balance yet. The first top-up in the BladeCP Hub
+  creates it, in the currency you choose.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet"
+`;
+
+exports[`screen: 'balance none yet' > en 120 color 1`] = `
+"
+  Balance   ○ no balance yet
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+
+  The account has no balance yet. The first top-up in the BladeCP Hub
+  creates it, in the currency you choose.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+
+--- styles ---
+1: 2-8 B | 12-12 f62627a
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+4: 2-68 f8b8b98
+5: 2-40 f8b8b98
+7: 2-27 f8b8b98
+8: 2-2 fa78bfa | 4-41 f6366f1"
+`;
+
+exports[`screen: 'balance none yet' > en 120 plain 1`] = `
+"
+  Balance   ○ no balance yet
+ ──────────────────────────────────────────────────────────────────────────────
+
+  The account has no balance yet. The first top-up in the BladeCP Hub
+  creates it, in the currency you choose.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet"
+`;
+
+exports[`screen: 'balance none yet' > es 40 color 1`] = `
+"
+  Saldo   ○ sin saldo todavía
+ ━━━━━━━━━━━━━─────────────────────────
+
+  La cuenta todavía no tiene saldo.
+  La primera recarga en el BladeCP
+  Hub lo crea, en la moneda que
+  elijas.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et
+
+--- styles ---
+1: 2-6 B | 10-10 f62627a
+2: 1-1 f907ff7 | 2-2 fa88cfa | 3-3 fc1adfb | 4-4 fdad0fd | 5-5 fe5defe | 6-6 fcbbbfc | 7-7 fb299fb | 8-8 f9a84f8 | 9-9 f8377f5 | 10-10 f6d6bf2 | 11-11 f6061ef | 12-12 f5a57eb | 13-13 f544ee8 | 14-14 f4f46e4 | 15-15 f4740ca | 16-16 f403ab2 | 17-17 f39349c | 18-18 f332f87 | 19-19 f2e2c75 | 20-20 f2a2865 | 21-21 f272557 | 22-22 f24234a | 23-23 f21213f | 24-24 f1f1f36 | 25-25 f1e1d2f | 26-26 f1c1c2a | 27-38 f1c1c28
+4: 2-34 f8b8b98
+5: 2-33 f8b8b98
+6: 2-30 f8b8b98
+7: 2-8 f8b8b98
+9: 2-27 f8b8b98
+10: 2-2 fa78bfa | 4-39 f6366f1
+11: 0-1 f6366f1"
+`;
+
+exports[`screen: 'balance none yet' > es 40 plain 1`] = `
+"
+  Saldo   ○ sin saldo todavía
+ ──────────────────────────────────────
+
+  La cuenta todavía no tiene saldo.
+  La primera recarga en el BladeCP
+  Hub lo crea, en la moneda que
+  elijas.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et"
+`;
+
+exports[`screen: 'balance none yet' > es 80 color 1`] = `
+"
+  Saldo   ○ sin saldo todavía
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+
+  La cuenta todavía no tiene saldo. La primera recarga en el BladeCP Hub lo
+  crea, en la moneda que elijas.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+
+--- styles ---
+1: 2-6 B | 10-10 f62627a
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+4: 2-74 f8b8b98
+5: 2-31 f8b8b98
+7: 2-27 f8b8b98
+8: 2-2 fa78bfa | 4-41 f6366f1"
+`;
+
+exports[`screen: 'balance none yet' > es 80 plain 1`] = `
+"
+  Saldo   ○ sin saldo todavía
+ ──────────────────────────────────────────────────────────────────────────────
+
+  La cuenta todavía no tiene saldo. La primera recarga en el BladeCP Hub lo
+  crea, en la moneda que elijas.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet"
+`;
+
+exports[`screen: 'balance none yet' > es 120 color 1`] = `
+"
+  Saldo   ○ sin saldo todavía
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+
+  La cuenta todavía no tiene saldo. La primera recarga en el BladeCP Hub lo
+  crea, en la moneda que elijas.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+
+--- styles ---
+1: 2-6 B | 10-10 f62627a
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+4: 2-74 f8b8b98
+5: 2-31 f8b8b98
+7: 2-27 f8b8b98
+8: 2-2 fa78bfa | 4-41 f6366f1"
+`;
+
+exports[`screen: 'balance none yet' > es 120 plain 1`] = `
+"
+  Saldo   ○ sin saldo todavía
+ ──────────────────────────────────────────────────────────────────────────────
+
+  La cuenta todavía no tiene saldo. La primera recarga en el BladeCP Hub lo
+  crea, en la moneda que elijas.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet"
+`;
+
+exports[`screen: 'balance none yet' > pt-BR 40 color 1`] = `
+"
+  Saldo   ○ sem saldo ainda
+ ━━━━━━━━━━━━━─────────────────────────
+
+  A conta ainda não tem saldo. A
+  primeira recarga no BladeCP Hub
+  cria o saldo, na moeda que você
+  escolher.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et
+
+--- styles ---
+1: 2-6 B | 10-10 f62627a
+2: 1-1 f907ff7 | 2-2 fa88cfa | 3-3 fc1adfb | 4-4 fdad0fd | 5-5 fe5defe | 6-6 fcbbbfc | 7-7 fb299fb | 8-8 f9a84f8 | 9-9 f8377f5 | 10-10 f6d6bf2 | 11-11 f6061ef | 12-12 f5a57eb | 13-13 f544ee8 | 14-14 f4f46e4 | 15-15 f4740ca | 16-16 f403ab2 | 17-17 f39349c | 18-18 f332f87 | 19-19 f2e2c75 | 20-20 f2a2865 | 21-21 f272557 | 22-22 f24234a | 23-23 f21213f | 24-24 f1f1f36 | 25-25 f1e1d2f | 26-26 f1c1c2a | 27-38 f1c1c28
+4: 2-31 f8b8b98
+5: 2-32 f8b8b98
+6: 2-32 f8b8b98
+7: 2-10 f8b8b98
+9: 2-27 f8b8b98
+10: 2-2 fa78bfa | 4-39 f6366f1
+11: 0-1 f6366f1"
+`;
+
+exports[`screen: 'balance none yet' > pt-BR 40 plain 1`] = `
+"
+  Saldo   ○ sem saldo ainda
+ ──────────────────────────────────────
+
+  A conta ainda não tem saldo. A
+  primeira recarga no BladeCP Hub
+  cria o saldo, na moeda que você
+  escolher.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et"
+`;
+
+exports[`screen: 'balance none yet' > pt-BR 80 color 1`] = `
+"
+  Saldo   ○ sem saldo ainda
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+
+  A conta ainda não tem saldo. A primeira recarga no BladeCP Hub cria o
+  saldo, na moeda que você escolher.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+
+--- styles ---
+1: 2-6 B | 10-10 f62627a
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+4: 2-70 f8b8b98
+5: 2-35 f8b8b98
+7: 2-27 f8b8b98
+8: 2-2 fa78bfa | 4-41 f6366f1"
+`;
+
+exports[`screen: 'balance none yet' > pt-BR 80 plain 1`] = `
+"
+  Saldo   ○ sem saldo ainda
+ ──────────────────────────────────────────────────────────────────────────────
+
+  A conta ainda não tem saldo. A primeira recarga no BladeCP Hub cria o
+  saldo, na moeda que você escolher.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet"
+`;
+
+exports[`screen: 'balance none yet' > pt-BR 120 color 1`] = `
+"
+  Saldo   ○ sem saldo ainda
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+
+  A conta ainda não tem saldo. A primeira recarga no BladeCP Hub cria o
+  saldo, na moeda que você escolher.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+
+--- styles ---
+1: 2-6 B | 10-10 f62627a
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+4: 2-70 f8b8b98
+5: 2-35 f8b8b98
+7: 2-27 f8b8b98
+8: 2-2 fa78bfa | 4-41 f6366f1"
+`;
+
+exports[`screen: 'balance none yet' > pt-BR 120 plain 1`] = `
+"
+  Saldo   ○ sem saldo ainda
+ ──────────────────────────────────────────────────────────────────────────────
+
+  A conta ainda não tem saldo. A primeira recarga no BladeCP Hub cria o
+  saldo, na moeda que você escolher.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet"
+`;
+
+exports[`screen: 'balance without the scope' > en 40 color 1`] = `
+"
+  ✕  Your API key does not have the
+     permission wallet:read.
+ ━━━━━━━━━━━━━━━━━━━━──────────────────
+  What to do  bladecp login
+                get a new key
+              or create one in the Hub:
+              https://hub.bladecp.com/ac
+count/api-keys
+  exit 4 · insufficient_scope
+
+--- styles ---
+1: 2-2 ff43f5e | 5-8 B | 10-12 B | 14-16 B | 18-21 B | 23-25 B | 27-30 B | 32-34 B
+2: 5-14 B | 16-27 B
+3: 1-10 ff43f5e | 11-11 fea3d5b | 12-12 fe03c59 | 13-13 fd63a56 | 14-14 fcc3954 | 15-15 fc33752 | 16-16 fba364f | 17-17 fb0344d | 18-18 fa7334b | 19-19 f9e3149 | 20-20 f953046 | 21-21 f8d2e44 | 22-22 f842d42 | 23-23 f7c2c40 | 24-24 f742a3e | 25-25 f6b293c | 26-26 f64283a | 27-27 f5c2638 | 28-28 f552536 | 29-29 f4d2434 | 30-30 f462333 | 31-31 f402231 | 32-32 f39212f | 33-33 f33202e | 34-34 f2d1f2c | 35-35 f281e2b | 36-36 f231d2a | 37-37 f1f1c29 | 38-38 f1c1c28
+4: 2-11 f8b8b98 | 14-20 f6366f1 | 22-26 f6366f1
+5: 16-28 f8b8b98
+6: 14-38 f8b8b98
+9: 2-5 f62627a | 7-7 f62627a | 9-9 f62627a | 11-28 f62627a"
+`;
+
+exports[`screen: 'balance without the scope' > en 40 plain 1`] = `
+"
+  ✕  Your API key does not have the
+     permission wallet:read.
+ ──────────────────────────────────────
+  What to do  bladecp login
+                get a new key
+              or create one in the Hub:
+              https://hub.bladecp.com/ac
+count/api-keys
+  exit 4 · insufficient_scope"
+`;
+
+exports[`screen: 'balance without the scope' > en 80 color 1`] = `
+"
+  ✕  Your API key does not have the permission wallet:read.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  What to do  bladecp login  get a new key
+              or create one in the Hub:
+              https://hub.bladecp.com/account/api-keys
+  exit 4 · insufficient_scope
+
+--- styles ---
+1: 2-2 ff43f5e | 5-8 B | 10-12 B | 14-16 B | 18-21 B | 23-25 B | 27-30 B | 32-34 B | 36-45 B | 47-58 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-11 f8b8b98 | 14-20 f6366f1 | 22-26 f6366f1 | 29-41 f8b8b98
+4: 14-38 f8b8b98
+6: 2-5 f62627a | 7-7 f62627a | 9-9 f62627a | 11-28 f62627a"
+`;
+
+exports[`screen: 'balance without the scope' > en 80 plain 1`] = `
+"
+  ✕  Your API key does not have the permission wallet:read.
+ ────────────────────────────────────────────────────────────────
+  What to do  bladecp login  get a new key
+              or create one in the Hub:
+              https://hub.bladecp.com/account/api-keys
+  exit 4 · insufficient_scope"
+`;
+
+exports[`screen: 'balance without the scope' > en 120 color 1`] = `
+"
+  ✕  Your API key does not have the permission wallet:read.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  What to do  bladecp login  get a new key
+              or create one in the Hub:
+              https://hub.bladecp.com/account/api-keys
+  exit 4 · insufficient_scope
+
+--- styles ---
+1: 2-2 ff43f5e | 5-8 B | 10-12 B | 14-16 B | 18-21 B | 23-25 B | 27-30 B | 32-34 B | 36-45 B | 47-58 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-11 f8b8b98 | 14-20 f6366f1 | 22-26 f6366f1 | 29-41 f8b8b98
+4: 14-38 f8b8b98
+6: 2-5 f62627a | 7-7 f62627a | 9-9 f62627a | 11-28 f62627a"
+`;
+
+exports[`screen: 'balance without the scope' > en 120 plain 1`] = `
+"
+  ✕  Your API key does not have the permission wallet:read.
+ ────────────────────────────────────────────────────────────────
+  What to do  bladecp login  get a new key
+              or create one in the Hub:
+              https://hub.bladecp.com/account/api-keys
+  exit 4 · insufficient_scope"
+`;
+
+exports[`screen: 'balance without the scope' > es 40 color 1`] = `
+"
+  ✕  Tu clave de API no tiene el
+     permiso wallet:read.
+ ━━━━━━━━━━━━━━━━━━━━──────────────────
+  Qué hacer  bladecp login
+               obtener una clave nueva
+             o crea una en el Hub:
+             https://hub.bladecp.com/acc
+ount/api-keys
+  salida 4 · insufficient_scope
+
+--- styles ---
+1: 2-2 ff43f5e | 5-6 B | 8-12 B | 14-15 B | 17-19 B | 21-22 B | 24-28 B | 30-31 B
+2: 5-11 B | 13-24 B
+3: 1-10 ff43f5e | 11-11 fea3d5b | 12-12 fe03c59 | 13-13 fd63a56 | 14-14 fcc3954 | 15-15 fc33752 | 16-16 fba364f | 17-17 fb0344d | 18-18 fa7334b | 19-19 f9e3149 | 20-20 f953046 | 21-21 f8d2e44 | 22-22 f842d42 | 23-23 f7c2c40 | 24-24 f742a3e | 25-25 f6b293c | 26-26 f64283a | 27-27 f5c2638 | 28-28 f552536 | 29-29 f4d2434 | 30-30 f462333 | 31-31 f402231 | 32-32 f39212f | 33-33 f33202e | 34-34 f2d1f2c | 35-35 f281e2b | 36-36 f231d2a | 37-37 f1f1c29 | 38-38 f1c1c28
+4: 2-10 f8b8b98 | 13-19 f6366f1 | 21-25 f6366f1
+5: 15-37 f8b8b98
+6: 13-33 f8b8b98
+9: 2-7 f62627a | 9-9 f62627a | 11-11 f62627a | 13-30 f62627a"
+`;
+
+exports[`screen: 'balance without the scope' > es 40 plain 1`] = `
+"
+  ✕  Tu clave de API no tiene el
+     permiso wallet:read.
+ ──────────────────────────────────────
+  Qué hacer  bladecp login
+               obtener una clave nueva
+             o crea una en el Hub:
+             https://hub.bladecp.com/acc
+ount/api-keys
+  salida 4 · insufficient_scope"
+`;
+
+exports[`screen: 'balance without the scope' > es 80 color 1`] = `
+"
+  ✕  Tu clave de API no tiene el permiso wallet:read.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  Qué hacer  bladecp login  obtener una clave nueva
+             o crea una en el Hub:
+             https://hub.bladecp.com/account/api-keys
+  salida 4 · insufficient_scope
+
+--- styles ---
+1: 2-2 ff43f5e | 5-6 B | 8-12 B | 14-15 B | 17-19 B | 21-22 B | 24-28 B | 30-31 B | 33-39 B | 41-52 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-10 f8b8b98 | 13-19 f6366f1 | 21-25 f6366f1 | 28-50 f8b8b98
+4: 13-33 f8b8b98
+6: 2-7 f62627a | 9-9 f62627a | 11-11 f62627a | 13-30 f62627a"
+`;
+
+exports[`screen: 'balance without the scope' > es 80 plain 1`] = `
+"
+  ✕  Tu clave de API no tiene el permiso wallet:read.
+ ────────────────────────────────────────────────────────────────
+  Qué hacer  bladecp login  obtener una clave nueva
+             o crea una en el Hub:
+             https://hub.bladecp.com/account/api-keys
+  salida 4 · insufficient_scope"
+`;
+
+exports[`screen: 'balance without the scope' > es 120 color 1`] = `
+"
+  ✕  Tu clave de API no tiene el permiso wallet:read.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  Qué hacer  bladecp login  obtener una clave nueva
+             o crea una en el Hub:
+             https://hub.bladecp.com/account/api-keys
+  salida 4 · insufficient_scope
+
+--- styles ---
+1: 2-2 ff43f5e | 5-6 B | 8-12 B | 14-15 B | 17-19 B | 21-22 B | 24-28 B | 30-31 B | 33-39 B | 41-52 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-10 f8b8b98 | 13-19 f6366f1 | 21-25 f6366f1 | 28-50 f8b8b98
+4: 13-33 f8b8b98
+6: 2-7 f62627a | 9-9 f62627a | 11-11 f62627a | 13-30 f62627a"
+`;
+
+exports[`screen: 'balance without the scope' > es 120 plain 1`] = `
+"
+  ✕  Tu clave de API no tiene el permiso wallet:read.
+ ────────────────────────────────────────────────────────────────
+  Qué hacer  bladecp login  obtener una clave nueva
+             o crea una en el Hub:
+             https://hub.bladecp.com/account/api-keys
+  salida 4 · insufficient_scope"
+`;
+
+exports[`screen: 'balance without the scope' > pt-BR 40 color 1`] = `
+"
+  ✕  Sua chave de API não tem a
+     permissão wallet:read.
+ ━━━━━━━━━━━━━━━━━━━━──────────────────
+  O que fazer  bladecp login
+                 obter uma chave nova
+               ou crie uma no Hub:
+               https://hub.bladecp.com/a
+ccount/api-keys
+  saída 4 · insufficient_scope
+
+--- styles ---
+1: 2-2 ff43f5e | 5-7 B | 9-13 B | 15-16 B | 18-20 B | 22-24 B | 26-28 B | 30-30 B
+2: 5-13 B | 15-26 B
+3: 1-10 ff43f5e | 11-11 fea3d5b | 12-12 fe03c59 | 13-13 fd63a56 | 14-14 fcc3954 | 15-15 fc33752 | 16-16 fba364f | 17-17 fb0344d | 18-18 fa7334b | 19-19 f9e3149 | 20-20 f953046 | 21-21 f8d2e44 | 22-22 f842d42 | 23-23 f7c2c40 | 24-24 f742a3e | 25-25 f6b293c | 26-26 f64283a | 27-27 f5c2638 | 28-28 f552536 | 29-29 f4d2434 | 30-30 f462333 | 31-31 f402231 | 32-32 f39212f | 33-33 f33202e | 34-34 f2d1f2c | 35-35 f281e2b | 36-36 f231d2a | 37-37 f1f1c29 | 38-38 f1c1c28
+4: 2-12 f8b8b98 | 15-21 f6366f1 | 23-27 f6366f1
+5: 17-36 f8b8b98
+6: 15-33 f8b8b98
+9: 2-6 f62627a | 8-8 f62627a | 10-10 f62627a | 12-29 f62627a"
+`;
+
+exports[`screen: 'balance without the scope' > pt-BR 40 plain 1`] = `
+"
+  ✕  Sua chave de API não tem a
+     permissão wallet:read.
+ ──────────────────────────────────────
+  O que fazer  bladecp login
+                 obter uma chave nova
+               ou crie uma no Hub:
+               https://hub.bladecp.com/a
+ccount/api-keys
+  saída 4 · insufficient_scope"
+`;
+
+exports[`screen: 'balance without the scope' > pt-BR 80 color 1`] = `
+"
+  ✕  Sua chave de API não tem a permissão wallet:read.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  O que fazer  bladecp login  obter uma chave nova
+               ou crie uma no Hub:
+               https://hub.bladecp.com/account/api-keys
+  saída 4 · insufficient_scope
+
+--- styles ---
+1: 2-2 ff43f5e | 5-7 B | 9-13 B | 15-16 B | 18-20 B | 22-24 B | 26-28 B | 30-30 B | 32-40 B | 42-53 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-12 f8b8b98 | 15-21 f6366f1 | 23-27 f6366f1 | 30-49 f8b8b98
+4: 15-33 f8b8b98
+6: 2-6 f62627a | 8-8 f62627a | 10-10 f62627a | 12-29 f62627a"
+`;
+
+exports[`screen: 'balance without the scope' > pt-BR 80 plain 1`] = `
+"
+  ✕  Sua chave de API não tem a permissão wallet:read.
+ ────────────────────────────────────────────────────────────────
+  O que fazer  bladecp login  obter uma chave nova
+               ou crie uma no Hub:
+               https://hub.bladecp.com/account/api-keys
+  saída 4 · insufficient_scope"
+`;
+
+exports[`screen: 'balance without the scope' > pt-BR 120 color 1`] = `
+"
+  ✕  Sua chave de API não tem a permissão wallet:read.
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
+  O que fazer  bladecp login  obter uma chave nova
+               ou crie uma no Hub:
+               https://hub.bladecp.com/account/api-keys
+  saída 4 · insufficient_scope
+
+--- styles ---
+1: 2-2 ff43f5e | 5-7 B | 9-13 B | 15-16 B | 18-20 B | 22-24 B | 26-28 B | 30-30 B | 32-40 B | 42-53 B
+2: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
+3: 2-12 f8b8b98 | 15-21 f6366f1 | 23-27 f6366f1 | 30-49 f8b8b98
+4: 15-33 f8b8b98
+6: 2-6 f62627a | 8-8 f62627a | 10-10 f62627a | 12-29 f62627a"
+`;
+
+exports[`screen: 'balance without the scope' > pt-BR 120 plain 1`] = `
+"
+  ✕  Sua chave de API não tem a permissão wallet:read.
+ ────────────────────────────────────────────────────────────────
+  O que fazer  bladecp login  obter uma chave nova
+               ou crie uma no Hub:
+               https://hub.bladecp.com/account/api-keys
+  saída 4 · insufficient_scope"
+`;
+
+exports[`screen: 'balance' > en 40 color 1`] = `
+"
+  Balance   ● active
+ ━━━━━━━━━━━━━─────────────────────────
+  Available
+    R$412.50
+  Reserved
+    R$9.87
+  Spent today
+    R$23.00
+  Last 7 days
+    R$118.00
+  This month
+    R$210.00
+  Spending now
+    R$9.87 per hour
+  Lasts about
+    41 h 48 min
+  Automatic top-up
+    on: adds R$200.00 when below
+    R$50.00
+  Alert below
+    R$50.00
+
+  Reservations ─────────────────────────
+  gpu-01, A100  R$4.10 left · R$9.87
+                per hour
+
+  Not charged yet ──────────────────────
+  Usage of the hour
+    R$5.77
+
+  Top-ups and the automatic top-up
+  are set in the BladeCP Hub.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et
+  See the statement:
+  › bladecp balance entries
+
+--- styles ---
+1: 2-8 B | 12-12 f22c55e
+2: 1-1 f907ff7 | 2-2 fa88cfa | 3-3 fc1adfb | 4-4 fdad0fd | 5-5 fe5defe | 6-6 fcbbbfc | 7-7 fb299fb | 8-8 f9a84f8 | 9-9 f8377f5 | 10-10 f6d6bf2 | 11-11 f6061ef | 12-12 f5a57eb | 13-13 f544ee8 | 14-14 f4f46e4 | 15-15 f4740ca | 16-16 f403ab2 | 17-17 f39349c | 18-18 f332f87 | 19-19 f2e2c75 | 20-20 f2a2865 | 21-21 f272557 | 22-22 f24234a | 23-23 f21213f | 24-24 f1f1f36 | 25-25 f1e1d2f | 26-26 f1c1c2a | 27-38 f1c1c28
+3: 2-10 f8b8b98
+5: 2-9 f8b8b98
+7: 2-12 f8b8b98
+9: 2-12 f8b8b98
+11: 2-11 f8b8b98
+13: 2-13 f8b8b98
+15: 2-12 f8b8b98
+17: 2-17 f8b8b98
+20: 2-12 f8b8b98
+23: 15-15 f4b4b62 | 16-16 f494960 | 17-17 f47475d | 18-18 f45455b | 19-19 f434359 | 20-20 f424256 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3c3c4f | 24-24 f3a3a4d | 25-25 f38384b | 26-26 f363648 | 27-27 f343446 | 28-28 f333344 | 29-29 f313142 | 30-30 f2f2f3f | 31-31 f2d2d3d | 32-32 f2b2b3b | 33-33 f292938 | 34-34 f272736 | 35-35 f252534 | 36-36 f242431 | 37-37 f22222f | 38-38 f20202d | 39-39 f1e1e2a
+24: 2-13 f8b8b98
+27: 18-18 f4b4b62 | 19-19 f49495f | 20-20 f47475d | 21-21 f45455a | 22-22 f424257 | 23-23 f404055 | 24-24 f3e3e52 | 25-25 f3c3c50 | 26-26 f3a3a4d | 27-27 f38384a | 28-28 f363648 | 29-29 f343445 | 30-30 f313142 | 31-31 f2f2f40 | 32-32 f2d2d3d | 33-33 f2b2b3a | 34-34 f292938 | 35-35 f272735 | 36-36 f252533 | 37-37 f222230 | 38-38 f20202d | 39-39 f1e1e2b
+28: 2-18 f8b8b98
+31: 2-33 f8b8b98
+32: 2-28 f8b8b98
+34: 2-27 f8b8b98
+35: 2-2 fa78bfa | 4-39 f6366f1
+36: 0-1 f6366f1
+37: 2-19 f8b8b98
+38: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1"
+`;
+
+exports[`screen: 'balance' > en 40 plain 1`] = `
+"
+  Balance   ● active
+ ──────────────────────────────────────
+  Available
+    R$412.50
+  Reserved
+    R$9.87
+  Spent today
+    R$23.00
+  Last 7 days
+    R$118.00
+  This month
+    R$210.00
+  Spending now
+    R$9.87 per hour
+  Lasts about
+    41 h 48 min
+  Automatic top-up
+    on: adds R$200.00 when below
+    R$50.00
+  Alert below
+    R$50.00
+
+  Reservations ─────────────────────────
+  gpu-01, A100  R$4.10 left · R$9.87
+                per hour
+
+  Not charged yet ──────────────────────
+  Usage of the hour
+    R$5.77
+
+  Top-ups and the automatic top-up
+  are set in the BladeCP Hub.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et
+  See the statement:
+  › bladecp balance entries"
+`;
+
+exports[`screen: 'balance' > en 80 color 1`] = `
+"
+  Balance   ● active
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+  Available         R$412.50
+  Reserved          R$9.87
+  Spent today       R$23.00
+  Last 7 days       R$118.00
+  This month        R$210.00
+  Spending now      R$9.87 per hour
+  Lasts about       41 h 48 min
+  Automatic top-up  on: adds R$200.00 when below R$50.00
+  Alert below       R$50.00
+
+  Reservations ───────────────────────────────
+  gpu-01, A100  R$4.10 left · R$9.87 per hour
+
+  Not charged yet ────────────────────────────
+  Usage of the hour  R$5.77
+
+  Top-ups and the automatic top-up are set in the BladeCP Hub.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  See the statement:
+  › bladecp balance entries
+
+--- styles ---
+1: 2-8 B | 12-12 f22c55e
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+3: 2-10 f8b8b98
+4: 2-9 f8b8b98
+5: 2-12 f8b8b98
+6: 2-12 f8b8b98
+7: 2-11 f8b8b98
+8: 2-13 f8b8b98
+9: 2-12 f8b8b98
+10: 2-17 f8b8b98
+11: 2-12 f8b8b98
+13: 15-15 f4b4b62 | 16-16 f494960 | 17-17 f48485e | 18-18 f46465c | 19-19 f45455b | 20-20 f434359 | 21-21 f424257 | 22-22 f404055 | 23-23 f3f3f53 | 24-24 f3d3d51 | 25-25 f3c3c4f | 26-26 f3a3a4d | 27-27 f39394c | 28-28 f37374a | 29-29 f363648 | 30-30 f343446 | 31-31 f333344 | 32-32 f313142 | 33-33 f303040 | 34-34 f2e2e3e | 35-35 f2d2d3d | 36-36 f2b2b3b | 37-37 f2a2a39 | 38-38 f282837 | 39-39 f272735 | 40-40 f252533 | 41-41 f242431 | 42-42 f22222f | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+14: 2-13 f8b8b98
+16: 18-18 f4b4b62 | 19-19 f494960 | 20-20 f48485e | 21-21 f46465c | 22-22 f44445a | 23-23 f434358 | 24-24 f414156 | 25-25 f3f3f54 | 26-26 f3e3e51 | 27-27 f3c3c4f | 28-28 f3a3a4d | 29-29 f39394b | 30-30 f373749 | 31-31 f353547 | 32-32 f343445 | 33-33 f323243 | 34-34 f303041 | 35-35 f2e2e3f | 36-36 f2d2d3d | 37-37 f2b2b3b | 38-38 f292939 | 39-39 f282837 | 40-40 f262634 | 41-41 f242432 | 42-42 f232330 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+17: 2-18 f8b8b98
+19: 2-61 f8b8b98
+21: 2-27 f8b8b98
+22: 2-2 fa78bfa | 4-41 f6366f1
+23: 2-19 f8b8b98
+24: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1"
+`;
+
+exports[`screen: 'balance' > en 80 plain 1`] = `
+"
+  Balance   ● active
+ ──────────────────────────────────────────────────────────────────────────────
+  Available         R$412.50
+  Reserved          R$9.87
+  Spent today       R$23.00
+  Last 7 days       R$118.00
+  This month        R$210.00
+  Spending now      R$9.87 per hour
+  Lasts about       41 h 48 min
+  Automatic top-up  on: adds R$200.00 when below R$50.00
+  Alert below       R$50.00
+
+  Reservations ───────────────────────────────
+  gpu-01, A100  R$4.10 left · R$9.87 per hour
+
+  Not charged yet ────────────────────────────
+  Usage of the hour  R$5.77
+
+  Top-ups and the automatic top-up are set in the BladeCP Hub.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  See the statement:
+  › bladecp balance entries"
+`;
+
+exports[`screen: 'balance' > en 120 color 1`] = `
+"
+  Balance   ● active
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+  Available         R$412.50
+  Reserved          R$9.87
+  Spent today       R$23.00
+  Last 7 days       R$118.00
+  This month        R$210.00
+  Spending now      R$9.87 per hour
+  Lasts about       41 h 48 min
+  Automatic top-up  on: adds R$200.00 when below R$50.00
+  Alert below       R$50.00
+
+  Reservations ───────────────────────────────
+  gpu-01, A100  R$4.10 left · R$9.87 per hour
+
+  Not charged yet ────────────────────────────
+  Usage of the hour  R$5.77
+
+  Top-ups and the automatic top-up are set in the BladeCP Hub.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  See the statement:
+  › bladecp balance entries
+
+--- styles ---
+1: 2-8 B | 12-12 f22c55e
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+3: 2-10 f8b8b98
+4: 2-9 f8b8b98
+5: 2-12 f8b8b98
+6: 2-12 f8b8b98
+7: 2-11 f8b8b98
+8: 2-13 f8b8b98
+9: 2-12 f8b8b98
+10: 2-17 f8b8b98
+11: 2-12 f8b8b98
+13: 15-15 f4b4b62 | 16-16 f494960 | 17-17 f48485e | 18-18 f46465c | 19-19 f45455b | 20-20 f434359 | 21-21 f424257 | 22-22 f404055 | 23-23 f3f3f53 | 24-24 f3d3d51 | 25-25 f3c3c4f | 26-26 f3a3a4d | 27-27 f39394c | 28-28 f37374a | 29-29 f363648 | 30-30 f343446 | 31-31 f333344 | 32-32 f313142 | 33-33 f303040 | 34-34 f2e2e3e | 35-35 f2d2d3d | 36-36 f2b2b3b | 37-37 f2a2a39 | 38-38 f282837 | 39-39 f272735 | 40-40 f252533 | 41-41 f242431 | 42-42 f22222f | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+14: 2-13 f8b8b98
+16: 18-18 f4b4b62 | 19-19 f494960 | 20-20 f48485e | 21-21 f46465c | 22-22 f44445a | 23-23 f434358 | 24-24 f414156 | 25-25 f3f3f54 | 26-26 f3e3e51 | 27-27 f3c3c4f | 28-28 f3a3a4d | 29-29 f39394b | 30-30 f373749 | 31-31 f353547 | 32-32 f343445 | 33-33 f323243 | 34-34 f303041 | 35-35 f2e2e3f | 36-36 f2d2d3d | 37-37 f2b2b3b | 38-38 f292939 | 39-39 f282837 | 40-40 f262634 | 41-41 f242432 | 42-42 f232330 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+17: 2-18 f8b8b98
+19: 2-61 f8b8b98
+21: 2-27 f8b8b98
+22: 2-2 fa78bfa | 4-41 f6366f1
+23: 2-19 f8b8b98
+24: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1"
+`;
+
+exports[`screen: 'balance' > en 120 plain 1`] = `
+"
+  Balance   ● active
+ ──────────────────────────────────────────────────────────────────────────────
+  Available         R$412.50
+  Reserved          R$9.87
+  Spent today       R$23.00
+  Last 7 days       R$118.00
+  This month        R$210.00
+  Spending now      R$9.87 per hour
+  Lasts about       41 h 48 min
+  Automatic top-up  on: adds R$200.00 when below R$50.00
+  Alert below       R$50.00
+
+  Reservations ───────────────────────────────
+  gpu-01, A100  R$4.10 left · R$9.87 per hour
+
+  Not charged yet ────────────────────────────
+  Usage of the hour  R$5.77
+
+  Top-ups and the automatic top-up are set in the BladeCP Hub.
+
+  Top up in the BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  See the statement:
+  › bladecp balance entries"
+`;
+
+exports[`screen: 'balance' > es 40 color 1`] = `
+"
+  Saldo   ● activo
+ ━━━━━━━━━━━━━─────────────────────────
+  Disponible
+    412,50 BRL
+  Reservado
+    9,87 BRL
+  Gastado hoy
+    23,00 BRL
+  Últimos 7 días
+    118,00 BRL
+  Este mes
+    210,00 BRL
+  Gastando ahora
+    9,87 BRL por hora
+  Dura cerca de
+    41 h 48 min
+  Recarga automática
+    activada: agrega 200,00 BRL cuando
+    baja de 50,00 BRL
+  Aviso por debajo de
+    50,00 BRL
+
+  Reservas ─────────────────────────────
+  gpu-01, A100  quedan 4,10 BRL ·
+                9,87 BRL por hora
+
+  Todavía sin cobrar ───────────────────
+  Uso de la hora  5,77 BRL
+
+  La recarga y la recarga automática
+  se hacen en el BladeCP Hub.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et
+  Mira el extracto:
+  › bladecp balance entries
+
+--- styles ---
+1: 2-6 B | 10-10 f22c55e
+2: 1-1 f907ff7 | 2-2 fa88cfa | 3-3 fc1adfb | 4-4 fdad0fd | 5-5 fe5defe | 6-6 fcbbbfc | 7-7 fb299fb | 8-8 f9a84f8 | 9-9 f8377f5 | 10-10 f6d6bf2 | 11-11 f6061ef | 12-12 f5a57eb | 13-13 f544ee8 | 14-14 f4f46e4 | 15-15 f4740ca | 16-16 f403ab2 | 17-17 f39349c | 18-18 f332f87 | 19-19 f2e2c75 | 20-20 f2a2865 | 21-21 f272557 | 22-22 f24234a | 23-23 f21213f | 24-24 f1f1f36 | 25-25 f1e1d2f | 26-26 f1c1c2a | 27-38 f1c1c28
+3: 2-11 f8b8b98
+5: 2-10 f8b8b98
+7: 2-12 f8b8b98
+9: 2-15 f8b8b98
+11: 2-9 f8b8b98
+13: 2-15 f8b8b98
+15: 2-14 f8b8b98
+17: 2-19 f8b8b98
+20: 2-20 f8b8b98
+23: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f45455a | 16-16 f434358 | 17-17 f414156 | 18-18 f404054 | 19-19 f3e3e52 | 20-20 f3c3c50 | 21-21 f3b3b4e | 22-22 f39394c | 23-23 f38384a | 24-24 f363648 | 25-25 f343446 | 26-26 f333344 | 27-27 f313142 | 28-28 f2f2f40 | 29-29 f2e2e3e | 30-30 f2c2c3c | 31-31 f2b2b3a | 32-32 f292938 | 33-33 f272736 | 34-34 f262634 | 35-35 f242432 | 36-36 f222230 | 37-37 f21212e | 38-38 f1f1f2c | 39-39 f1e1e2a
+24: 2-13 f8b8b98
+27: 21-21 f4b4b62 | 22-22 f49495f | 23-23 f46465c | 24-24 f444459 | 25-25 f414156 | 26-26 f3f3f53 | 27-27 f3c3c50 | 28-28 f3a3a4d | 29-29 f37374a | 30-30 f353547 | 31-31 f323243 | 32-32 f303040 | 33-33 f2d2d3d | 34-34 f2b2b3a | 35-35 f282837 | 36-36 f262634 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
+28: 2-15 f8b8b98
+30: 2-35 f8b8b98
+31: 2-28 f8b8b98
+33: 2-27 f8b8b98
+34: 2-2 fa78bfa | 4-39 f6366f1
+35: 0-1 f6366f1
+36: 2-18 f8b8b98
+37: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1"
+`;
+
+exports[`screen: 'balance' > es 40 plain 1`] = `
+"
+  Saldo   ● activo
+ ──────────────────────────────────────
+  Disponible
+    412,50 BRL
+  Reservado
+    9,87 BRL
+  Gastado hoy
+    23,00 BRL
+  Últimos 7 días
+    118,00 BRL
+  Este mes
+    210,00 BRL
+  Gastando ahora
+    9,87 BRL por hora
+  Dura cerca de
+    41 h 48 min
+  Recarga automática
+    activada: agrega 200,00 BRL cuando
+    baja de 50,00 BRL
+  Aviso por debajo de
+    50,00 BRL
+
+  Reservas ─────────────────────────────
+  gpu-01, A100  quedan 4,10 BRL ·
+                9,87 BRL por hora
+
+  Todavía sin cobrar ───────────────────
+  Uso de la hora  5,77 BRL
+
+  La recarga y la recarga automática
+  se hacen en el BladeCP Hub.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et
+  Mira el extracto:
+  › bladecp balance entries"
+`;
+
+exports[`screen: 'balance' > es 80 color 1`] = `
+"
+  Saldo   ● activo
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+  Disponible           412,50 BRL
+  Reservado            9,87 BRL
+  Gastado hoy          23,00 BRL
+  Últimos 7 días       118,00 BRL
+  Este mes             210,00 BRL
+  Gastando ahora       9,87 BRL por hora
+  Dura cerca de        41 h 48 min
+  Recarga automática   activada: agrega 200,00 BRL cuando baja de 50,00 BRL
+  Aviso por debajo de  50,00 BRL
+
+  Reservas ───────────────────────────────────
+  gpu-01, A100  quedan 4,10 BRL · 9,87 BRL por hora
+
+  Todavía sin cobrar ─────────────────────────
+  Uso de la hora  5,77 BRL
+
+  La recarga y la recarga automática se hacen en el BladeCP Hub.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  Mira el extracto:
+  › bladecp balance entries
+
+--- styles ---
+1: 2-6 B | 10-10 f22c55e
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+3: 2-11 f8b8b98
+4: 2-10 f8b8b98
+5: 2-12 f8b8b98
+6: 2-15 f8b8b98
+7: 2-9 f8b8b98
+8: 2-15 f8b8b98
+9: 2-14 f8b8b98
+10: 2-19 f8b8b98
+11: 2-20 f8b8b98
+13: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+14: 2-13 f8b8b98
+16: 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
+17: 2-15 f8b8b98
+19: 2-63 f8b8b98
+21: 2-27 f8b8b98
+22: 2-2 fa78bfa | 4-41 f6366f1
+23: 2-18 f8b8b98
+24: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1"
+`;
+
+exports[`screen: 'balance' > es 80 plain 1`] = `
+"
+  Saldo   ● activo
+ ──────────────────────────────────────────────────────────────────────────────
+  Disponible           412,50 BRL
+  Reservado            9,87 BRL
+  Gastado hoy          23,00 BRL
+  Últimos 7 días       118,00 BRL
+  Este mes             210,00 BRL
+  Gastando ahora       9,87 BRL por hora
+  Dura cerca de        41 h 48 min
+  Recarga automática   activada: agrega 200,00 BRL cuando baja de 50,00 BRL
+  Aviso por debajo de  50,00 BRL
+
+  Reservas ───────────────────────────────────
+  gpu-01, A100  quedan 4,10 BRL · 9,87 BRL por hora
+
+  Todavía sin cobrar ─────────────────────────
+  Uso de la hora  5,77 BRL
+
+  La recarga y la recarga automática se hacen en el BladeCP Hub.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  Mira el extracto:
+  › bladecp balance entries"
+`;
+
+exports[`screen: 'balance' > es 120 color 1`] = `
+"
+  Saldo   ● activo
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+  Disponible           412,50 BRL
+  Reservado            9,87 BRL
+  Gastado hoy          23,00 BRL
+  Últimos 7 días       118,00 BRL
+  Este mes             210,00 BRL
+  Gastando ahora       9,87 BRL por hora
+  Dura cerca de        41 h 48 min
+  Recarga automática   activada: agrega 200,00 BRL cuando baja de 50,00 BRL
+  Aviso por debajo de  50,00 BRL
+
+  Reservas ───────────────────────────────────
+  gpu-01, A100  quedan 4,10 BRL · 9,87 BRL por hora
+
+  Todavía sin cobrar ─────────────────────────
+  Uso de la hora  5,77 BRL
+
+  La recarga y la recarga automática se hacen en el BladeCP Hub.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  Mira el extracto:
+  › bladecp balance entries
+
+--- styles ---
+1: 2-6 B | 10-10 f22c55e
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+3: 2-11 f8b8b98
+4: 2-10 f8b8b98
+5: 2-12 f8b8b98
+6: 2-15 f8b8b98
+7: 2-9 f8b8b98
+8: 2-15 f8b8b98
+9: 2-14 f8b8b98
+10: 2-19 f8b8b98
+11: 2-20 f8b8b98
+13: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+14: 2-13 f8b8b98
+16: 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
+17: 2-15 f8b8b98
+19: 2-63 f8b8b98
+21: 2-27 f8b8b98
+22: 2-2 fa78bfa | 4-41 f6366f1
+23: 2-18 f8b8b98
+24: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1"
+`;
+
+exports[`screen: 'balance' > es 120 plain 1`] = `
+"
+  Saldo   ● activo
+ ──────────────────────────────────────────────────────────────────────────────
+  Disponible           412,50 BRL
+  Reservado            9,87 BRL
+  Gastado hoy          23,00 BRL
+  Últimos 7 días       118,00 BRL
+  Este mes             210,00 BRL
+  Gastando ahora       9,87 BRL por hora
+  Dura cerca de        41 h 48 min
+  Recarga automática   activada: agrega 200,00 BRL cuando baja de 50,00 BRL
+  Aviso por debajo de  50,00 BRL
+
+  Reservas ───────────────────────────────────
+  gpu-01, A100  quedan 4,10 BRL · 9,87 BRL por hora
+
+  Todavía sin cobrar ─────────────────────────
+  Uso de la hora  5,77 BRL
+
+  La recarga y la recarga automática se hacen en el BladeCP Hub.
+
+  Recarga en el BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  Mira el extracto:
+  › bladecp balance entries"
+`;
+
+exports[`screen: 'balance' > pt-BR 40 color 1`] = `
+"
+  Saldo   ● ativo
+ ━━━━━━━━━━━━━─────────────────────────
+  Disponível
+    R$ 412,50
+  Reservado
+    R$ 9,87
+  Gasto hoje
+    R$ 23,00
+  Últimos 7 dias
+    R$ 118,00
+  Este mês
+    R$ 210,00
+  Gastando agora
+    R$ 9,87 por hora
+  Dura cerca de
+    41 h 48 min
+  Recarga automática
+    ligada: adiciona R$ 200,00 quando
+    ficar abaixo de R$ 50,00
+  Aviso abaixo de
+    R$ 50,00
+
+  Reservas ─────────────────────────────
+  gpu-01, A100  restam R$ 4,10 ·
+                R$ 9,87 por hora
+
+  Ainda não cobrado ────────────────────
+  Uso da hora  R$ 5,77
+
+  A recarga e a recarga automática
+  são feitas no BladeCP Hub.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et
+  Veja o extrato:
+  › bladecp balance entries
+
+--- styles ---
+1: 2-6 B | 10-10 f22c55e
+2: 1-1 f907ff7 | 2-2 fa88cfa | 3-3 fc1adfb | 4-4 fdad0fd | 5-5 fe5defe | 6-6 fcbbbfc | 7-7 fb299fb | 8-8 f9a84f8 | 9-9 f8377f5 | 10-10 f6d6bf2 | 11-11 f6061ef | 12-12 f5a57eb | 13-13 f544ee8 | 14-14 f4f46e4 | 15-15 f4740ca | 16-16 f403ab2 | 17-17 f39349c | 18-18 f332f87 | 19-19 f2e2c75 | 20-20 f2a2865 | 21-21 f272557 | 22-22 f24234a | 23-23 f21213f | 24-24 f1f1f36 | 25-25 f1e1d2f | 26-26 f1c1c2a | 27-38 f1c1c28
+3: 2-11 f8b8b98
+5: 2-10 f8b8b98
+7: 2-11 f8b8b98
+9: 2-15 f8b8b98
+11: 2-9 f8b8b98
+13: 2-15 f8b8b98
+15: 2-14 f8b8b98
+17: 2-19 f8b8b98
+20: 2-16 f8b8b98
+23: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f45455a | 16-16 f434358 | 17-17 f414156 | 18-18 f404054 | 19-19 f3e3e52 | 20-20 f3c3c50 | 21-21 f3b3b4e | 22-22 f39394c | 23-23 f38384a | 24-24 f363648 | 25-25 f343446 | 26-26 f333344 | 27-27 f313142 | 28-28 f2f2f40 | 29-29 f2e2e3e | 30-30 f2c2c3c | 31-31 f2b2b3a | 32-32 f292938 | 33-33 f272736 | 34-34 f262634 | 35-35 f242432 | 36-36 f222230 | 37-37 f21212e | 38-38 f1f1f2c | 39-39 f1e1e2a
+24: 2-13 f8b8b98
+27: 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f424256 | 25-25 f3f3f54 | 26-26 f3d3d51 | 27-27 f3b3b4e | 28-28 f38384b | 29-29 f363648 | 30-30 f343445 | 31-31 f313142 | 32-32 f2f2f3f | 33-33 f2c2c3c | 34-34 f2a2a39 | 35-35 f282837 | 36-36 f252534 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
+28: 2-12 f8b8b98
+30: 2-33 f8b8b98
+31: 2-27 f8b8b98
+33: 2-27 f8b8b98
+34: 2-2 fa78bfa | 4-39 f6366f1
+35: 0-1 f6366f1
+36: 2-16 f8b8b98
+37: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1"
+`;
+
+exports[`screen: 'balance' > pt-BR 40 plain 1`] = `
+"
+  Saldo   ● ativo
+ ──────────────────────────────────────
+  Disponível
+    R$ 412,50
+  Reservado
+    R$ 9,87
+  Gasto hoje
+    R$ 23,00
+  Últimos 7 dias
+    R$ 118,00
+  Este mês
+    R$ 210,00
+  Gastando agora
+    R$ 9,87 por hora
+  Dura cerca de
+    41 h 48 min
+  Recarga automática
+    ligada: adiciona R$ 200,00 quando
+    ficar abaixo de R$ 50,00
+  Aviso abaixo de
+    R$ 50,00
+
+  Reservas ─────────────────────────────
+  gpu-01, A100  restam R$ 4,10 ·
+                R$ 9,87 por hora
+
+  Ainda não cobrado ────────────────────
+  Uso da hora  R$ 5,77
+
+  A recarga e a recarga automática
+  são feitas no BladeCP Hub.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wall
+et
+  Veja o extrato:
+  › bladecp balance entries"
+`;
+
+exports[`screen: 'balance' > pt-BR 80 color 1`] = `
+"
+  Saldo   ● ativo
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+  Disponível          R$ 412,50
+  Reservado           R$ 9,87
+  Gasto hoje          R$ 23,00
+  Últimos 7 dias      R$ 118,00
+  Este mês            R$ 210,00
+  Gastando agora      R$ 9,87 por hora
+  Dura cerca de       41 h 48 min
+  Recarga automática  ligada: adiciona R$ 200,00 quando ficar abaixo de
+                      R$ 50,00
+  Aviso abaixo de     R$ 50,00
+
+  Reservas ───────────────────────────────────
+  gpu-01, A100  restam R$ 4,10 · R$ 9,87 por hora
+
+  Ainda não cobrado ──────────────────────────
+  Uso da hora  R$ 5,77
+
+  A recarga e a recarga automática são feitas no BladeCP Hub.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  Veja o extrato:
+  › bladecp balance entries
+
+--- styles ---
+1: 2-6 B | 10-10 f22c55e
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+3: 2-11 f8b8b98
+4: 2-10 f8b8b98
+5: 2-11 f8b8b98
+6: 2-15 f8b8b98
+7: 2-9 f8b8b98
+8: 2-15 f8b8b98
+9: 2-14 f8b8b98
+10: 2-19 f8b8b98
+12: 2-16 f8b8b98
+14: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+15: 2-13 f8b8b98
+17: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
+18: 2-12 f8b8b98
+20: 2-60 f8b8b98
+22: 2-27 f8b8b98
+23: 2-2 fa78bfa | 4-41 f6366f1
+24: 2-16 f8b8b98
+25: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1"
+`;
+
+exports[`screen: 'balance' > pt-BR 80 plain 1`] = `
+"
+  Saldo   ● ativo
+ ──────────────────────────────────────────────────────────────────────────────
+  Disponível          R$ 412,50
+  Reservado           R$ 9,87
+  Gasto hoje          R$ 23,00
+  Últimos 7 dias      R$ 118,00
+  Este mês            R$ 210,00
+  Gastando agora      R$ 9,87 por hora
+  Dura cerca de       41 h 48 min
+  Recarga automática  ligada: adiciona R$ 200,00 quando ficar abaixo de
+                      R$ 50,00
+  Aviso abaixo de     R$ 50,00
+
+  Reservas ───────────────────────────────────
+  gpu-01, A100  restam R$ 4,10 · R$ 9,87 por hora
+
+  Ainda não cobrado ──────────────────────────
+  Uso da hora  R$ 5,77
+
+  A recarga e a recarga automática são feitas no BladeCP Hub.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  Veja o extrato:
+  › bladecp balance entries"
+`;
+
+exports[`screen: 'balance' > pt-BR 120 color 1`] = `
+"
+  Saldo   ● ativo
+ ━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────────
+  Disponível          R$ 412,50
+  Reservado           R$ 9,87
+  Gasto hoje          R$ 23,00
+  Últimos 7 dias      R$ 118,00
+  Este mês            R$ 210,00
+  Gastando agora      R$ 9,87 por hora
+  Dura cerca de       41 h 48 min
+  Recarga automática  ligada: adiciona R$ 200,00 quando ficar abaixo de
+                      R$ 50,00
+  Aviso abaixo de     R$ 50,00
+
+  Reservas ───────────────────────────────────
+  gpu-01, A100  restam R$ 4,10 · R$ 9,87 por hora
+
+  Ainda não cobrado ──────────────────────────
+  Uso da hora  R$ 5,77
+
+  A recarga e a recarga automática são feitas no BladeCP Hub.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  Veja o extrato:
+  › bladecp balance entries
+
+--- styles ---
+1: 2-6 B | 10-10 f22c55e
+2: 1-1 f907ff7 | 2-2 f9b85f8 | 3-3 fa78bfa | 4-4 fb39bfb | 5-5 fbfabfb | 6-6 fcbbbfc | 7-7 fd7ccfd | 8-8 fe4ddfd | 9-9 fe9e4fe | 10-10 fdcd3fd | 11-11 fd0c2fc | 12-12 fc4b1fc | 13-13 fb7a1fb | 14-14 fac91fa | 15-15 fa087f9 | 16-16 f9581f8 | 17-17 f8a7bf6 | 18-18 f7f75f5 | 19-19 f746ff3 | 20-20 f6a6af2 | 21-21 f6265f0 | 22-22 f5f60ef | 23-23 f5c5bed | 24-24 f5957eb | 25-25 f5752ea | 26-26 f544ee8 | 27-27 f514ae6 | 28-28 f4f46e4 | 29-29 f4b43d8 | 30-30 f4740cc | 31-31 f443dc0 | 32-32 f403ab5 | 33-33 f3d38aa | 34-34 f3a359f | 35-35 f373394 | 36-36 f34308a | 37-37 f312e81 | 38-38 f2f2c79 | 39-39 f2d2b71 | 40-40 f2b2969 | 41-41 f2a2862 | 42-42 f28265b | 43-43 f262554 | 44-44 f25244e | 45-45 f242348 | 46-46 f222143 | 47-47 f21203e | 48-48 f20203a | 49-49 f1f1f35 | 50-50 f1e1e32 | 51-51 f1e1d2f | 52-52 f1d1d2c | 53-53 f1c1c2a | 54-54 f1c1c29 | 55-78 f1c1c28
+3: 2-11 f8b8b98
+4: 2-10 f8b8b98
+5: 2-11 f8b8b98
+6: 2-15 f8b8b98
+7: 2-9 f8b8b98
+8: 2-15 f8b8b98
+9: 2-14 f8b8b98
+10: 2-19 f8b8b98
+12: 2-16 f8b8b98
+14: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+15: 2-13 f8b8b98
+17: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
+18: 2-12 f8b8b98
+20: 2-60 f8b8b98
+22: 2-27 f8b8b98
+23: 2-2 fa78bfa | 4-41 f6366f1
+24: 2-16 f8b8b98
+25: 2-2 fa78bfa | 4-10 f6366f1 | 12-18 f6366f1 | 20-26 f6366f1"
+`;
+
+exports[`screen: 'balance' > pt-BR 120 plain 1`] = `
+"
+  Saldo   ● ativo
+ ──────────────────────────────────────────────────────────────────────────────
+  Disponível          R$ 412,50
+  Reservado           R$ 9,87
+  Gasto hoje          R$ 23,00
+  Últimos 7 dias      R$ 118,00
+  Este mês            R$ 210,00
+  Gastando agora      R$ 9,87 por hora
+  Dura cerca de       41 h 48 min
+  Recarga automática  ligada: adiciona R$ 200,00 quando ficar abaixo de
+                      R$ 50,00
+  Aviso abaixo de     R$ 50,00
+
+  Reservas ───────────────────────────────────
+  gpu-01, A100  restam R$ 4,10 · R$ 9,87 por hora
+
+  Ainda não cobrado ──────────────────────────
+  Uso da hora  R$ 5,77
+
+  A recarga e a recarga automática são feitas no BladeCP Hub.
+
+  Recarregue no BladeCP Hub:
+  › https://hub.bladecp.com/billing/wallet
+  Veja o extrato:
+  › bladecp balance entries"
+`;
+
+exports[`screen: 'help balance' > en 40 color 1`] = `
+"  bladecp balance
+ ━━━━━━━━━━━━──────────────────────────
+  Shows what is available, what is
+  reserved for machines that are on,
+  what was spent today, in 7 days and
+  in the month, how long the balance
+  lasts at the pace of now, and the
+  automatic top-up. Topping up is done
+  only in the BladeCP Hub: the command
+  shows the address.
+
+  Usage ────────────────────────────────
+  bladecp balance
+
+  Neither the API nor the CLI top up
+  the balance. The automatic top-up is
+  set in the Hub too.
+
+  Examples ────────────────────────────
+  › bladecp balance
+    The balance, reservations and spend
+  › bladecp balance --json
+    The same, in micros, for scripts
+    and agents
+
+  Global options ──────────────────────
+  --json
+    Print machine-readable JSON (no
+    colors, no prompts)
+  --api-url <url>
+    API address (default
+    https://api.bladecp.com)
+  --lang <en|pt-BR|es>
+    Language for messages
+  --debug
+    Describe each request on stderr
+    (the key is never shown)
+  --verbose
+    Same as --debug
+  -h, --help
+    Show help
+  -v, --version
+    Show the version
+
+  See also  bladecp balance entries
+
+--- styles ---
+0: 2-8 B | 10-16 B
+1: 1-1 f6264f0 | 2-2 f7c74f4 | 3-3 f9b84f8 | 4-4 fbba6fb | 5-5 fddd4fd | 6-6 fd9cefd | 7-7 fb7a1fb | 8-8 f9782f8 | 9-9 f7972f4 | 10-10 f6163f0 | 11-11 f5956eb | 12-12 f524ae7 | 13-13 f4941d0 | 14-14 f3f39b0 | 15-15 f363292 | 16-16 f2f2c79 | 17-17 f2a2863 | 18-18 f262451 | 19-19 f222141 | 20-20 f1f1f35 | 21-21 f1d1d2c | 22-38 f1c1c28
+2: 2-33 f8b8b98
+3: 2-35 f8b8b98
+4: 2-36 f8b8b98
+5: 2-35 f8b8b98
+6: 2-34 f8b8b98
+7: 2-37 f8b8b98
+8: 2-37 f8b8b98
+9: 2-19 f8b8b98
+11: 8-8 f4b4b62 | 9-9 f4a4a60 | 10-10 f48485e | 11-11 f47475d | 12-12 f45455b | 13-13 f444459 | 14-14 f424257 | 15-15 f414155 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3c3c50 | 19-19 f3b3b4e | 20-20 f39394c | 21-21 f38384a | 22-22 f363649 | 23-23 f353547 | 24-24 f343445 | 25-25 f323243 | 26-26 f313141 | 27-27 f2f2f40 | 28-28 f2e2e3e | 29-29 f2c2c3c | 30-30 f2b2b3a | 31-31 f292938 | 32-32 f282837 | 33-33 f262635 | 34-34 f252533 | 35-35 f232331 | 36-36 f22222f | 37-37 f20202d | 38-38 f1f1f2c | 39-39 f1d1d2a
+14: 2-35 f8b8b98
+15: 2-37 f8b8b98
+16: 2-20 f8b8b98
+18: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+19: 2-2 fa78bfa
+20: 4-38 f8b8b98
+21: 2-2 fa78bfa
+22: 4-35 f8b8b98
+23: 4-13 f8b8b98
+25: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
+26: 2-7 f6366f1
+27: 4-34 f8b8b98
+28: 4-22 f8b8b98
+29: 2-10 f6366f1 | 12-16 f6366f1
+30: 4-23 f8b8b98
+31: 4-27 f8b8b98
+32: 2-7 f6366f1 | 9-21 f6366f1
+33: 4-24 f8b8b98
+34: 2-8 f6366f1
+35: 4-34 f8b8b98
+36: 4-27 f8b8b98
+37: 2-10 f6366f1
+38: 4-18 f8b8b98
+39: 2-4 f6366f1 | 6-11 f6366f1
+40: 4-12 f8b8b98
+41: 2-4 f6366f1 | 6-14 f6366f1
+42: 4-19 f8b8b98
+44: 2-9 f8b8b98 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1"
+`;
+
+exports[`screen: 'help balance' > en 40 plain 1`] = `
+"  bladecp balance
+ ──────────────────────────────────────
+  Shows what is available, what is
+  reserved for machines that are on,
+  what was spent today, in 7 days and
+  in the month, how long the balance
+  lasts at the pace of now, and the
+  automatic top-up. Topping up is done
+  only in the BladeCP Hub: the command
+  shows the address.
+
+  Usage ────────────────────────────────
+  bladecp balance
+
+  Neither the API nor the CLI top up
+  the balance. The automatic top-up is
+  set in the Hub too.
+
+  Examples ────────────────────────────
+  › bladecp balance
+    The balance, reservations and spend
+  › bladecp balance --json
+    The same, in micros, for scripts
+    and agents
+
+  Global options ──────────────────────
+  --json
+    Print machine-readable JSON (no
+    colors, no prompts)
+  --api-url <url>
+    API address (default
+    https://api.bladecp.com)
+  --lang <en|pt-BR|es>
+    Language for messages
+  --debug
+    Describe each request on stderr
+    (the key is never shown)
+  --verbose
+    Same as --debug
+  -h, --help
+    Show help
+  -v, --version
+    Show the version
+
+  See also  bladecp balance entries"
+`;
+
+exports[`screen: 'help balance' > en 80 color 1`] = `
+"  bladecp balance
+ ━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────────────────────────────
+  Shows what is available, what is reserved for machines that are on, what was
+  spent today, in 7 days and in the month, how long the balance lasts at the
+  pace of now, and the automatic top-up. Topping up is done only in the BladeCP
+  Hub: the command shows the address.
+
+  Usage ──────────────────────────────────────
+  bladecp balance
+
+  Neither the API nor the CLI top up the balance. The automatic top-up is set
+  in the Hub too.
+
+  Examples ───────────────────────────────────
+  › bladecp balance
+    The balance, reservations and spend
+  › bladecp balance --json
+    The same, in micros, for scripts and agents
+
+  Global options ─────────────────────────────
+  --json                 Print machine-readable JSON (no colors, no prompts)
+  --api-url <url>        API address (default https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Language for messages
+  --debug                Describe each request on stderr (the key is never
+                         shown)
+  --verbose              Same as --debug
+  -h, --help             Show help
+  -v, --version          Show the version
+
+  See also  bladecp balance entries
+
+--- styles ---
+0: 2-8 B | 10-16 B
+1: 1-1 f6264f0 | 2-2 f6d6cf2 | 3-3 f7b73f4 | 4-4 f8a7bf6 | 5-5 f9883f8 | 6-6 fa78bfa | 7-7 fb7a1fb | 8-8 fc7b7fc | 9-9 fd8cdfd | 10-10 fe9e3fe | 11-11 fe0d8fd | 12-12 fcfc1fc | 13-13 fbfabfb | 14-14 faf96fa | 15-15 f9f87f9 | 16-16 f917ff7 | 17-17 f8277f5 | 18-18 f746ff3 | 19-19 f6668f1 | 20-20 f6061ef | 21-21 f5c5bed | 22-22 f5855eb | 23-23 f554fe8 | 24-24 f514ae6 | 25-25 f4d45e0 | 26-26 f4841cf | 27-27 f443dc0 | 28-28 f3f39b0 | 29-29 f3b36a2 | 30-30 f373394 | 31-31 f332f87 | 32-32 f302d7b | 33-33 f2d2b70 | 34-34 f2b2966 | 35-35 f28275d | 36-36 f262554 | 37-37 f24234c | 38-38 f232245 | 39-39 f21203e | 40-40 f201f38 | 41-41 f1f1e33 | 42-42 f1e1d2f | 43-43 f1d1d2b | 44-44 f1c1c29 | 45-78 f1c1c28
+2: 2-77 f8b8b98
+3: 2-75 f8b8b98
+4: 2-78 f8b8b98
+5: 2-36 f8b8b98
+7: 8-8 f4b4b62 | 9-9 f4a4a60 | 10-10 f49495f | 11-11 f47475d | 12-12 f46465c | 13-13 f45455a | 14-14 f444459 | 15-15 f424257 | 16-16 f414156 | 17-17 f404054 | 18-18 f3f3f53 | 19-19 f3d3d51 | 20-20 f3c3c50 | 21-21 f3b3b4e | 22-22 f3a3a4d | 23-23 f38384b | 24-24 f37374a | 25-25 f363648 | 26-26 f353547 | 27-27 f343445 | 28-28 f323243 | 29-29 f313142 | 30-30 f303040 | 31-31 f2f2f3f | 32-32 f2d2d3d | 33-33 f2c2c3c | 34-34 f2b2b3a | 35-35 f2a2a39 | 36-36 f282837 | 37-37 f272736 | 38-38 f262634 | 39-39 f252533 | 40-40 f232331 | 41-41 f222230 | 42-42 f21212e | 43-43 f20202d | 44-44 f1e1e2b | 45-45 f1d1d2a
+10: 2-76 f8b8b98
+11: 2-16 f8b8b98
+13: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+14: 2-2 fa78bfa
+15: 4-38 f8b8b98
+16: 2-2 fa78bfa
+17: 4-46 f8b8b98
+19: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+20: 2-7 f6366f1 | 25-75 f8b8b98
+21: 2-10 f6366f1 | 12-16 f6366f1 | 25-69 f8b8b98
+22: 2-7 f6366f1 | 9-21 f6366f1 | 25-45 f8b8b98
+23: 2-8 f6366f1 | 25-73 f8b8b98
+24: 25-30 f8b8b98
+25: 2-10 f6366f1 | 25-39 f8b8b98
+26: 2-4 f6366f1 | 6-11 f6366f1 | 25-33 f8b8b98
+27: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+29: 2-9 f8b8b98 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1"
+`;
+
+exports[`screen: 'help balance' > en 80 plain 1`] = `
+"  bladecp balance
+ ──────────────────────────────────────────────────────────────────────────────
+  Shows what is available, what is reserved for machines that are on, what was
+  spent today, in 7 days and in the month, how long the balance lasts at the
+  pace of now, and the automatic top-up. Topping up is done only in the BladeCP
+  Hub: the command shows the address.
+
+  Usage ──────────────────────────────────────
+  bladecp balance
+
+  Neither the API nor the CLI top up the balance. The automatic top-up is set
+  in the Hub too.
+
+  Examples ───────────────────────────────────
+  › bladecp balance
+    The balance, reservations and spend
+  › bladecp balance --json
+    The same, in micros, for scripts and agents
+
+  Global options ─────────────────────────────
+  --json                 Print machine-readable JSON (no colors, no prompts)
+  --api-url <url>        API address (default https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Language for messages
+  --debug                Describe each request on stderr (the key is never
+                         shown)
+  --verbose              Same as --debug
+  -h, --help             Show help
+  -v, --version          Show the version
+
+  See also  bladecp balance entries"
+`;
+
+exports[`screen: 'help balance' > en 120 color 1`] = `
+"  bladecp balance
+ ━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────────────────────────────
+  Shows what is available, what is reserved for machines that are on, what was spent today, in 7
+  days and in the month, how long the balance lasts at the pace of now, and the automatic top-up.
+  Topping up is done only in the BladeCP Hub: the command shows the address.
+
+  Usage ──────────────────────────────────────
+  bladecp balance
+
+  Neither the API nor the CLI top up the balance. The automatic top-up is set in the Hub too.
+
+  Examples ───────────────────────────────────
+  › bladecp balance
+    The balance, reservations and spend
+  › bladecp balance --json
+    The same, in micros, for scripts and agents
+
+  Global options ─────────────────────────────
+  --json                 Print machine-readable JSON (no colors, no prompts)
+  --api-url <url>        API address (default https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Language for messages
+  --debug                Describe each request on stderr (the key is never shown)
+  --verbose              Same as --debug
+  -h, --help             Show help
+  -v, --version          Show the version
+
+  See also  bladecp balance entries
+
+--- styles ---
+0: 2-8 B | 10-16 B
+1: 1-1 f6264f0 | 2-2 f6d6cf2 | 3-3 f7b73f4 | 4-4 f8a7bf6 | 5-5 f9883f8 | 6-6 fa78bfa | 7-7 fb7a1fb | 8-8 fc7b7fc | 9-9 fd8cdfd | 10-10 fe9e3fe | 11-11 fe0d8fd | 12-12 fcfc1fc | 13-13 fbfabfb | 14-14 faf96fa | 15-15 f9f87f9 | 16-16 f917ff7 | 17-17 f8277f5 | 18-18 f746ff3 | 19-19 f6668f1 | 20-20 f6061ef | 21-21 f5c5bed | 22-22 f5855eb | 23-23 f554fe8 | 24-24 f514ae6 | 25-25 f4d45e0 | 26-26 f4841cf | 27-27 f443dc0 | 28-28 f3f39b0 | 29-29 f3b36a2 | 30-30 f373394 | 31-31 f332f87 | 32-32 f302d7b | 33-33 f2d2b70 | 34-34 f2b2966 | 35-35 f28275d | 36-36 f262554 | 37-37 f24234c | 38-38 f232245 | 39-39 f21203e | 40-40 f201f38 | 41-41 f1f1e33 | 42-42 f1e1d2f | 43-43 f1d1d2b | 44-44 f1c1c29 | 45-78 f1c1c28
+2: 2-95 f8b8b98
+3: 2-96 f8b8b98
+4: 2-75 f8b8b98
+6: 8-8 f4b4b62 | 9-9 f4a4a60 | 10-10 f49495f | 11-11 f47475d | 12-12 f46465c | 13-13 f45455a | 14-14 f444459 | 15-15 f424257 | 16-16 f414156 | 17-17 f404054 | 18-18 f3f3f53 | 19-19 f3d3d51 | 20-20 f3c3c50 | 21-21 f3b3b4e | 22-22 f3a3a4d | 23-23 f38384b | 24-24 f37374a | 25-25 f363648 | 26-26 f353547 | 27-27 f343445 | 28-28 f323243 | 29-29 f313142 | 30-30 f303040 | 31-31 f2f2f3f | 32-32 f2d2d3d | 33-33 f2c2c3c | 34-34 f2b2b3a | 35-35 f2a2a39 | 36-36 f282837 | 37-37 f272736 | 38-38 f262634 | 39-39 f252533 | 40-40 f232331 | 41-41 f222230 | 42-42 f21212e | 43-43 f20202d | 44-44 f1e1e2b | 45-45 f1d1d2a
+9: 2-92 f8b8b98
+11: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+12: 2-2 fa78bfa
+13: 4-38 f8b8b98
+14: 2-2 fa78bfa
+15: 4-46 f8b8b98
+17: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+18: 2-7 f6366f1 | 25-75 f8b8b98
+19: 2-10 f6366f1 | 12-16 f6366f1 | 25-69 f8b8b98
+20: 2-7 f6366f1 | 9-21 f6366f1 | 25-45 f8b8b98
+21: 2-8 f6366f1 | 25-80 f8b8b98
+22: 2-10 f6366f1 | 25-39 f8b8b98
+23: 2-4 f6366f1 | 6-11 f6366f1 | 25-33 f8b8b98
+24: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+26: 2-9 f8b8b98 | 12-18 f6366f1 | 20-26 f6366f1 | 28-34 f6366f1"
+`;
+
+exports[`screen: 'help balance' > en 120 plain 1`] = `
+"  bladecp balance
+ ──────────────────────────────────────────────────────────────────────────────
+  Shows what is available, what is reserved for machines that are on, what was spent today, in 7
+  days and in the month, how long the balance lasts at the pace of now, and the automatic top-up.
+  Topping up is done only in the BladeCP Hub: the command shows the address.
+
+  Usage ──────────────────────────────────────
+  bladecp balance
+
+  Neither the API nor the CLI top up the balance. The automatic top-up is set in the Hub too.
+
+  Examples ───────────────────────────────────
+  › bladecp balance
+    The balance, reservations and spend
+  › bladecp balance --json
+    The same, in micros, for scripts and agents
+
+  Global options ─────────────────────────────
+  --json                 Print machine-readable JSON (no colors, no prompts)
+  --api-url <url>        API address (default https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Language for messages
+  --debug                Describe each request on stderr (the key is never shown)
+  --verbose              Same as --debug
+  -h, --help             Show help
+  -v, --version          Show the version
+
+  See also  bladecp balance entries"
+`;
+
+exports[`screen: 'help balance' > es 40 color 1`] = `
+"  bladecp balance
+ ━━━━━━━━━━━━──────────────────────────
+  Muestra lo disponible, lo reservado
+  para máquinas encendidas, lo gastado
+  hoy, en 7 días y en el mes, cuánto
+  dura el saldo al ritmo de ahora y la
+  recarga automática. La recarga se
+  hace solo en el BladeCP Hub: el
+  comando muestra la dirección.
+
+  Uso ──────────────────────────────────
+  bladecp balance
+
+  Ni la API ni la CLI recargan el
+  saldo. La recarga automática también
+  se configura en el Hub.
+
+  Ejemplos ────────────────────────────
+  › bladecp balance
+    El saldo, las reservas y el gasto
+  › bladecp balance --json
+    Lo mismo, en micros, para scripts y
+    agentes
+
+  Opciones globales ───────────────────
+  --json
+    Imprimir JSON para máquinas (sin
+    colores ni preguntas)
+  --api-url <url>
+    Dirección de la API (predeterminada
+    https://api.bladecp.com)
+  --lang <en|pt-BR|es>
+    Idioma de los mensajes
+  --debug
+    Describir cada solicitud en stderr
+    (la clave nunca aparece)
+  --verbose
+    Lo mismo que --debug
+  -h, --help
+    Mostrar la ayuda
+  -v, --version
+    Mostrar la versión
+
+  Ver también  bladecp balance entries
+
+--- styles ---
+0: 2-8 B | 10-16 B
+1: 1-1 f6264f0 | 2-2 f7c74f4 | 3-3 f9b84f8 | 4-4 fbba6fb | 5-5 fddd4fd | 6-6 fd9cefd | 7-7 fb7a1fb | 8-8 f9782f8 | 9-9 f7972f4 | 10-10 f6163f0 | 11-11 f5956eb | 12-12 f524ae7 | 13-13 f4941d0 | 14-14 f3f39b0 | 15-15 f363292 | 16-16 f2f2c79 | 17-17 f2a2863 | 18-18 f262451 | 19-19 f222141 | 20-20 f1f1f35 | 21-21 f1d1d2c | 22-38 f1c1c28
+2: 2-36 f8b8b98
+3: 2-37 f8b8b98
+4: 2-35 f8b8b98
+5: 2-37 f8b8b98
+6: 2-34 f8b8b98
+7: 2-32 f8b8b98
+8: 2-30 f8b8b98
+10: 6-6 f4b4b62 | 7-7 f4a4a60 | 8-8 f48485f | 9-9 f47475d | 10-10 f45455b | 11-11 f444459 | 12-12 f434358 | 13-13 f414156 | 14-14 f404054 | 15-15 f3f3f53 | 16-16 f3d3d51 | 17-17 f3c3c4f | 18-18 f3a3a4e | 19-19 f39394c | 20-20 f38384a | 21-21 f363648 | 22-22 f353547 | 23-23 f343445 | 24-24 f323243 | 25-25 f313142 | 26-26 f2f2f40 | 27-27 f2e2e3e | 28-28 f2d2d3c | 29-29 f2b2b3b | 30-30 f2a2a39 | 31-31 f282837 | 32-32 f272736 | 33-33 f262634 | 34-34 f242432 | 35-35 f232331 | 36-36 f22222f | 37-37 f20202d | 38-38 f1f1f2b | 39-39 f1d1d2a
+13: 2-32 f8b8b98
+14: 2-37 f8b8b98
+15: 2-24 f8b8b98
+17: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+18: 2-2 fa78bfa
+19: 4-36 f8b8b98
+20: 2-2 fa78bfa
+21: 4-38 f8b8b98
+22: 4-10 f8b8b98
+24: 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f414156 | 25-25 f3f3f53 | 26-26 f3c3c50 | 27-27 f3a3a4d | 28-28 f37374a | 29-29 f353547 | 30-30 f323243 | 31-31 f303040 | 32-32 f2d2d3d | 33-33 f2b2b3a | 34-34 f282837 | 35-35 f262634 | 36-36 f232331 | 37-37 f21212e | 38-38 f1e1e2b
+25: 2-7 f6366f1
+26: 4-35 f8b8b98
+27: 4-24 f8b8b98
+28: 2-10 f6366f1 | 12-16 f6366f1
+29: 4-38 f8b8b98
+30: 4-27 f8b8b98
+31: 2-7 f6366f1 | 9-21 f6366f1
+32: 4-25 f8b8b98
+33: 2-8 f6366f1
+34: 4-37 f8b8b98
+35: 4-27 f8b8b98
+36: 2-10 f6366f1
+37: 4-23 f8b8b98
+38: 2-4 f6366f1 | 6-11 f6366f1
+39: 4-19 f8b8b98
+40: 2-4 f6366f1 | 6-14 f6366f1
+41: 4-21 f8b8b98
+43: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-37 f6366f1"
+`;
+
+exports[`screen: 'help balance' > es 40 plain 1`] = `
+"  bladecp balance
+ ──────────────────────────────────────
+  Muestra lo disponible, lo reservado
+  para máquinas encendidas, lo gastado
+  hoy, en 7 días y en el mes, cuánto
+  dura el saldo al ritmo de ahora y la
+  recarga automática. La recarga se
+  hace solo en el BladeCP Hub: el
+  comando muestra la dirección.
+
+  Uso ──────────────────────────────────
+  bladecp balance
+
+  Ni la API ni la CLI recargan el
+  saldo. La recarga automática también
+  se configura en el Hub.
+
+  Ejemplos ────────────────────────────
+  › bladecp balance
+    El saldo, las reservas y el gasto
+  › bladecp balance --json
+    Lo mismo, en micros, para scripts y
+    agentes
+
+  Opciones globales ───────────────────
+  --json
+    Imprimir JSON para máquinas (sin
+    colores ni preguntas)
+  --api-url <url>
+    Dirección de la API (predeterminada
+    https://api.bladecp.com)
+  --lang <en|pt-BR|es>
+    Idioma de los mensajes
+  --debug
+    Describir cada solicitud en stderr
+    (la clave nunca aparece)
+  --verbose
+    Lo mismo que --debug
+  -h, --help
+    Mostrar la ayuda
+  -v, --version
+    Mostrar la versión
+
+  Ver también  bladecp balance entries"
+`;
+
+exports[`screen: 'help balance' > es 80 color 1`] = `
+"  bladecp balance
+ ━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────────────────────────────
+  Muestra lo disponible, lo reservado para máquinas encendidas, lo gastado hoy,
+  en 7 días y en el mes, cuánto dura el saldo al ritmo de ahora y la recarga
+  automática. La recarga se hace solo en el BladeCP Hub: el comando muestra la
+  dirección.
+
+  Uso ────────────────────────────────────────
+  bladecp balance
+
+  Ni la API ni la CLI recargan el saldo. La recarga automática también se
+  configura en el Hub.
+
+  Ejemplos ───────────────────────────────────
+  › bladecp balance
+    El saldo, las reservas y el gasto
+  › bladecp balance --json
+    Lo mismo, en micros, para scripts y agentes
+
+  Opciones globales ──────────────────────────
+  --json                 Imprimir JSON para máquinas (sin colores ni preguntas)
+  --api-url <url>        Dirección de la API (predeterminada
+                         https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Idioma de los mensajes
+  --debug                Describir cada solicitud en stderr (la clave nunca
+                         aparece)
+  --verbose              Lo mismo que --debug
+  -h, --help             Mostrar la ayuda
+  -v, --version          Mostrar la versión
+
+  Ver también  bladecp balance entries
+
+--- styles ---
+0: 2-8 B | 10-16 B
+1: 1-1 f6264f0 | 2-2 f6d6cf2 | 3-3 f7b73f4 | 4-4 f8a7bf6 | 5-5 f9883f8 | 6-6 fa78bfa | 7-7 fb7a1fb | 8-8 fc7b7fc | 9-9 fd8cdfd | 10-10 fe9e3fe | 11-11 fe0d8fd | 12-12 fcfc1fc | 13-13 fbfabfb | 14-14 faf96fa | 15-15 f9f87f9 | 16-16 f917ff7 | 17-17 f8277f5 | 18-18 f746ff3 | 19-19 f6668f1 | 20-20 f6061ef | 21-21 f5c5bed | 22-22 f5855eb | 23-23 f554fe8 | 24-24 f514ae6 | 25-25 f4d45e0 | 26-26 f4841cf | 27-27 f443dc0 | 28-28 f3f39b0 | 29-29 f3b36a2 | 30-30 f373394 | 31-31 f332f87 | 32-32 f302d7b | 33-33 f2d2b70 | 34-34 f2b2966 | 35-35 f28275d | 36-36 f262554 | 37-37 f24234c | 38-38 f232245 | 39-39 f21203e | 40-40 f201f38 | 41-41 f1f1e33 | 42-42 f1e1d2f | 43-43 f1d1d2b | 44-44 f1c1c29 | 45-78 f1c1c28
+2: 2-78 f8b8b98
+3: 2-75 f8b8b98
+4: 2-77 f8b8b98
+5: 2-11 f8b8b98
+7: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
+10: 2-72 f8b8b98
+11: 2-21 f8b8b98
+13: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+14: 2-2 fa78bfa
+15: 4-36 f8b8b98
+16: 2-2 fa78bfa
+17: 4-46 f8b8b98
+19: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
+20: 2-7 f6366f1 | 25-78 f8b8b98
+21: 2-10 f6366f1 | 12-16 f6366f1 | 25-59 f8b8b98
+22: 25-48 f8b8b98
+23: 2-7 f6366f1 | 9-21 f6366f1 | 25-46 f8b8b98
+24: 2-8 f6366f1 | 25-74 f8b8b98
+25: 25-32 f8b8b98
+26: 2-10 f6366f1 | 25-44 f8b8b98
+27: 2-4 f6366f1 | 6-11 f6366f1 | 25-40 f8b8b98
+28: 2-4 f6366f1 | 6-14 f6366f1 | 25-42 f8b8b98
+30: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-37 f6366f1"
+`;
+
+exports[`screen: 'help balance' > es 80 plain 1`] = `
+"  bladecp balance
+ ──────────────────────────────────────────────────────────────────────────────
+  Muestra lo disponible, lo reservado para máquinas encendidas, lo gastado hoy,
+  en 7 días y en el mes, cuánto dura el saldo al ritmo de ahora y la recarga
+  automática. La recarga se hace solo en el BladeCP Hub: el comando muestra la
+  dirección.
+
+  Uso ────────────────────────────────────────
+  bladecp balance
+
+  Ni la API ni la CLI recargan el saldo. La recarga automática también se
+  configura en el Hub.
+
+  Ejemplos ───────────────────────────────────
+  › bladecp balance
+    El saldo, las reservas y el gasto
+  › bladecp balance --json
+    Lo mismo, en micros, para scripts y agentes
+
+  Opciones globales ──────────────────────────
+  --json                 Imprimir JSON para máquinas (sin colores ni preguntas)
+  --api-url <url>        Dirección de la API (predeterminada
+                         https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Idioma de los mensajes
+  --debug                Describir cada solicitud en stderr (la clave nunca
+                         aparece)
+  --verbose              Lo mismo que --debug
+  -h, --help             Mostrar la ayuda
+  -v, --version          Mostrar la versión
+
+  Ver también  bladecp balance entries"
+`;
+
+exports[`screen: 'help balance' > es 120 color 1`] = `
+"  bladecp balance
+ ━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────────────────────────────
+  Muestra lo disponible, lo reservado para máquinas encendidas, lo gastado hoy, en 7 días y en el
+  mes, cuánto dura el saldo al ritmo de ahora y la recarga automática. La recarga se hace solo en
+  el BladeCP Hub: el comando muestra la dirección.
+
+  Uso ────────────────────────────────────────
+  bladecp balance
+
+  Ni la API ni la CLI recargan el saldo. La recarga automática también se configura en el Hub.
+
+  Ejemplos ───────────────────────────────────
+  › bladecp balance
+    El saldo, las reservas y el gasto
+  › bladecp balance --json
+    Lo mismo, en micros, para scripts y agentes
+
+  Opciones globales ──────────────────────────
+  --json                 Imprimir JSON para máquinas (sin colores ni preguntas)
+  --api-url <url>        Dirección de la API (predeterminada https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Idioma de los mensajes
+  --debug                Describir cada solicitud en stderr (la clave nunca aparece)
+  --verbose              Lo mismo que --debug
+  -h, --help             Mostrar la ayuda
+  -v, --version          Mostrar la versión
+
+  Ver también  bladecp balance entries
+
+--- styles ---
+0: 2-8 B | 10-16 B
+1: 1-1 f6264f0 | 2-2 f6d6cf2 | 3-3 f7b73f4 | 4-4 f8a7bf6 | 5-5 f9883f8 | 6-6 fa78bfa | 7-7 fb7a1fb | 8-8 fc7b7fc | 9-9 fd8cdfd | 10-10 fe9e3fe | 11-11 fe0d8fd | 12-12 fcfc1fc | 13-13 fbfabfb | 14-14 faf96fa | 15-15 f9f87f9 | 16-16 f917ff7 | 17-17 f8277f5 | 18-18 f746ff3 | 19-19 f6668f1 | 20-20 f6061ef | 21-21 f5c5bed | 22-22 f5855eb | 23-23 f554fe8 | 24-24 f514ae6 | 25-25 f4d45e0 | 26-26 f4841cf | 27-27 f443dc0 | 28-28 f3f39b0 | 29-29 f3b36a2 | 30-30 f373394 | 31-31 f332f87 | 32-32 f302d7b | 33-33 f2d2b70 | 34-34 f2b2966 | 35-35 f28275d | 36-36 f262554 | 37-37 f24234c | 38-38 f232245 | 39-39 f21203e | 40-40 f201f38 | 41-41 f1f1e33 | 42-42 f1e1d2f | 43-43 f1d1d2b | 44-44 f1c1c29 | 45-78 f1c1c28
+2: 2-96 f8b8b98
+3: 2-96 f8b8b98
+4: 2-49 f8b8b98
+6: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
+9: 2-93 f8b8b98
+11: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+12: 2-2 fa78bfa
+13: 4-36 f8b8b98
+14: 2-2 fa78bfa
+15: 4-46 f8b8b98
+17: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
+18: 2-7 f6366f1 | 25-78 f8b8b98
+19: 2-10 f6366f1 | 12-16 f6366f1 | 25-84 f8b8b98
+20: 2-7 f6366f1 | 9-21 f6366f1 | 25-46 f8b8b98
+21: 2-8 f6366f1 | 25-83 f8b8b98
+22: 2-10 f6366f1 | 25-44 f8b8b98
+23: 2-4 f6366f1 | 6-11 f6366f1 | 25-40 f8b8b98
+24: 2-4 f6366f1 | 6-14 f6366f1 | 25-42 f8b8b98
+26: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-37 f6366f1"
+`;
+
+exports[`screen: 'help balance' > es 120 plain 1`] = `
+"  bladecp balance
+ ──────────────────────────────────────────────────────────────────────────────
+  Muestra lo disponible, lo reservado para máquinas encendidas, lo gastado hoy, en 7 días y en el
+  mes, cuánto dura el saldo al ritmo de ahora y la recarga automática. La recarga se hace solo en
+  el BladeCP Hub: el comando muestra la dirección.
+
+  Uso ────────────────────────────────────────
+  bladecp balance
+
+  Ni la API ni la CLI recargan el saldo. La recarga automática también se configura en el Hub.
+
+  Ejemplos ───────────────────────────────────
+  › bladecp balance
+    El saldo, las reservas y el gasto
+  › bladecp balance --json
+    Lo mismo, en micros, para scripts y agentes
+
+  Opciones globales ──────────────────────────
+  --json                 Imprimir JSON para máquinas (sin colores ni preguntas)
+  --api-url <url>        Dirección de la API (predeterminada https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Idioma de los mensajes
+  --debug                Describir cada solicitud en stderr (la clave nunca aparece)
+  --verbose              Lo mismo que --debug
+  -h, --help             Mostrar la ayuda
+  -v, --version          Mostrar la versión
+
+  Ver también  bladecp balance entries"
+`;
+
+exports[`screen: 'help balance' > pt-BR 40 color 1`] = `
+"  bladecp balance
+ ━━━━━━━━━━━━──────────────────────────
+  Mostra o que está disponível, o que
+  está reservado para máquinas ligadas,
+  o que foi gasto hoje, em 7 dias e no
+  mês, quanto tempo o saldo dura no
+  ritmo de agora e a recarga
+  automática. A recarga é feita só no
+  BladeCP Hub: o comando mostra o
+  endereço.
+
+  Uso ──────────────────────────────────
+  bladecp balance
+
+  Nem a API nem a CLI recarregam o
+  saldo. A recarga automática também é
+  configurada no Hub.
+
+  Exemplos ────────────────────────────
+  › bladecp balance
+    O saldo, as reservas e o gasto
+  › bladecp balance --json
+    O mesmo, em micros, para scripts e
+    agentes
+
+  Opções globais ──────────────────────
+  --json
+    Imprimir JSON para máquinas (sem
+    cores e sem perguntas)
+  --api-url <url>
+    Endereço da API (padrão
+    https://api.bladecp.com)
+  --lang <en|pt-BR|es>
+    Idioma das mensagens
+  --debug
+    Descrever cada requisição no stderr
+    (a chave nunca aparece)
+  --verbose
+    O mesmo que --debug
+  -h, --help
+    Mostrar a ajuda
+  -v, --version
+    Mostrar a versão
+
+  Veja também  bladecp balance entries
+
+--- styles ---
+0: 2-8 B | 10-16 B
+1: 1-1 f6264f0 | 2-2 f7c74f4 | 3-3 f9b84f8 | 4-4 fbba6fb | 5-5 fddd4fd | 6-6 fd9cefd | 7-7 fb7a1fb | 8-8 f9782f8 | 9-9 f7972f4 | 10-10 f6163f0 | 11-11 f5956eb | 12-12 f524ae7 | 13-13 f4941d0 | 14-14 f3f39b0 | 15-15 f363292 | 16-16 f2f2c79 | 17-17 f2a2863 | 18-18 f262451 | 19-19 f222141 | 20-20 f1f1f35 | 21-21 f1d1d2c | 22-38 f1c1c28
+2: 2-36 f8b8b98
+3: 2-38 f8b8b98
+4: 2-37 f8b8b98
+5: 2-34 f8b8b98
+6: 2-27 f8b8b98
+7: 2-36 f8b8b98
+8: 2-32 f8b8b98
+9: 2-10 f8b8b98
+11: 6-6 f4b4b62 | 7-7 f4a4a60 | 8-8 f48485f | 9-9 f47475d | 10-10 f45455b | 11-11 f444459 | 12-12 f434358 | 13-13 f414156 | 14-14 f404054 | 15-15 f3f3f53 | 16-16 f3d3d51 | 17-17 f3c3c4f | 18-18 f3a3a4e | 19-19 f39394c | 20-20 f38384a | 21-21 f363648 | 22-22 f353547 | 23-23 f343445 | 24-24 f323243 | 25-25 f313142 | 26-26 f2f2f40 | 27-27 f2e2e3e | 28-28 f2d2d3c | 29-29 f2b2b3b | 30-30 f2a2a39 | 31-31 f282837 | 32-32 f272736 | 33-33 f262634 | 34-34 f242432 | 35-35 f232331 | 36-36 f22222f | 37-37 f20202d | 38-38 f1f1f2b | 39-39 f1d1d2a
+14: 2-33 f8b8b98
+15: 2-37 f8b8b98
+16: 2-20 f8b8b98
+18: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+19: 2-2 fa78bfa
+20: 4-33 f8b8b98
+21: 2-2 fa78bfa
+22: 4-37 f8b8b98
+23: 4-10 f8b8b98
+25: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
+26: 2-7 f6366f1
+27: 4-35 f8b8b98
+28: 4-25 f8b8b98
+29: 2-10 f6366f1 | 12-16 f6366f1
+30: 4-26 f8b8b98
+31: 4-27 f8b8b98
+32: 2-7 f6366f1 | 9-21 f6366f1
+33: 4-23 f8b8b98
+34: 2-8 f6366f1
+35: 4-38 f8b8b98
+36: 4-26 f8b8b98
+37: 2-10 f6366f1
+38: 4-22 f8b8b98
+39: 2-4 f6366f1 | 6-11 f6366f1
+40: 4-18 f8b8b98
+41: 2-4 f6366f1 | 6-14 f6366f1
+42: 4-19 f8b8b98
+44: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-37 f6366f1"
+`;
+
+exports[`screen: 'help balance' > pt-BR 40 plain 1`] = `
+"  bladecp balance
+ ──────────────────────────────────────
+  Mostra o que está disponível, o que
+  está reservado para máquinas ligadas,
+  o que foi gasto hoje, em 7 dias e no
+  mês, quanto tempo o saldo dura no
+  ritmo de agora e a recarga
+  automática. A recarga é feita só no
+  BladeCP Hub: o comando mostra o
+  endereço.
+
+  Uso ──────────────────────────────────
+  bladecp balance
+
+  Nem a API nem a CLI recarregam o
+  saldo. A recarga automática também é
+  configurada no Hub.
+
+  Exemplos ────────────────────────────
+  › bladecp balance
+    O saldo, as reservas e o gasto
+  › bladecp balance --json
+    O mesmo, em micros, para scripts e
+    agentes
+
+  Opções globais ──────────────────────
+  --json
+    Imprimir JSON para máquinas (sem
+    cores e sem perguntas)
+  --api-url <url>
+    Endereço da API (padrão
+    https://api.bladecp.com)
+  --lang <en|pt-BR|es>
+    Idioma das mensagens
+  --debug
+    Descrever cada requisição no stderr
+    (a chave nunca aparece)
+  --verbose
+    O mesmo que --debug
+  -h, --help
+    Mostrar a ajuda
+  -v, --version
+    Mostrar a versão
+
+  Veja também  bladecp balance entries"
+`;
+
+exports[`screen: 'help balance' > pt-BR 80 color 1`] = `
+"  bladecp balance
+ ━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────────────────────────────
+  Mostra o que está disponível, o que está reservado para máquinas ligadas, o
+  que foi gasto hoje, em 7 dias e no mês, quanto tempo o saldo dura no ritmo de
+  agora e a recarga automática. A recarga é feita só no BladeCP Hub: o comando
+  mostra o endereço.
+
+  Uso ────────────────────────────────────────
+  bladecp balance
+
+  Nem a API nem a CLI recarregam o saldo. A recarga automática também é
+  configurada no Hub.
+
+  Exemplos ───────────────────────────────────
+  › bladecp balance
+    O saldo, as reservas e o gasto
+  › bladecp balance --json
+    O mesmo, em micros, para scripts e agentes
+
+  Opções globais ─────────────────────────────
+  --json                 Imprimir JSON para máquinas (sem cores e sem
+                         perguntas)
+  --api-url <url>        Endereço da API (padrão https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Idioma das mensagens
+  --debug                Descrever cada requisição no stderr (a chave nunca
+                         aparece)
+  --verbose              O mesmo que --debug
+  -h, --help             Mostrar a ajuda
+  -v, --version          Mostrar a versão
+
+  Veja também  bladecp balance entries
+
+--- styles ---
+0: 2-8 B | 10-16 B
+1: 1-1 f6264f0 | 2-2 f6d6cf2 | 3-3 f7b73f4 | 4-4 f8a7bf6 | 5-5 f9883f8 | 6-6 fa78bfa | 7-7 fb7a1fb | 8-8 fc7b7fc | 9-9 fd8cdfd | 10-10 fe9e3fe | 11-11 fe0d8fd | 12-12 fcfc1fc | 13-13 fbfabfb | 14-14 faf96fa | 15-15 f9f87f9 | 16-16 f917ff7 | 17-17 f8277f5 | 18-18 f746ff3 | 19-19 f6668f1 | 20-20 f6061ef | 21-21 f5c5bed | 22-22 f5855eb | 23-23 f554fe8 | 24-24 f514ae6 | 25-25 f4d45e0 | 26-26 f4841cf | 27-27 f443dc0 | 28-28 f3f39b0 | 29-29 f3b36a2 | 30-30 f373394 | 31-31 f332f87 | 32-32 f302d7b | 33-33 f2d2b70 | 34-34 f2b2966 | 35-35 f28275d | 36-36 f262554 | 37-37 f24234c | 38-38 f232245 | 39-39 f21203e | 40-40 f201f38 | 41-41 f1f1e33 | 42-42 f1e1d2f | 43-43 f1d1d2b | 44-44 f1c1c29 | 45-78 f1c1c28
+2: 2-76 f8b8b98
+3: 2-78 f8b8b98
+4: 2-77 f8b8b98
+5: 2-19 f8b8b98
+7: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
+10: 2-70 f8b8b98
+11: 2-20 f8b8b98
+13: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+14: 2-2 fa78bfa
+15: 4-33 f8b8b98
+16: 2-2 fa78bfa
+17: 4-45 f8b8b98
+19: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+20: 2-7 f6366f1 | 25-68 f8b8b98
+21: 25-34 f8b8b98
+22: 2-10 f6366f1 | 12-16 f6366f1 | 25-72 f8b8b98
+23: 2-7 f6366f1 | 9-21 f6366f1 | 25-44 f8b8b98
+24: 2-8 f6366f1 | 25-74 f8b8b98
+25: 25-32 f8b8b98
+26: 2-10 f6366f1 | 25-43 f8b8b98
+27: 2-4 f6366f1 | 6-11 f6366f1 | 25-39 f8b8b98
+28: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+30: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-37 f6366f1"
+`;
+
+exports[`screen: 'help balance' > pt-BR 80 plain 1`] = `
+"  bladecp balance
+ ──────────────────────────────────────────────────────────────────────────────
+  Mostra o que está disponível, o que está reservado para máquinas ligadas, o
+  que foi gasto hoje, em 7 dias e no mês, quanto tempo o saldo dura no ritmo de
+  agora e a recarga automática. A recarga é feita só no BladeCP Hub: o comando
+  mostra o endereço.
+
+  Uso ────────────────────────────────────────
+  bladecp balance
+
+  Nem a API nem a CLI recarregam o saldo. A recarga automática também é
+  configurada no Hub.
+
+  Exemplos ───────────────────────────────────
+  › bladecp balance
+    O saldo, as reservas e o gasto
+  › bladecp balance --json
+    O mesmo, em micros, para scripts e agentes
+
+  Opções globais ─────────────────────────────
+  --json                 Imprimir JSON para máquinas (sem cores e sem
+                         perguntas)
+  --api-url <url>        Endereço da API (padrão https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Idioma das mensagens
+  --debug                Descrever cada requisição no stderr (a chave nunca
+                         aparece)
+  --verbose              O mesmo que --debug
+  -h, --help             Mostrar a ajuda
+  -v, --version          Mostrar a versão
+
+  Veja também  bladecp balance entries"
+`;
+
+exports[`screen: 'help balance' > pt-BR 120 color 1`] = `
+"  bladecp balance
+ ━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────────────────────────────
+  Mostra o que está disponível, o que está reservado para máquinas ligadas, o que foi gasto hoje,
+  em 7 dias e no mês, quanto tempo o saldo dura no ritmo de agora e a recarga automática. A recarga
+  é feita só no BladeCP Hub: o comando mostra o endereço.
+
+  Uso ────────────────────────────────────────
+  bladecp balance
+
+  Nem a API nem a CLI recarregam o saldo. A recarga automática também é configurada no Hub.
+
+  Exemplos ───────────────────────────────────
+  › bladecp balance
+    O saldo, as reservas e o gasto
+  › bladecp balance --json
+    O mesmo, em micros, para scripts e agentes
+
+  Opções globais ─────────────────────────────
+  --json                 Imprimir JSON para máquinas (sem cores e sem perguntas)
+  --api-url <url>        Endereço da API (padrão https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Idioma das mensagens
+  --debug                Descrever cada requisição no stderr (a chave nunca aparece)
+  --verbose              O mesmo que --debug
+  -h, --help             Mostrar a ajuda
+  -v, --version          Mostrar a versão
+
+  Veja também  bladecp balance entries
+
+--- styles ---
+0: 2-8 B | 10-16 B
+1: 1-1 f6264f0 | 2-2 f6d6cf2 | 3-3 f7b73f4 | 4-4 f8a7bf6 | 5-5 f9883f8 | 6-6 fa78bfa | 7-7 fb7a1fb | 8-8 fc7b7fc | 9-9 fd8cdfd | 10-10 fe9e3fe | 11-11 fe0d8fd | 12-12 fcfc1fc | 13-13 fbfabfb | 14-14 faf96fa | 15-15 f9f87f9 | 16-16 f917ff7 | 17-17 f8277f5 | 18-18 f746ff3 | 19-19 f6668f1 | 20-20 f6061ef | 21-21 f5c5bed | 22-22 f5855eb | 23-23 f554fe8 | 24-24 f514ae6 | 25-25 f4d45e0 | 26-26 f4841cf | 27-27 f443dc0 | 28-28 f3f39b0 | 29-29 f3b36a2 | 30-30 f373394 | 31-31 f332f87 | 32-32 f302d7b | 33-33 f2d2b70 | 34-34 f2b2966 | 35-35 f28275d | 36-36 f262554 | 37-37 f24234c | 38-38 f232245 | 39-39 f21203e | 40-40 f201f38 | 41-41 f1f1e33 | 42-42 f1e1d2f | 43-43 f1d1d2b | 44-44 f1c1c29 | 45-78 f1c1c28
+2: 2-96 f8b8b98
+3: 2-98 f8b8b98
+4: 2-56 f8b8b98
+6: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
+9: 2-90 f8b8b98
+11: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+12: 2-2 fa78bfa
+13: 4-33 f8b8b98
+14: 2-2 fa78bfa
+15: 4-45 f8b8b98
+17: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+18: 2-7 f6366f1 | 25-79 f8b8b98
+19: 2-10 f6366f1 | 12-16 f6366f1 | 25-72 f8b8b98
+20: 2-7 f6366f1 | 9-21 f6366f1 | 25-44 f8b8b98
+21: 2-8 f6366f1 | 25-83 f8b8b98
+22: 2-10 f6366f1 | 25-43 f8b8b98
+23: 2-4 f6366f1 | 6-11 f6366f1 | 25-39 f8b8b98
+24: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+26: 2-12 f8b8b98 | 15-21 f6366f1 | 23-29 f6366f1 | 31-37 f6366f1"
+`;
+
+exports[`screen: 'help balance' > pt-BR 120 plain 1`] = `
+"  bladecp balance
+ ──────────────────────────────────────────────────────────────────────────────
+  Mostra o que está disponível, o que está reservado para máquinas ligadas, o que foi gasto hoje,
+  em 7 dias e no mês, quanto tempo o saldo dura no ritmo de agora e a recarga automática. A recarga
+  é feita só no BladeCP Hub: o comando mostra o endereço.
+
+  Uso ────────────────────────────────────────
+  bladecp balance
+
+  Nem a API nem a CLI recarregam o saldo. A recarga automática também é configurada no Hub.
+
+  Exemplos ───────────────────────────────────
+  › bladecp balance
+    O saldo, as reservas e o gasto
+  › bladecp balance --json
+    O mesmo, em micros, para scripts e agentes
+
+  Opções globais ─────────────────────────────
+  --json                 Imprimir JSON para máquinas (sem cores e sem perguntas)
+  --api-url <url>        Endereço da API (padrão https://api.bladecp.com)
+  --lang <en|pt-BR|es>   Idioma das mensagens
+  --debug                Descrever cada requisição no stderr (a chave nunca aparece)
+  --verbose              O mesmo que --debug
+  -h, --help             Mostrar a ajuda
+  -v, --version          Mostrar a versão
+
+  Veja também  bladecp balance entries"
+`;

@@ -286,6 +286,8 @@ export interface SecretScreen {
  */
 export function showOnce(out: Output, screen: SecretScreen): void {
   const value = safeText(screen.value);
+  // Shown on purpose, once: the redaction of key-shaped text lets this one through.
+  out.reveal(value);
   if (!out.rich) {
     out.print(value);
     out.info(screen.note);

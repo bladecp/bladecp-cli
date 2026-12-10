@@ -31,7 +31,7 @@ export const SLOW = '01979c00-0000-7000-8000-000000000005';
 
 const CHANGELOG = `# Changelog
 
-## [0.5.0] - 2026-11-20
+## [0.6.0] - 2026-11-20
 
 ### Added
 
@@ -116,7 +116,7 @@ export function seed(api: MockApi): void {
 function network(api: MockApi): RunOptions['fetch'] {
   return async (input, init) => {
     if (input.startsWith('https://registry.npmjs.org/')) {
-      return new Response(JSON.stringify({ 'dist-tags': { latest: '0.5.0' } }), { status: 200 });
+      return new Response(JSON.stringify({ 'dist-tags': { latest: '0.6.0' } }), { status: 200 });
     }
     if (input.startsWith('https://raw.githubusercontent.com/')) {
       return new Response(CHANGELOG, { status: 200 });

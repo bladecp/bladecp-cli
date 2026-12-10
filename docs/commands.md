@@ -290,6 +290,143 @@ See how a WordPress task went.
 
 List the components of the BladeCP catalog.
 
+## GPU, AI models and balance
+
+GPU machines and the AI models API are paid from the balance of the account.
+Reading needs a key with `gpu:read`, `ai:read` or `wallet:read`; a key from
+`bladecp login` has them. Changing anything needs `gpu:write` or `ai:write`,
+which a key only gets when **actions that spend money** are turned on in the
+BladeCP Hub, under API keys. With that switch off, a change stops with
+`spend_actions_disabled` (exit code 4) and says where to turn it on; turning
+it off stops every key that had those scopes at once.
+
+Amounts are shown in the currency of the balance. In `--json` they are the
+API values in micros of that currency (1 cent = 10,000 micros). When the
+balance does not cover a change, the command stops with
+`insufficient_balance` (exit code 6), says how much is missing and shows the
+top-up page; with no balance yet, `wallet_required`. The CLI never tops up:
+that is done in the Hub.
+
+### `bladecp gpu catalog [--currency <code>]`
+
+List the GPU cards on offer: memory, machine, region, price per hour on and
+hibernated, what starting a machine reserves (the first hour and the disk)
+and the stock.
+
+| Option | Meaning |
+| --- | --- |
+| `--currency <code>` | Prices in `BRL`, `USD` or `EUR` before the first top-up |
+
+### `bladecp gpu list [--all]`
+
+List your GPU machines with the card, the state and the price per hour.
+`bladecp gpu` alone runs it. `--all` includes the deleted ones.
+
+### `bladecp gpu show <machine>`
+
+Show a machine: card, price, what is reserved, how long the balance lasts,
+the SSH command and the Jupyter tunnel, the spend of 7 days and of the month,
+and the latest sessions. `--json` returns
+`{ "instance": ..., "sessions": [...], "spend": ... }`.
+
+### `bladecp gpu create [--flavor <id|card>] [--name <name>] [--recipe none|jupyter] [--ssh-key <key>]... [--yes]`
+
+Create a machine. Before it runs, the CLI shows the price per hour and what
+is reserved from the balance, and asks. On a terminal it asks the card and
+the SSH key when they are not given (a single SSH key is used as is).
+Without a terminal `--yes` is required (`confirmation_required`, exit code
+2, with the whole command to run). `--json` returns
+`{ "instance": ..., "replayed": false }`.
+
+| Option | Meaning |
+| --- | --- |
+| `--flavor <id\|card>` | The card: its ID (or first characters) in `gpu catalog`, or its name (`A100`) |
+| `--name <name>` | Name of the machine; the suggestion of the API when left out |
+| `--recipe none\|jupyter` | What comes installed (`none` by default) |
+| `--ssh-key <key>` | SSH key that opens the machine, by name or ID; repeat for more, up to 5 |
+| `-y, --yes` | Create without asking |
+
+### `bladecp gpu hibernate <machine>` / `restore <machine>`
+
+Hibernate a machine (the card stops, the disk stays and only the disk is
+charged) or turn a hibernated one on again. A machine in another state stops
+with `invalid_state` (exit code 6).
+
+### `bladecp gpu reboot <machine> [--yes]`
+
+Reboot a machine. Asks first on a terminal.
+
+### `bladecp gpu delete <machine> [--yes]`
+
+Delete a machine and its disk. Asks first on a terminal; without a terminal
+`--yes` is required.
+
+### `bladecp gpu ssh-keys list` / `add <file> [--name <name>]` / `remove <key> [--yes]`
+
+List, add and remove the SSH keys new machines accept. `add` reads a public
+key (the `.pub` file, or the key itself in quotes); a private key is refused
+and never sent. The name comes from `--name`, then the comment of the key.
+
+### `bladecp ai models [--currency <code>]`
+
+List the AI models with the context and the price per million tokens of
+input and of output, and the address apps send requests to.
+
+### `bladecp ai keys list`
+
+List the model keys with the end of each key, the spend of the month, the
+cap, the status and the last use. `bladecp ai keys` alone runs it. The key
+text is never shown again after it is created.
+
+### `bladecp ai keys create --name <name> [--spend-cap <amount>] [--model <id>]... [--expires-in <days>]`
+
+Create a model key. Its text shows **once**: on a terminal in a box, without a
+terminal on stdout alone (`key=$(bladecp ai keys create --name ci)`), in
+`--json` as `plaintext`. The CLI never writes it to a file or a log. A key
+cannot be created twice with the same name: after a network failure the CLI
+lists the keys before trying again. When the key was created but its text was
+lost, it stops with `model_key_lost` (exit code 8) and says to revoke it;
+when it cannot tell, `model_key_unconfirmed` (exit code 8).
+
+| Option | Meaning |
+| --- | --- |
+| `--name <name>` | Name of the key, unique in the account |
+| `--spend-cap <amount>` | Most the key may spend in a month, in the currency of the balance |
+| `--model <id>` | A model the key may call; repeat for more (every model when left out) |
+| `--expires-in <days>` | Days until the key expires (1 to 3650) |
+
+### `bladecp ai keys update <key> [--name <name>] [--spend-cap <amount|none>] [--model <id>]... [--all-models] [--yes]`
+
+Change the name, the monthly cap or the models of a key. `none` removes the
+cap; `--all-models` lets the key call every model again.
+
+### `bladecp ai keys revoke <key> [--yes]`
+
+Revoke a key. Apps that use it stop working at once.
+
+### `bladecp ai usage [--days <n>]`
+
+Requests, tokens and spend today, in the month and in the last days (1 to 90,
+14 by default), by model and by key. Never the content of a request.
+
+### `bladecp ai limits` / `ai limits set [--daily <amount|none>] [--monthly <amount|none>] [--yes]`
+
+See the requests and tokens per minute, the daily and monthly spend in force,
+your budget and the ceiling of the account; set the daily and monthly budget.
+The one not given keeps its current value.
+
+### `bladecp balance`
+
+Show the balance: available, reserved, spent today, in 7 days and in the
+month, the pace of now and how long it lasts, the reservations, the automatic
+top-up (read only) and the top-up page in the Hub.
+
+### `bladecp balance entries [--filter topups|gpu|models] [--page <n>] [--limit <n>]`
+
+List the statement: every top-up, charge, refund and adjustment, newest
+first, with the balance after each one. `--json` returns
+`{ "entries": [...], "meta": { "page", "limit", "total", "totalPages" } }`.
+
 ## Partners
 
 For BladeCP partners: keys with the `partner:read` scope. A partner command run
@@ -481,6 +618,141 @@ Sign in to Vibe as the account owner, with a one-time link.
 | Option | Meaning |
 | --- | --- |
 | `--no-browser` | Print the one-time link instead of opening the browser |
+
+GPU and AI models sold by a partner (`bladecp partner usage`) need a partner
+key with the usage scopes (`usage:read`; `usage:write` for limits,
+`usage:lifecycle` to suspend, reactivate and hibernate, `usage:sso` to open the
+Panel). A usage account is created by the BladeCP WHMCS module when a customer
+buys GPU or AI models, and it ends when the WHMCS service is terminated: there
+is no CLI command to end one, so the service and the account stay in step. The
+partner never sees the address of a machine, an SSH command or any part of a
+model key. Amounts are in the currency of the account; `--json` keeps the API
+values in micros (1 cent = 10,000 micros).
+
+### `bladecp partner usage list [--status <status>] [--capability <gpu|ai>] [--page <n>] [--limit <n>]`
+
+List the usage accounts of your customers.
+
+| Option | Meaning |
+| --- | --- |
+| `--status <status>` | Only accounts in this status (active, suspended, terminating, terminated) |
+| `--capability <gpu|ai>` | Only accounts with GPU or with AI models |
+| `--page <n>` | Page to show (starts at 1) |
+| `--limit <n>` | Accounts per page (1 to 100) |
+
+### `bladecp partner usage show <account>`
+
+Show a usage account: products, credit, limits and spend.
+
+### `bladecp partner usage find <external-id>`
+
+Find the usage account of one of your services.
+
+### `bladecp partner usage limits <account> [--daily <amount|none>] [--monthly <amount|none>] [--max-machines <n|none>] [--card <id>]... [--all-cards] [--model <id>]... [--all-models] [--yes]`
+
+Change your limits for a usage account.
+
+| Option | Meaning |
+| --- | --- |
+| `--daily <amount|none>` | Spend limit per day, or none |
+| `--monthly <amount|none>` | Spend limit per month, or none |
+| `--max-machines <n|none>` | Machines on at the same time, or none |
+| `--card <id>` | A card (flavor ID) the customer may use; repeat or separate with commas |
+| `--all-cards` | Let the customer use every card of your catalog |
+| `--model <id>` | A model the customer may use; repeat or separate with commas |
+| `--all-models` | Let the customer use every model of your catalog |
+| `-y, --yes` | Do not ask for confirmation on a terminal |
+
+### `bladecp partner usage suspend <account> [--capability <gpu|ai>] [--reason <reason>] [--yes]`
+
+Suspend a usage account or one of its products.
+
+| Option | Meaning |
+| --- | --- |
+| `--capability <gpu|ai>` | Only GPU or only AI models (default: the whole account) |
+| `--reason <text>` | Why: non_payment, partner_request, abuse or other |
+| `-y, --yes` | Do not ask for confirmation on a terminal |
+
+### `bladecp partner usage reactivate <account> [--capability <gpu|ai>] [--yes]`
+
+Reactivate a suspended or ending usage account.
+
+| Option | Meaning |
+| --- | --- |
+| `--capability <gpu|ai>` | Only GPU or only AI models (default: the whole account) |
+| `-y, --yes` | Do not ask for confirmation on a terminal |
+
+### `bladecp partner usage open <account> [--capability <gpu|ai>] [--no-browser]`
+
+Open the customer's Panel with a one-time link.
+
+| Option | Meaning |
+| --- | --- |
+| `--capability <gpu|ai>` | Open the Panel of GPU or of AI models |
+| `--no-browser` | Do not open the browser; print the sign-in address instead |
+
+### `bladecp partner usage spend <account> [--from <YYYY-MM-DD>] [--to <YYYY-MM-DD>] [--by <hour|day>]`
+
+Show the spend of a usage account by hour or day.
+
+Without `--from` and `--to`: the last 30 days by day, or the last 24 hours by
+hour. By hour covers up to 7 days, by day up to 92.
+
+| Option | Meaning |
+| --- | --- |
+| `--from <YYYY-MM-DD>` | First day (YYYY-MM-DD) |
+| `--to <YYYY-MM-DD>` | Last day (YYYY-MM-DD) |
+| `--by <hour|day>` | Group by hour or by day |
+
+### `bladecp partner usage machines <account>`
+
+List the GPU machines of a usage account.
+
+### `bladecp partner usage hibernate-all <account> [--yes]`
+
+Hibernate every GPU machine of a usage account.
+
+| Option | Meaning |
+| --- | --- |
+| `-y, --yes` | Do not ask for confirmation on a terminal |
+
+### `bladecp partner usage keys <account>`
+
+List the model keys of a usage account.
+
+### `bladecp partner usage settlements [--status <pending|applied|partial>] [--account <id>] [--limit <n>]`
+
+List the closed hours to debit from the credit of your customers.
+
+| Option | Meaning |
+| --- | --- |
+| `--status <status>` | Only settlements in this status (default: pending) |
+| `--account <id>` | Only this usage account |
+| `--limit <n>` | How many settlements (1 to 500) |
+
+### `bladecp partner usage catalog [--currency <code>]`
+
+Show the cards and models you sell, with wholesale and sale prices.
+
+Without `--currency`, the prices come in the currency of your partner balance.
+
+| Option | Meaning |
+| --- | --- |
+| `--currency <code>` | Prices in this currency (BRL, USD or EUR) |
+
+### `bladecp partner usage balance`
+
+Show your partner balance.
+
+### `bladecp partner usage balance entries [--filter <topups|gpu|models>] [--page <n>] [--limit <n>]`
+
+Show the statement of your partner balance.
+
+| Option | Meaning |
+| --- | --- |
+| `--filter <topups|gpu|models>` | Only top-ups, only GPU machines or only AI models |
+| `--page <n>` | Page to show (starts at 1) |
+| `--limit <n>` | Entries per page (1 to 100) |
 
 ### `bladecp partner marketplace summary`
 

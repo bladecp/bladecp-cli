@@ -266,7 +266,13 @@ export class ApiClient {
 
       if (!response.ok) {
         const fields = errorFields(body);
-        throw new ApiError(response.status, fields.code, fields.message);
+        throw new ApiError(
+          response.status,
+          fields.code,
+          fields.message,
+          undefined,
+          isRecord(body) ? body : {},
+        );
       }
       // A success that is not JSON (a maintenance page, a cut answer).
       if (body === undefined) {

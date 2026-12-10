@@ -19,6 +19,28 @@ export const EVENT_TYPES = [
   'vibe.account.suspended',
   'vibe.account.reactivated',
   'vibe.account.terminated',
+  // GPU and AI models sold by partners (API packages/shared/src/webhooks/events.ts).
+  'usage.account.created',
+  'usage.account.updated',
+  'usage.account.suspended',
+  'usage.account.reactivated',
+  'usage.account.terminated',
+  'usage.ceiling.low',
+  'usage.ceiling.exhausted',
+  'usage.ceiling.restored',
+  'usage.ceiling.stale',
+  'usage.settlements.ready',
+  'usage.catalog.changed',
+  'partner.wallet.low',
+  'partner.wallet.depleted',
+  'partner.wallet.restored',
+  'gpu.instance.created',
+  'gpu.instance.state_changed',
+  'gpu.instance.hibernated',
+  'gpu.instance.deleted',
+  'ai.key.created',
+  'ai.key.revoked',
+  'ai.key.cap_reached',
 ];
 
 export interface MockEndpoint {

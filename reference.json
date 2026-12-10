@@ -2,7 +2,7 @@
   "format": 1,
   "name": "BladeCP CLI",
   "binary": "bladecp",
-  "version": "0.4.3",
+  "version": "0.5.0",
   "languages": [
     "en",
     "pt-BR",
@@ -599,6 +599,361 @@
       }
     },
     {
+      "id": "gpu.catalog",
+      "command": "gpu catalog",
+      "usage": "bladecp gpu catalog [--currency <code>]",
+      "arguments": [],
+      "options": [
+        "currency"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "List the GPU cards with live prices",
+        "pt-BR": "Listar as placas de GPU com preço ao vivo",
+        "es": "Listar las tarjetas de GPU con precio en vivo"
+      }
+    },
+    {
+      "id": "gpu.list",
+      "command": "gpu list",
+      "usage": "bladecp gpu list [--all]",
+      "arguments": [],
+      "options": [
+        "all"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "List your GPU machines",
+        "pt-BR": "Listar suas máquinas de GPU",
+        "es": "Listar tus máquinas de GPU"
+      }
+    },
+    {
+      "id": "gpu.show",
+      "command": "gpu show",
+      "usage": "bladecp gpu show <machine>",
+      "arguments": [
+        "<machine>"
+      ],
+      "options": [],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "See one GPU machine, its sessions, spend and SSH command",
+        "pt-BR": "Ver uma máquina de GPU, as sessões, o gasto e o comando SSH",
+        "es": "Ver una máquina de GPU, sus sesiones, el gasto y el comando SSH"
+      }
+    },
+    {
+      "id": "gpu.create",
+      "command": "gpu create",
+      "usage": "bladecp gpu create [--flavor <id>] [--name <name>] [--recipe <none|jupyter>] [--ssh-key <id|name>] [--yes]",
+      "arguments": [],
+      "options": [
+        "flavor",
+        "name",
+        "recipe",
+        "ssh-key",
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Create a GPU machine (spends from the balance)",
+        "pt-BR": "Criar uma máquina de GPU (gasta do saldo)",
+        "es": "Crear una máquina de GPU (gasta del saldo)"
+      }
+    },
+    {
+      "id": "gpu.hibernate",
+      "command": "gpu hibernate",
+      "usage": "bladecp gpu hibernate <machine>",
+      "arguments": [
+        "<machine>"
+      ],
+      "options": [],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Hibernate a GPU machine (the card stops, the disk stays)",
+        "pt-BR": "Hibernar uma máquina de GPU (a placa para, o disco fica)",
+        "es": "Hibernar una máquina de GPU (la tarjeta para, el disco queda)"
+      }
+    },
+    {
+      "id": "gpu.restore",
+      "command": "gpu restore",
+      "usage": "bladecp gpu restore <machine>",
+      "arguments": [
+        "<machine>"
+      ],
+      "options": [],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Turn a hibernated GPU machine on again",
+        "pt-BR": "Ligar de novo uma máquina de GPU hibernada",
+        "es": "Encender de nuevo una máquina de GPU hibernada"
+      }
+    },
+    {
+      "id": "gpu.reboot",
+      "command": "gpu reboot",
+      "usage": "bladecp gpu reboot <machine> [--yes]",
+      "arguments": [
+        "<machine>"
+      ],
+      "options": [
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Reboot a GPU machine",
+        "pt-BR": "Reiniciar uma máquina de GPU",
+        "es": "Reiniciar una máquina de GPU"
+      }
+    },
+    {
+      "id": "gpu.delete",
+      "command": "gpu delete",
+      "usage": "bladecp gpu delete <machine> [--yes]",
+      "arguments": [
+        "<machine>"
+      ],
+      "options": [
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Delete a GPU machine and its disk",
+        "pt-BR": "Apagar uma máquina de GPU e o disco dela",
+        "es": "Borrar una máquina de GPU y su disco"
+      }
+    },
+    {
+      "id": "gpu.ssh-keys.list",
+      "command": "gpu ssh-keys list",
+      "usage": "bladecp gpu ssh-keys list",
+      "arguments": [],
+      "options": [],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "List the SSH keys of the GPU machines",
+        "pt-BR": "Listar as chaves SSH das máquinas de GPU",
+        "es": "Listar las claves SSH de las máquinas de GPU"
+      }
+    },
+    {
+      "id": "gpu.ssh-keys.add",
+      "command": "gpu ssh-keys add",
+      "usage": "bladecp gpu ssh-keys add <file> [--name <name>]",
+      "arguments": [
+        "<file>"
+      ],
+      "options": [
+        "name"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Add a public SSH key",
+        "pt-BR": "Adicionar uma chave SSH pública",
+        "es": "Agregar una clave SSH pública"
+      }
+    },
+    {
+      "id": "gpu.ssh-keys.remove",
+      "command": "gpu ssh-keys remove",
+      "usage": "bladecp gpu ssh-keys remove <key> [--yes]",
+      "arguments": [
+        "<key>"
+      ],
+      "options": [
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Remove an SSH key",
+        "pt-BR": "Remover uma chave SSH",
+        "es": "Quitar una clave SSH"
+      }
+    },
+    {
+      "id": "ai.models",
+      "command": "ai models",
+      "usage": "bladecp ai models [--currency <code>]",
+      "arguments": [],
+      "options": [
+        "currency"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "List the AI models with live prices",
+        "pt-BR": "Listar os modelos de IA com preço ao vivo",
+        "es": "Listar los modelos de IA con precio en vivo"
+      }
+    },
+    {
+      "id": "ai.keys.list",
+      "command": "ai keys list",
+      "usage": "bladecp ai keys list",
+      "arguments": [],
+      "options": [],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "List your model keys",
+        "pt-BR": "Listar suas chaves de modelo",
+        "es": "Listar tus claves de modelo"
+      }
+    },
+    {
+      "id": "ai.keys.create",
+      "command": "ai keys create",
+      "usage": "bladecp ai keys create --name <name> [--spend-cap <amount>] [--model <id>] [--expires-in <days>]",
+      "arguments": [],
+      "options": [
+        "name",
+        "spend-cap",
+        "model",
+        "expires-in"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Create a model key (its text shows once)",
+        "pt-BR": "Criar uma chave de modelo (o texto aparece uma vez)",
+        "es": "Crear una clave de modelo (el texto se muestra una vez)"
+      }
+    },
+    {
+      "id": "ai.keys.update",
+      "command": "ai keys update",
+      "usage": "bladecp ai keys update <key> [--name <name>] [--spend-cap <amount|none>] [--model <id> | --all-models] [--yes]",
+      "arguments": [
+        "<key>"
+      ],
+      "options": [
+        "name",
+        "spend-cap",
+        "model",
+        "all-models",
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Change the name, the spend cap or the models of a model key",
+        "pt-BR": "Mudar o nome, o teto de gasto ou os modelos de uma chave de modelo",
+        "es": "Cambiar el nombre, el tope de gasto o los modelos de una clave de modelo"
+      }
+    },
+    {
+      "id": "ai.keys.revoke",
+      "command": "ai keys revoke",
+      "usage": "bladecp ai keys revoke <key> [--yes]",
+      "arguments": [
+        "<key>"
+      ],
+      "options": [
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Revoke a model key",
+        "pt-BR": "Revogar uma chave de modelo",
+        "es": "Revocar una clave de modelo"
+      }
+    },
+    {
+      "id": "ai.usage",
+      "command": "ai usage",
+      "usage": "bladecp ai usage [--days <n>]",
+      "arguments": [],
+      "options": [
+        "days"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "See the usage of the AI models",
+        "pt-BR": "Ver o uso dos modelos de IA",
+        "es": "Ver el uso de los modelos de IA"
+      }
+    },
+    {
+      "id": "ai.limits",
+      "command": "ai limits",
+      "usage": "bladecp ai limits",
+      "arguments": [],
+      "options": [],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "See the limits and the budget of the AI models",
+        "pt-BR": "Ver os limites e o orçamento dos modelos de IA",
+        "es": "Ver los límites y el presupuesto de los modelos de IA"
+      }
+    },
+    {
+      "id": "ai.limits.set",
+      "command": "ai limits set",
+      "usage": "bladecp ai limits set [--daily <amount|none>] [--monthly <amount|none>] [--yes]",
+      "arguments": [],
+      "options": [
+        "daily",
+        "monthly",
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "Set the daily and monthly budget of the AI models",
+        "pt-BR": "Definir o orçamento diário e mensal dos modelos de IA",
+        "es": "Definir el presupuesto diario y mensual de los modelos de IA"
+      }
+    },
+    {
+      "id": "balance",
+      "command": "balance",
+      "usage": "bladecp balance",
+      "arguments": [],
+      "options": [],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "See the balance that pays for GPU and AI models",
+        "pt-BR": "Ver o saldo que paga GPU e modelos de IA",
+        "es": "Ver el saldo que paga GPU y modelos de IA"
+      }
+    },
+    {
+      "id": "balance.entries",
+      "command": "balance entries",
+      "usage": "bladecp balance entries [--filter <topups|gpu|models>] [--page <n>] [--limit <n>]",
+      "arguments": [],
+      "options": [
+        "filter",
+        "page",
+        "limit"
+      ],
+      "signInRequired": true,
+      "partner": false,
+      "summary": {
+        "en": "List the statement of the balance",
+        "pt-BR": "Listar o extrato do saldo",
+        "es": "Listar el extracto del saldo"
+      }
+    },
+    {
       "id": "partner.plans",
       "command": "partner plans",
       "usage": "bladecp partner plans [--currency <code>]",
@@ -833,6 +1188,276 @@
         "en": "Open the customer's panel with a one-time link",
         "pt-BR": "Abrir o painel do cliente com um link de uso único",
         "es": "Abrir el panel del cliente con un enlace de un solo uso"
+      }
+    },
+    {
+      "id": "partner.usage.list",
+      "command": "partner usage list",
+      "usage": "bladecp partner usage list [--status <status>] [--capability <gpu|ai>] [--page <n>] [--limit <n>]",
+      "arguments": [],
+      "options": [
+        "status",
+        "capability",
+        "page",
+        "limit"
+      ],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "List the usage accounts of your customers",
+        "pt-BR": "Listar as contas de uso dos seus clientes",
+        "es": "Listar las cuentas de uso de tus clientes"
+      }
+    },
+    {
+      "id": "partner.usage.show",
+      "command": "partner usage show",
+      "usage": "bladecp partner usage show <account>",
+      "arguments": [
+        "<account>"
+      ],
+      "options": [],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Show a usage account: products, credit, limits and spend",
+        "pt-BR": "Mostrar uma conta de uso: produtos, crédito, limites e consumo",
+        "es": "Mostrar una cuenta de uso: productos, crédito, límites y consumo"
+      }
+    },
+    {
+      "id": "partner.usage.find",
+      "command": "partner usage find",
+      "usage": "bladecp partner usage find <external-id>",
+      "arguments": [
+        "<external-id>"
+      ],
+      "options": [],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Find the usage account of one of your services",
+        "pt-BR": "Achar a conta de uso de um serviço seu",
+        "es": "Buscar la cuenta de uso de uno de tus servicios"
+      }
+    },
+    {
+      "id": "partner.usage.limits",
+      "command": "partner usage limits",
+      "usage": "bladecp partner usage limits <account> [--daily <amount|none>] [--monthly <amount|none>] [--max-machines <n|none>] [--card <id>]... [--all-cards] [--model <id>]... [--all-models] [--yes]",
+      "arguments": [
+        "<account>"
+      ],
+      "options": [
+        "daily",
+        "monthly",
+        "max-machines",
+        "card",
+        "all-cards",
+        "model",
+        "all-models",
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Change your limits for a usage account",
+        "pt-BR": "Alterar os seus limites de uma conta de uso",
+        "es": "Cambiar tus límites de una cuenta de uso"
+      }
+    },
+    {
+      "id": "partner.usage.suspend",
+      "command": "partner usage suspend",
+      "usage": "bladecp partner usage suspend <account> [--capability <gpu|ai>] [--reason <reason>] [--yes]",
+      "arguments": [
+        "<account>"
+      ],
+      "options": [
+        "capability",
+        "reason",
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Suspend a usage account or one of its products",
+        "pt-BR": "Suspender uma conta de uso ou um dos produtos dela",
+        "es": "Suspender una cuenta de uso o uno de sus productos"
+      }
+    },
+    {
+      "id": "partner.usage.reactivate",
+      "command": "partner usage reactivate",
+      "usage": "bladecp partner usage reactivate <account> [--capability <gpu|ai>] [--yes]",
+      "arguments": [
+        "<account>"
+      ],
+      "options": [
+        "capability",
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Reactivate a suspended or ending usage account",
+        "pt-BR": "Reativar uma conta de uso suspensa ou em encerramento",
+        "es": "Reactivar una cuenta de uso suspendida o en cierre"
+      }
+    },
+    {
+      "id": "partner.usage.open",
+      "command": "partner usage open",
+      "usage": "bladecp partner usage open <account> [--capability <gpu|ai>] [--no-browser]",
+      "arguments": [
+        "<account>"
+      ],
+      "options": [
+        "capability",
+        "no-browser"
+      ],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Open the customer's Panel with a one-time link",
+        "pt-BR": "Abrir o Panel do cliente com um link de uso único",
+        "es": "Abrir el Panel del cliente con un enlace de un solo uso"
+      }
+    },
+    {
+      "id": "partner.usage.spend",
+      "command": "partner usage spend",
+      "usage": "bladecp partner usage spend <account> [--from <YYYY-MM-DD>] [--to <YYYY-MM-DD>] [--by <hour|day>]",
+      "arguments": [
+        "<account>"
+      ],
+      "options": [
+        "from",
+        "to",
+        "by"
+      ],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Show the spend of a usage account by hour or day",
+        "pt-BR": "Mostrar o consumo de uma conta de uso por hora ou por dia",
+        "es": "Mostrar el consumo de una cuenta de uso por hora o por día"
+      }
+    },
+    {
+      "id": "partner.usage.machines",
+      "command": "partner usage machines",
+      "usage": "bladecp partner usage machines <account>",
+      "arguments": [
+        "<account>"
+      ],
+      "options": [],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "List the GPU machines of a usage account",
+        "pt-BR": "Listar as máquinas de GPU de uma conta de uso",
+        "es": "Listar las máquinas de GPU de una cuenta de uso"
+      }
+    },
+    {
+      "id": "partner.usage.hibernate-all",
+      "command": "partner usage hibernate-all",
+      "usage": "bladecp partner usage hibernate-all <account> [--yes]",
+      "arguments": [
+        "<account>"
+      ],
+      "options": [
+        "yes"
+      ],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Hibernate every GPU machine of a usage account",
+        "pt-BR": "Hibernar todas as máquinas de GPU de uma conta de uso",
+        "es": "Hibernar todas las máquinas de GPU de una cuenta de uso"
+      }
+    },
+    {
+      "id": "partner.usage.keys",
+      "command": "partner usage keys",
+      "usage": "bladecp partner usage keys <account>",
+      "arguments": [
+        "<account>"
+      ],
+      "options": [],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "List the model keys of a usage account",
+        "pt-BR": "Listar as chaves de modelo de uma conta de uso",
+        "es": "Listar las claves de modelo de una cuenta de uso"
+      }
+    },
+    {
+      "id": "partner.usage.settlements",
+      "command": "partner usage settlements",
+      "usage": "bladecp partner usage settlements [--status <pending|applied|partial>] [--account <id>] [--limit <n>]",
+      "arguments": [],
+      "options": [
+        "status",
+        "account",
+        "limit"
+      ],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "List the closed hours to debit from the credit of your customers",
+        "pt-BR": "Listar as horas fechadas a descontar do crédito dos seus clientes",
+        "es": "Listar las horas cerradas a descontar del crédito de tus clientes"
+      }
+    },
+    {
+      "id": "partner.usage.catalog",
+      "command": "partner usage catalog",
+      "usage": "bladecp partner usage catalog [--currency <code>]",
+      "arguments": [],
+      "options": [
+        "currency"
+      ],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Show the cards and models you sell, with wholesale and sale prices",
+        "pt-BR": "Mostrar as placas e os modelos que você vende, com atacado e preço de venda",
+        "es": "Mostrar las tarjetas y los modelos que vendes, con mayoreo y precio de venta"
+      }
+    },
+    {
+      "id": "partner.usage.balance",
+      "command": "partner usage balance",
+      "usage": "bladecp partner usage balance",
+      "arguments": [],
+      "options": [],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Show your partner balance",
+        "pt-BR": "Mostrar o seu saldo de partner",
+        "es": "Mostrar tu saldo de partner"
+      }
+    },
+    {
+      "id": "partner.usage.balance.entries",
+      "command": "partner usage balance entries",
+      "usage": "bladecp partner usage balance entries [--filter <topups|gpu|models>] [--page <n>] [--limit <n>]",
+      "arguments": [],
+      "options": [
+        "filter",
+        "page",
+        "limit"
+      ],
+      "signInRequired": true,
+      "partner": true,
+      "summary": {
+        "en": "Show the statement of your partner balance",
+        "pt-BR": "Mostrar o extrato do seu saldo de partner",
+        "es": "Mostrar el extracto de tu saldo de partner"
       }
     },
     {
@@ -1582,6 +2207,7 @@
       "global": false,
       "commands": [
         "login",
+        "partner.usage.open",
         "partner.vibe.open"
       ],
       "description": {
@@ -1670,6 +2296,13 @@
         "wordpress.update.core",
         "wordpress.update.plugin",
         "wordpress.update.theme",
+        "gpu.create",
+        "gpu.reboot",
+        "gpu.delete",
+        "gpu.ssh-keys.remove",
+        "ai.keys.update",
+        "ai.keys.revoke",
+        "ai.limits.set",
         "partner.servers.create",
         "partner.servers.plan",
         "partner.servers.options",
@@ -1677,6 +2310,10 @@
         "partner.servers.unsuspend",
         "partner.servers.cancel",
         "partner.servers.delete",
+        "partner.usage.limits",
+        "partner.usage.suspend",
+        "partner.usage.reactivate",
+        "partner.usage.hibernate-all",
         "partner.vibe.create",
         "partner.vibe.plan",
         "partner.vibe.suspend",
@@ -1745,6 +2382,7 @@
       "commands": [
         "migrations.cancel",
         "partner.servers.cancel",
+        "partner.usage.suspend",
         "partner.migrations.cancel"
       ],
       "description": {
@@ -1764,8 +2402,11 @@
       "commands": [
         "destinations.list",
         "analyze",
+        "gpu.catalog",
+        "ai.models",
         "partner.plans",
-        "partner.options"
+        "partner.options",
+        "partner.usage.catalog"
       ],
       "description": {
         "en": "Show plans and prices in one currency (for example USD or BRL)",
@@ -1783,6 +2424,7 @@
       "global": false,
       "commands": [
         "servers.list",
+        "gpu.list",
         "partner.migrations.list",
         "partner.migrations.billing-queue"
       ],
@@ -1836,6 +2478,8 @@
       "global": false,
       "commands": [
         "partner.servers.list",
+        "partner.usage.list",
+        "partner.usage.settlements",
         "partner.marketplace.orders",
         "partner.marketplace.commissions",
         "partner.webhooks.deliveries"
@@ -1855,7 +2499,11 @@
       "type": "string",
       "global": false,
       "commands": [
+        "balance.entries",
         "partner.servers.list",
+        "partner.usage.list",
+        "partner.usage.settlements",
+        "partner.usage.balance.entries",
         "partner.marketplace.orders",
         "partner.marketplace.commissions",
         "partner.webhooks.deliveries",
@@ -1877,7 +2525,10 @@
       "type": "string",
       "global": false,
       "commands": [
+        "balance.entries",
         "partner.servers.list",
+        "partner.usage.list",
+        "partner.usage.balance.entries",
         "partner.marketplace.orders",
         "partner.marketplace.commissions",
         "partner.webhooks.deliveries"
@@ -1923,6 +2574,10 @@
       "type": "string",
       "global": false,
       "commands": [
+        "gpu.create",
+        "gpu.ssh-keys.add",
+        "ai.keys.create",
+        "ai.keys.update",
         "partner.servers.create",
         "partner.vibe.create",
         "partner.webhooks.create",
@@ -2099,6 +2754,200 @@
       }
     },
     {
+      "name": "flavor",
+      "flag": "--flavor",
+      "short": null,
+      "syntax": "--flavor <id>",
+      "value": "<id>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "gpu.create"
+      ],
+      "description": {
+        "en": "The card: its ID from \"bladecp gpu catalog\", or its name (A100)",
+        "pt-BR": "A placa: o ID em \"bladecp gpu catalog\", ou o nome (A100)",
+        "es": "La tarjeta: su ID en \"bladecp gpu catalog\", o su nombre (A100)"
+      }
+    },
+    {
+      "name": "recipe",
+      "flag": "--recipe",
+      "short": null,
+      "syntax": "--recipe <none|jupyter>",
+      "value": "<none|jupyter>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "gpu.create"
+      ],
+      "description": {
+        "en": "What comes installed: none, or jupyter (JupyterLab)",
+        "pt-BR": "O que vem instalado: none, ou jupyter (JupyterLab)",
+        "es": "Lo que viene instalado: none, o jupyter (JupyterLab)"
+      }
+    },
+    {
+      "name": "ssh-key",
+      "flag": "--ssh-key",
+      "short": null,
+      "syntax": "--ssh-key <id|name>",
+      "value": "<id|name>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "gpu.create"
+      ],
+      "description": {
+        "en": "SSH key that opens the machine (name or ID; repeat for more, up to 5)",
+        "pt-BR": "Chave SSH que abre a máquina (nome ou ID; repita para mais, até 5)",
+        "es": "Clave SSH que abre la máquina (nombre o ID; repite para más, hasta 5)"
+      }
+    },
+    {
+      "name": "days",
+      "flag": "--days",
+      "short": null,
+      "syntax": "--days <n>",
+      "value": "<n>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "ai.usage"
+      ],
+      "description": {
+        "en": "Days of usage to sum (1 to 90, 14 by default)",
+        "pt-BR": "Dias de uso somados (1 a 90, 14 por padrão)",
+        "es": "Días de uso a sumar (1 a 90, 14 por defecto)"
+      }
+    },
+    {
+      "name": "spend-cap",
+      "flag": "--spend-cap",
+      "short": null,
+      "syntax": "--spend-cap <amount|none>",
+      "value": "<amount|none>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "ai.keys.create",
+        "ai.keys.update"
+      ],
+      "description": {
+        "en": "Most the key may spend in a month, in the currency of the balance (\"none\" removes it)",
+        "pt-BR": "O máximo que a chave pode gastar no mês, na moeda do saldo (\"none\" tira o teto)",
+        "es": "Lo máximo que la clave puede gastar en un mes, en la moneda del saldo (\"none\" lo quita)"
+      }
+    },
+    {
+      "name": "model",
+      "flag": "--model",
+      "short": null,
+      "syntax": "--model <id>",
+      "value": "<id>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "ai.keys.create",
+        "ai.keys.update",
+        "partner.usage.limits"
+      ],
+      "description": {
+        "en": "A model the key may call (repeat for more; all models when left out)",
+        "pt-BR": "Um modelo que a chave pode chamar (repita para mais; sem ele, todos)",
+        "es": "Un modelo que la clave puede llamar (repite para más; sin él, todos)"
+      }
+    },
+    {
+      "name": "all-models",
+      "flag": "--all-models",
+      "short": null,
+      "syntax": "--all-models",
+      "value": null,
+      "type": "boolean",
+      "global": false,
+      "commands": [
+        "ai.keys.update",
+        "partner.usage.limits"
+      ],
+      "description": {
+        "en": "Let the key call every model again",
+        "pt-BR": "Deixar a chave chamar todos os modelos de novo",
+        "es": "Dejar que la clave llame a todos los modelos de nuevo"
+      }
+    },
+    {
+      "name": "expires-in",
+      "flag": "--expires-in",
+      "short": null,
+      "syntax": "--expires-in <days>",
+      "value": "<days>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "ai.keys.create"
+      ],
+      "description": {
+        "en": "Days until the key expires (1 to 3650; it does not expire when left out)",
+        "pt-BR": "Dias até a chave vencer (1 a 3650; sem ele, não vence)",
+        "es": "Días hasta que la clave venza (1 a 3650; sin él, no vence)"
+      }
+    },
+    {
+      "name": "daily",
+      "flag": "--daily",
+      "short": null,
+      "syntax": "--daily <amount|none>",
+      "value": "<amount|none>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "ai.limits.set",
+        "partner.usage.limits"
+      ],
+      "description": {
+        "en": "Daily budget in the currency of the balance, or \"none\"",
+        "pt-BR": "Orçamento diário na moeda do saldo, ou \"none\"",
+        "es": "Presupuesto diario en la moneda del saldo, o \"none\""
+      }
+    },
+    {
+      "name": "monthly",
+      "flag": "--monthly",
+      "short": null,
+      "syntax": "--monthly <amount|none>",
+      "value": "<amount|none>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "ai.limits.set",
+        "partner.usage.limits"
+      ],
+      "description": {
+        "en": "Monthly budget in the currency of the balance, or \"none\"",
+        "pt-BR": "Orçamento mensal na moeda do saldo, ou \"none\"",
+        "es": "Presupuesto mensual en la moneda del saldo, o \"none\""
+      }
+    },
+    {
+      "name": "filter",
+      "flag": "--filter",
+      "short": null,
+      "syntax": "--filter <topups|gpu|models>",
+      "value": "<topups|gpu|models>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "balance.entries",
+        "partner.usage.balance.entries"
+      ],
+      "description": {
+        "en": "Only top-ups, only GPU machines or only AI models",
+        "pt-BR": "Só recargas, só máquinas de GPU ou só modelos de IA",
+        "es": "Solo recargas, solo máquinas de GPU o solo modelos de IA"
+      }
+    },
+    {
       "name": "component",
       "flag": "--component",
       "short": null,
@@ -2164,6 +3013,145 @@
         "en": "Why it is cancelled: too-expensive, no-longer-needed, technical-issues, found-better, temporary or other",
         "pt-BR": "Por que é cancelado: too-expensive, no-longer-needed, technical-issues, found-better, temporary ou other",
         "es": "Por qué se cancela: too-expensive, no-longer-needed, technical-issues, found-better, temporary u other"
+      }
+    },
+    {
+      "name": "capability",
+      "flag": "--capability",
+      "short": null,
+      "syntax": "--capability <gpu|ai>",
+      "value": "<gpu|ai>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "partner.usage.list",
+        "partner.usage.suspend",
+        "partner.usage.reactivate",
+        "partner.usage.open"
+      ],
+      "description": {
+        "en": "Only GPU or only AI models (default: the whole account)",
+        "pt-BR": "Só GPU ou só modelos de IA (padrão: a conta inteira)",
+        "es": "Solo GPU o solo modelos de IA (por defecto: la cuenta entera)"
+      }
+    },
+    {
+      "name": "card",
+      "flag": "--card",
+      "short": null,
+      "syntax": "--card <id>",
+      "value": "<id>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "partner.usage.limits"
+      ],
+      "description": {
+        "en": "A card (flavor ID) the customer may use; repeat or separate with commas",
+        "pt-BR": "Uma placa (ID do flavor) que o cliente pode usar; repita ou separe por vírgula",
+        "es": "Una tarjeta (ID del flavor) que el cliente puede usar; repite o separa con comas"
+      }
+    },
+    {
+      "name": "all-cards",
+      "flag": "--all-cards",
+      "short": null,
+      "syntax": "--all-cards",
+      "value": null,
+      "type": "boolean",
+      "global": false,
+      "commands": [
+        "partner.usage.limits"
+      ],
+      "description": {
+        "en": "Let the customer use every card of your catalog",
+        "pt-BR": "Deixar o cliente usar todas as placas do seu catálogo",
+        "es": "Dejar que el cliente use todas las tarjetas de tu catálogo"
+      }
+    },
+    {
+      "name": "max-machines",
+      "flag": "--max-machines",
+      "short": null,
+      "syntax": "--max-machines <n|none>",
+      "value": "<n|none>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "partner.usage.limits"
+      ],
+      "description": {
+        "en": "Machines on at the same time, or none",
+        "pt-BR": "Máquinas ligadas ao mesmo tempo, ou none",
+        "es": "Máquinas encendidas a la vez, o none"
+      }
+    },
+    {
+      "name": "from",
+      "flag": "--from",
+      "short": null,
+      "syntax": "--from <YYYY-MM-DD>",
+      "value": "<YYYY-MM-DD>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "partner.usage.spend"
+      ],
+      "description": {
+        "en": "First day (YYYY-MM-DD)",
+        "pt-BR": "Primeiro dia (AAAA-MM-DD)",
+        "es": "Primer día (AAAA-MM-DD)"
+      }
+    },
+    {
+      "name": "to",
+      "flag": "--to",
+      "short": null,
+      "syntax": "--to <YYYY-MM-DD>",
+      "value": "<YYYY-MM-DD>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "partner.usage.spend"
+      ],
+      "description": {
+        "en": "Last day (YYYY-MM-DD)",
+        "pt-BR": "Último dia (AAAA-MM-DD)",
+        "es": "Último día (AAAA-MM-DD)"
+      }
+    },
+    {
+      "name": "by",
+      "flag": "--by",
+      "short": null,
+      "syntax": "--by <hour|day>",
+      "value": "<hour|day>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "partner.usage.spend"
+      ],
+      "description": {
+        "en": "Group by hour or by day",
+        "pt-BR": "Agrupar por hora ou por dia",
+        "es": "Agrupar por hora o por día"
+      }
+    },
+    {
+      "name": "account",
+      "flag": "--account",
+      "short": null,
+      "syntax": "--account <id>",
+      "value": "<id>",
+      "type": "string",
+      "global": false,
+      "commands": [
+        "partner.usage.settlements"
+      ],
+      "description": {
+        "en": "Only this usage account",
+        "pt-BR": "Só esta conta de uso",
+        "es": "Solo esta cuenta de uso"
       }
     },
     {
@@ -2343,8 +3331,28 @@
     },
     {
       "kind": "group-default",
+      "alias": "bladecp gpu",
+      "target": "bladecp gpu list"
+    },
+    {
+      "kind": "group-default",
+      "alias": "bladecp gpu ssh-keys",
+      "target": "bladecp gpu ssh-keys list"
+    },
+    {
+      "kind": "group-default",
+      "alias": "bladecp ai keys",
+      "target": "bladecp ai keys list"
+    },
+    {
+      "kind": "group-default",
       "alias": "bladecp partner servers",
       "target": "bladecp partner servers list"
+    },
+    {
+      "kind": "group-default",
+      "alias": "bladecp partner usage",
+      "target": "bladecp partner usage list"
     },
     {
       "kind": "group-default",
@@ -2983,6 +3991,138 @@
       }
     },
     {
+      "code": "spend_actions_disabled",
+      "origin": "api",
+      "exitCodes": [
+        4
+      ],
+      "message": {
+        "en": "Actions that spend money are turned off for this account.",
+        "pt-BR": "As ações que gastam dinheiro estão desligadas nesta conta.",
+        "es": "Las acciones que gastan dinero están desactivadas en esta cuenta."
+      },
+      "hint": {
+        "en": "Turn them on in the BladeCP Hub, under API keys: {url}",
+        "pt-BR": "Ligue no BladeCP Hub, em Chaves de API: {url}",
+        "es": "Actívalas en el BladeCP Hub, en Claves de API: {url}"
+      }
+    },
+    {
+      "code": "usage_access_blocked",
+      "origin": "api",
+      "exitCodes": [
+        4
+      ],
+      "message": {
+        "en": "GPU and AI models are not available to this account.",
+        "pt-BR": "GPU e modelos de IA não estão disponíveis para esta conta.",
+        "es": "GPU y modelos de IA no están disponibles para esta cuenta."
+      },
+      "hint": {
+        "en": "Talk to BladeCP support in the Hub.",
+        "pt-BR": "Fale com o suporte da BladeCP pelo Hub.",
+        "es": "Habla con el soporte de BladeCP en el Hub."
+      }
+    },
+    {
+      "code": "usage_not_enrolled",
+      "origin": "api",
+      "exitCodes": [
+        4
+      ],
+      "message": {
+        "en": "This partner does not sell GPU and AI models yet. Talk to BladeCP to join.",
+        "pt-BR": "Este partner ainda não vende GPU e modelos de IA. Fale com a BladeCP para aderir.",
+        "es": "Este partner aún no vende GPU y modelos de IA. Habla con BladeCP para adherirte."
+      },
+      "hint": {
+        "en": "Talk to BladeCP support in the Hub.",
+        "pt-BR": "Fale com o suporte da BladeCP pelo Hub.",
+        "es": "Habla con el soporte de BladeCP en el Hub."
+      }
+    },
+    {
+      "code": "usage_enrollment_inactive",
+      "origin": "api",
+      "exitCodes": [
+        4
+      ],
+      "message": {
+        "en": "Selling GPU and AI models is paused for this partner.",
+        "pt-BR": "A venda de GPU e modelos de IA está pausada para este partner.",
+        "es": "La venta de GPU y modelos de IA está en pausa para este partner."
+      },
+      "hint": {
+        "en": "Talk to BladeCP support in the Hub.",
+        "pt-BR": "Fale com o suporte da BladeCP pelo Hub.",
+        "es": "Habla con el soporte de BladeCP en el Hub."
+      }
+    },
+    {
+      "code": "oauth_not_allowed",
+      "origin": "api",
+      "exitCodes": [
+        4
+      ],
+      "message": {
+        "en": "This sign-in only reads. It cannot make this change.",
+        "pt-BR": "Este acesso só lê. Ele não pode fazer esta mudança.",
+        "es": "Este acceso solo lee. No puede hacer este cambio."
+      },
+      "hint": null
+    },
+    {
+      "code": "approval_required",
+      "origin": "api",
+      "exitCodes": [
+        4
+      ],
+      "message": {
+        "en": "Machines with more than one card need approval first.",
+        "pt-BR": "Máquinas com mais de uma placa precisam de aprovação antes.",
+        "es": "Las máquinas con más de una tarjeta necesitan aprobación antes."
+      },
+      "hint": {
+        "en": "Ask for it in the BladeCP Hub, on the GPU page.",
+        "pt-BR": "Peça no BladeCP Hub, na página de GPU.",
+        "es": "Pídelo en el BladeCP Hub, en la página de GPU."
+      }
+    },
+    {
+      "code": "request_pending",
+      "origin": "api",
+      "exitCodes": [
+        4
+      ],
+      "message": {
+        "en": "Your request for machines with more than one card is being reviewed.",
+        "pt-BR": "Seu pedido de máquinas com mais de uma placa está em análise.",
+        "es": "Tu solicitud de máquinas con más de una tarjeta está en revisión."
+      },
+      "hint": {
+        "en": "Ask for it in the BladeCP Hub, on the GPU page.",
+        "pt-BR": "Peça no BladeCP Hub, na página de GPU.",
+        "es": "Pídelo en el BladeCP Hub, en la página de GPU."
+      }
+    },
+    {
+      "code": "condition_pending",
+      "origin": "api",
+      "exitCodes": [
+        4
+      ],
+      "message": {
+        "en": "Your request for machines with more than one card was approved with a condition that is still open.",
+        "pt-BR": "Seu pedido de máquinas com mais de uma placa foi aprovado com uma condição ainda pendente.",
+        "es": "Tu solicitud de máquinas con más de una tarjeta se aprobó con una condición todavía pendiente."
+      },
+      "hint": {
+        "en": "Ask for it in the BladeCP Hub, on the GPU page.",
+        "pt-BR": "Peça no BladeCP Hub, na página de GPU.",
+        "es": "Pídelo en el BladeCP Hub, en la página de GPU."
+      }
+    },
+    {
       "code": "not_found",
       "origin": "api",
       "exitCodes": [
@@ -3182,6 +4322,383 @@
       "hint": null
     },
     {
+      "code": "no_stock",
+      "origin": "cli",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "No card is in stock right now. Try again later.",
+        "pt-BR": "Nenhuma placa está em estoque agora. Tente mais tarde.",
+        "es": "Ninguna tarjeta tiene stock ahora. Inténtalo más tarde."
+      },
+      "hint": {
+        "en": "See the cards with: bladecp gpu catalog",
+        "pt-BR": "Veja as placas com: bladecp gpu catalog",
+        "es": "Mira las tarjetas con: bladecp gpu catalog"
+      }
+    },
+    {
+      "code": "insufficient_balance",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The balance does not cover this.",
+        "pt-BR": "O saldo não cobre isso.",
+        "es": "El saldo no alcanza para esto."
+      },
+      "hint": {
+        "en": "Top up in the BladeCP Hub: {topUpUrl}",
+        "pt-BR": "Recarregue no BladeCP Hub: {topUpUrl}",
+        "es": "Recarga en el BladeCP Hub: {topUpUrl}"
+      }
+    },
+    {
+      "code": "wallet_required",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "This needs a balance, and the account has none yet.",
+        "pt-BR": "Isso precisa de saldo, e a conta ainda não tem.",
+        "es": "Esto necesita saldo, y la cuenta todavía no tiene."
+      },
+      "hint": {
+        "en": "Top up in the BladeCP Hub: {topUpUrl}",
+        "pt-BR": "Recarregue no BladeCP Hub: {topUpUrl}",
+        "es": "Recarga en el BladeCP Hub: {topUpUrl}"
+      }
+    },
+    {
+      "code": "stale_resource_version",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The account changed while you were editing it. Run the command again.",
+        "pt-BR": "A conta mudou enquanto você a alterava. Rode o comando de novo.",
+        "es": "La cuenta cambió mientras la editabas. Ejecuta el comando de nuevo."
+      },
+      "hint": null
+    },
+    {
+      "code": "usage_account_terminated",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "This usage account has ended and cannot be changed.",
+        "pt-BR": "Esta conta de uso foi encerrada e não pode mais ser alterada.",
+        "es": "Esta cuenta de uso se cerró y ya no se puede cambiar."
+      },
+      "hint": null
+    },
+    {
+      "code": "suspended_by_bladecp",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "BladeCP suspended this account, so only BladeCP can reactivate it. Open a ticket with BladeCP.",
+        "pt-BR": "A BladeCP suspendeu esta conta, então só a BladeCP pode reativá-la. Abra um chamado com a BladeCP.",
+        "es": "BladeCP suspendió esta cuenta, así que solo BladeCP puede reactivarla. Abre un ticket con BladeCP."
+      },
+      "hint": null
+    },
+    {
+      "code": "usage_account_not_eligible",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The Panel cannot be opened for this account or product right now (ended, or the product is not active).",
+        "pt-BR": "O Panel não pode ser aberto para esta conta ou produto agora (encerrado, ou o produto não está ativo).",
+        "es": "El Panel no se puede abrir para esta cuenta o producto ahora (cerrado, o el producto no está activo)."
+      },
+      "hint": null
+    },
+    {
+      "code": "unknown_flavor",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "Some of these cards are not in your catalog. See \"bladecp partner usage catalog\".",
+        "pt-BR": "Algumas dessas placas não estão no seu catálogo. Veja \"bladecp partner usage catalog\".",
+        "es": "Algunas de estas tarjetas no están en tu catálogo. Mira \"bladecp partner usage catalog\"."
+      },
+      "hint": null
+    },
+    {
+      "code": "currency_not_allowed",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "This currency is not allowed for your usage accounts.",
+        "pt-BR": "Esta moeda não é permitida para as suas contas de uso.",
+        "es": "Esta moneda no está permitida para tus cuentas de uso."
+      },
+      "hint": null
+    },
+    {
+      "code": "invalid_period",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The API did not accept a value of the request: {message}",
+        "pt-BR": "A API não aceitou um valor do pedido: {message}",
+        "es": "La API no aceptó un valor de la solicitud: {message}"
+      },
+      "hint": null
+    },
+    {
+      "code": "invalid_status",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The API did not accept a value of the request: {message}",
+        "pt-BR": "A API não aceitou um valor do pedido: {message}",
+        "es": "La API no aceptó un valor de la solicitud: {message}"
+      },
+      "hint": null
+    },
+    {
+      "code": "concurrency_limit",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The account already has as many machines on as it may. Hibernate or delete one first.",
+        "pt-BR": "A conta já tem o máximo de máquinas ligadas. Hiberne ou apague uma antes.",
+        "es": "La cuenta ya tiene el máximo de máquinas encendidas. Hiberna o borra una antes."
+      },
+      "hint": null
+    },
+    {
+      "code": "name_taken",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "Another machine already has this name.",
+        "pt-BR": "Outra máquina já tem esse nome.",
+        "es": "Otra máquina ya tiene ese nombre."
+      },
+      "hint": null
+    },
+    {
+      "code": "out_of_stock",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "This card is out of stock right now. Try again later or pick another one.",
+        "pt-BR": "Essa placa está sem estoque agora. Tente mais tarde ou escolha outra.",
+        "es": "Esta tarjeta no tiene stock ahora. Inténtalo más tarde o elige otra."
+      },
+      "hint": null
+    },
+    {
+      "code": "flavor_unavailable",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "This card is not offered anymore. See \"bladecp gpu catalog\".",
+        "pt-BR": "Essa placa não é mais oferecida. Veja \"bladecp gpu catalog\".",
+        "es": "Esta tarjeta ya no se ofrece. Mira \"bladecp gpu catalog\"."
+      },
+      "hint": null
+    },
+    {
+      "code": "invalid_state",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The machine cannot do this in its current state.",
+        "pt-BR": "A máquina não pode fazer isso no estado atual.",
+        "es": "La máquina no puede hacer esto en su estado actual."
+      },
+      "hint": null
+    },
+    {
+      "code": "wallet_frozen",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The balance is frozen. Talk to BladeCP support.",
+        "pt-BR": "O saldo está congelado. Fale com o suporte da BladeCP.",
+        "es": "El saldo está congelado. Habla con el soporte de BladeCP."
+      },
+      "hint": null
+    },
+    {
+      "code": "change_closed",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "This can no longer be changed.",
+        "pt-BR": "Isso não pode mais ser mudado.",
+        "es": "Esto ya no se puede cambiar."
+      },
+      "hint": null
+    },
+    {
+      "code": "fx_rate_missing",
+      "origin": "api",
+      "exitCodes": [
+        6,
+        8
+      ],
+      "message": {
+        "en": "Prices in this currency are not available right now. Try again later or use another currency.",
+        "pt-BR": "Os preços nessa moeda não estão disponíveis agora. Tente mais tarde ou use outra moeda.",
+        "es": "Los precios en esta moneda no están disponibles ahora. Inténtalo más tarde o usa otra moneda."
+      },
+      "hint": null
+    },
+    {
+      "code": "ssh_key_required",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "A machine needs at least one SSH key. Add one with \"bladecp gpu ssh-keys add <file>\".",
+        "pt-BR": "Uma máquina precisa de pelo menos uma chave SSH. Adicione com \"bladecp gpu ssh-keys add <arquivo>\".",
+        "es": "Una máquina necesita al menos una clave SSH. Agrega una con \"bladecp gpu ssh-keys add <archivo>\"."
+      },
+      "hint": null
+    },
+    {
+      "code": "ssh_key_not_found",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "One of the SSH keys was not found. See \"bladecp gpu ssh-keys\".",
+        "pt-BR": "Uma das chaves SSH não foi encontrada. Veja \"bladecp gpu ssh-keys\".",
+        "es": "Una de las claves SSH no se encontró. Mira \"bladecp gpu ssh-keys\"."
+      },
+      "hint": null
+    },
+    {
+      "code": "user_data_too_large",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The start script is too large.",
+        "pt-BR": "O script de início é grande demais.",
+        "es": "El script de inicio es demasiado grande."
+      },
+      "hint": null
+    },
+    {
+      "code": "invalid_range",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The API did not accept a value of the request: {message}",
+        "pt-BR": "A API não aceitou um valor do pedido: {message}",
+        "es": "La API no aceptó un valor de la solicitud: {message}"
+      },
+      "hint": null
+    },
+    {
+      "code": "invalid_days",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The API did not accept a value of the request: {message}",
+        "pt-BR": "A API não aceitou um valor do pedido: {message}",
+        "es": "La API no aceptó un valor de la solicitud: {message}"
+      },
+      "hint": null
+    },
+    {
+      "code": "invalid_limit",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The API did not accept a value of the request: {message}",
+        "pt-BR": "A API não aceitou um valor do pedido: {message}",
+        "es": "La API no aceptó un valor de la solicitud: {message}"
+      },
+      "hint": null
+    },
+    {
+      "code": "model_key_cap_reached",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "The account already has as many model keys as it may. Revoke one first.",
+        "pt-BR": "A conta já tem o máximo de chaves de modelo. Revogue uma antes.",
+        "es": "La cuenta ya tiene el máximo de claves de modelo. Revoca una antes."
+      },
+      "hint": null
+    },
+    {
+      "code": "model_key_name_in_use",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "Another model key already has this name.",
+        "pt-BR": "Outra chave de modelo já tem esse nome.",
+        "es": "Otra clave de modelo ya tiene ese nombre."
+      },
+      "hint": null
+    },
+    {
+      "code": "unknown_models",
+      "origin": "api",
+      "exitCodes": [
+        6
+      ],
+      "message": {
+        "en": "Some of these models are not in the catalog. See \"bladecp ai models\".",
+        "pt-BR": "Alguns desses modelos não estão no catálogo. Veja \"bladecp ai models\".",
+        "es": "Algunos de estos modelos no están en el catálogo. Mira \"bladecp ai models\"."
+      },
+      "hint": null
+    },
+    {
       "code": "rate_limited",
       "origin": "api",
       "exitCodes": [
@@ -3322,6 +4839,66 @@
         "pt-BR": "Rode o mesmo comando de novo para continuar de onde parou.",
         "es": "Ejecuta el mismo comando otra vez para continuar donde se detuvo."
       }
+    },
+    {
+      "code": "model_key_lost",
+      "origin": "cli",
+      "exitCodes": [
+        8
+      ],
+      "message": {
+        "en": "The connection dropped after the model key {name} was created, and its text cannot be shown again.",
+        "pt-BR": "A conexão caiu depois que a chave de modelo {name} foi criada, e o texto dela não pode ser mostrado de novo.",
+        "es": "La conexión se cortó después de crear la clave de modelo {name}, y su texto no se puede mostrar de nuevo."
+      },
+      "hint": {
+        "en": "Revoke it with \"bladecp ai keys revoke {name}\" and create another one.",
+        "pt-BR": "Revogue com \"bladecp ai keys revoke {name}\" e crie outra.",
+        "es": "Revócala con \"bladecp ai keys revoke {name}\" y crea otra."
+      }
+    },
+    {
+      "code": "model_key_unconfirmed",
+      "origin": "cli",
+      "exitCodes": [
+        8
+      ],
+      "message": {
+        "en": "The connection dropped while the model key {name} was being created, and the CLI could not check whether it was.",
+        "pt-BR": "A conexão caiu enquanto a chave de modelo {name} era criada, e a CLI não conseguiu conferir se ela foi criada.",
+        "es": "La conexión se cortó mientras se creaba la clave de modelo {name}, y la CLI no pudo comprobar si se creó."
+      },
+      "hint": {
+        "en": "Check with \"bladecp ai keys\" before trying again.",
+        "pt-BR": "Confira com \"bladecp ai keys\" antes de tentar de novo.",
+        "es": "Revisa con \"bladecp ai keys\" antes de intentarlo de nuevo."
+      }
+    },
+    {
+      "code": "provider_unavailable",
+      "origin": "api",
+      "exitCodes": [
+        8
+      ],
+      "message": {
+        "en": "The GPU provider is not answering right now. Try again in a few minutes.",
+        "pt-BR": "O fornecedor de GPU não está respondendo agora. Tente de novo em alguns minutos.",
+        "es": "El proveedor de GPU no responde ahora. Inténtalo de nuevo en unos minutos."
+      },
+      "hint": null
+    },
+    {
+      "code": "capacity_paused",
+      "origin": "api",
+      "exitCodes": [
+        8
+      ],
+      "message": {
+        "en": "New machines are paused for a moment. Try again later.",
+        "pt-BR": "Máquinas novas estão pausadas por um momento. Tente mais tarde.",
+        "es": "Las máquinas nuevas están en pausa por un momento. Inténtalo más tarde."
+      },
+      "hint": null
     },
     {
       "code": "migration_failed",

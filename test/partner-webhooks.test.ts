@@ -4,10 +4,12 @@
 
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
+import { LANGS, translate } from '../src/i18n/index.js';
 import {
   DEAD_DELIVERY,
   ENDPOINT,
   EVENT_ID,
+  EVENT_TYPES,
   FAILED_DELIVERY,
   PAUSED_ENDPOINT,
   seedWebhooks,
@@ -204,6 +206,36 @@ describe('bladecp partner webhooks create', () => {
       expect(parseJson(result.stdout).error?.code).toBe('usage');
     }
     expect(hooks()).toHaveLength(0);
+  });
+
+  it('the help lists every event type the API accepts, in each language', () => {
+    expect(EVENT_TYPES).toHaveLength(35);
+    for (const lang of LANGS) {
+      const note = translate(lang, 'partnerWebhooks.help.events');
+      for (const type of EVENT_TYPES) expect(note, `${lang} ${type}`).toContain(type);
+    }
+  });
+
+  it('subscribes to the GPU and AI events of usage accounts', async () => {
+    const result = await cli([
+      'partner',
+      'webhooks',
+      'create',
+      '--url',
+      'https://crm.example.com/hooks',
+      '--event',
+      'usage.ceiling.low,partner.wallet.low,gpu.instance.hibernated,ai.key.cap_reached',
+      '--json',
+    ]);
+    expect(result.code).toBe(0);
+    expect(writes().at(-1)?.body).toMatchObject({
+      events: [
+        'usage.ceiling.low',
+        'partner.wallet.low',
+        'gpu.instance.hibernated',
+        'ai.key.cap_reached',
+      ],
+    });
   });
 
   it('an event the API does not know is reported by the API', async () => {

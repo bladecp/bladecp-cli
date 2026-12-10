@@ -106,6 +106,8 @@ export class Output {
   debugEnabled = false;
   private readonly env: Env;
   private readonly secrets = new Set<string>();
+  /** Values a command shows on purpose (see `reveal`). */
+  private readonly shown = new Set<string>();
   private readonly nonce = randomBytes(8).toString('hex');
   private readonly markers: RegExp;
   private readonly links = new Map<number, string>();
@@ -152,6 +154,15 @@ export class Output {
   /** Registers a secret that must never be printed verbatim. */
   addSecret(secret: string | undefined): void {
     if (secret) this.secrets.add(secret);
+  }
+
+  /**
+   * A value the command shows on purpose even though it looks like a key
+   * (the text of a model key, once, right after it is created). Only this
+   * exact value escapes the redaction.
+   */
+  reveal(value: string | undefined): void {
+    if (value) this.shown.add(value);
   }
 
   get stderrIsTTY(): boolean {
@@ -233,7 +244,7 @@ export class Output {
       last = match.index + match[0].length;
     }
     out += safeLines(text.slice(last));
-    return redact(out, this.secrets);
+    return redact(out, this.secrets, this.shown);
   }
 
   /**
@@ -446,12 +457,14 @@ export class Output {
 
   /** One JSON document on stdout (the whole result of a `--json` run). */
   emitJson(value: unknown): void {
-    this.stdout.write(`${redact(safeJson(JSON.stringify(value, null, 2)), this.secrets)}\n`);
+    this.stdout.write(
+      `${redact(safeJson(JSON.stringify(value, null, 2)), this.secrets, this.shown)}\n`,
+    );
   }
 
   /** One compact JSON line on stdout (used by `--watch --json`). */
   emitJsonLine(value: unknown): void {
-    this.stdout.write(`${redact(safeJson(JSON.stringify(value)), this.secrets)}\n`);
+    this.stdout.write(`${redact(safeJson(JSON.stringify(value)), this.secrets, this.shown)}\n`);
   }
 
   // ------------------------------------------------------------ live region

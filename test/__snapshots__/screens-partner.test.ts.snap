@@ -1126,6 +1126,9 @@ exports[`screen: 'help partner' > en 40 color 1`] = `
   servers <command>
     Create, change, suspend, cancel and
     open your customers' servers
+  usage <command>
+    Operate your customers' GPU and AI
+    models accounts and your balance
   vibe <command>
     Manage your customers' BladeCP Vibe
     accounts
@@ -1158,12 +1161,13 @@ exports[`screen: 'help partner' > en 40 color 1`] = `
 15: 2-8 f6366f1
 18: 2-9 f6366f1
 21: 2-8 f6366f1 | 10-18 fa78bfa
-24: 2-5 f6366f1 | 7-15 fa78bfa
-27: 2-12 f6366f1 | 14-22 fa78bfa
-31: 2-9 f6366f1 | 11-19 fa78bfa
-34: 2-11 f6366f1 | 13-21 fa78bfa
-39: 2-38 f8b8b98
-40: 2-17 f8b8b98"
+24: 2-6 f6366f1 | 8-16 fa78bfa
+27: 2-5 f6366f1 | 7-15 fa78bfa
+30: 2-12 f6366f1 | 14-22 fa78bfa
+34: 2-9 f6366f1 | 11-19 fa78bfa
+37: 2-11 f6366f1 | 13-21 fa78bfa
+42: 2-38 f8b8b98
+43: 2-17 f8b8b98"
 `;
 
 exports[`screen: 'help partner' > en 40 plain 1`] = `
@@ -1191,6 +1195,9 @@ exports[`screen: 'help partner' > en 40 plain 1`] = `
   servers <command>
     Create, change, suspend, cancel and
     open your customers' servers
+  usage <command>
+    Operate your customers' GPU and AI
+    models accounts and your balance
   vibe <command>
     Manage your customers' BladeCP Vibe
     accounts
@@ -1225,6 +1232,8 @@ exports[`screen: 'help partner' > en 80 color 1`] = `
   branding                Show the name, logo and favicon of your brand
   servers <command>       Create, change, suspend, cancel and open your
                           customers' servers
+  usage <command>         Operate your customers' GPU and AI models accounts
+                          and your balance
   vibe <command>          Manage your customers' BladeCP Vibe accounts
   marketplace <command>   Follow your marketplace sales, earnings, statements
                           and base server invoices
@@ -1246,11 +1255,12 @@ exports[`screen: 'help partner' > en 80 color 1`] = `
 10: 2-8 f6366f1
 11: 2-9 f6366f1
 12: 2-8 f6366f1 | 10-18 fa78bfa
-14: 2-5 f6366f1 | 7-15 fa78bfa
-15: 2-12 f6366f1 | 14-22 fa78bfa
-17: 2-9 f6366f1 | 11-19 fa78bfa
-18: 2-11 f6366f1 | 13-21 fa78bfa
-21: 2-55 f8b8b98"
+14: 2-6 f6366f1 | 8-16 fa78bfa
+16: 2-5 f6366f1 | 7-15 fa78bfa
+17: 2-12 f6366f1 | 14-22 fa78bfa
+19: 2-9 f6366f1 | 11-19 fa78bfa
+20: 2-11 f6366f1 | 13-21 fa78bfa
+23: 2-55 f8b8b98"
 `;
 
 exports[`screen: 'help partner' > en 80 plain 1`] = `
@@ -1268,6 +1278,8 @@ exports[`screen: 'help partner' > en 80 plain 1`] = `
   branding                Show the name, logo and favicon of your brand
   servers <command>       Create, change, suspend, cancel and open your
                           customers' servers
+  usage <command>         Operate your customers' GPU and AI models accounts
+                          and your balance
   vibe <command>          Manage your customers' BladeCP Vibe accounts
   marketplace <command>   Follow your marketplace sales, earnings, statements
                           and base server invoices
@@ -1292,6 +1304,7 @@ exports[`screen: 'help partner' > en 120 color 1`] = `
   options                 List the configurable options and their values
   branding                Show the name, logo and favicon of your brand
   servers <command>       Create, change, suspend, cancel and open your customers' servers
+  usage <command>         Operate your customers' GPU and AI models accounts and your balance
   vibe <command>          Manage your customers' BladeCP Vibe accounts
   marketplace <command>   Follow your marketplace sales, earnings, statements and base server
                           invoices
@@ -1313,11 +1326,12 @@ exports[`screen: 'help partner' > en 120 color 1`] = `
 10: 2-8 f6366f1
 11: 2-9 f6366f1
 12: 2-8 f6366f1 | 10-18 fa78bfa
-13: 2-5 f6366f1 | 7-15 fa78bfa
-14: 2-12 f6366f1 | 14-22 fa78bfa
-16: 2-9 f6366f1 | 11-19 fa78bfa
-17: 2-11 f6366f1 | 13-21 fa78bfa
-20: 2-55 f8b8b98"
+13: 2-6 f6366f1 | 8-16 fa78bfa
+14: 2-5 f6366f1 | 7-15 fa78bfa
+15: 2-12 f6366f1 | 14-22 fa78bfa
+17: 2-9 f6366f1 | 11-19 fa78bfa
+18: 2-11 f6366f1 | 13-21 fa78bfa
+21: 2-55 f8b8b98"
 `;
 
 exports[`screen: 'help partner' > en 120 plain 1`] = `
@@ -1334,6 +1348,7 @@ exports[`screen: 'help partner' > en 120 plain 1`] = `
   options                 List the configurable options and their values
   branding                Show the name, logo and favicon of your brand
   servers <command>       Create, change, suspend, cancel and open your customers' servers
+  usage <command>         Operate your customers' GPU and AI models accounts and your balance
   vibe <command>          Manage your customers' BladeCP Vibe accounts
   marketplace <command>   Follow your marketplace sales, earnings, statements and base server
                           invoices
@@ -1372,6 +1387,9 @@ exports[`screen: 'help partner' > es 40 color 1`] = `
     Crear, cambiar, suspender, cancelar
     y abrir los servidores de tus
     clientes
+  usage <comando>
+    Opera las cuentas de GPU y modelos
+    de IA de tus clientes y tu saldo
   vibe <comando>
     Gestionar las cuentas BladeCP Vibe
     de tus clientes
@@ -1406,12 +1424,13 @@ exports[`screen: 'help partner' > es 40 color 1`] = `
 17: 2-8 f6366f1
 20: 2-9 f6366f1
 23: 2-8 f6366f1 | 10-18 fa78bfa
-27: 2-5 f6366f1 | 7-15 fa78bfa
-30: 2-12 f6366f1 | 14-22 fa78bfa
-34: 2-9 f6366f1 | 11-19 fa78bfa
-37: 2-11 f6366f1 | 13-21 fa78bfa
-43: 2-32 f8b8b98
-44: 2-25 f8b8b98"
+27: 2-6 f6366f1 | 8-16 fa78bfa
+30: 2-5 f6366f1 | 7-15 fa78bfa
+33: 2-12 f6366f1 | 14-22 fa78bfa
+37: 2-9 f6366f1 | 11-19 fa78bfa
+40: 2-11 f6366f1 | 13-21 fa78bfa
+46: 2-32 f8b8b98
+47: 2-25 f8b8b98"
 `;
 
 exports[`screen: 'help partner' > es 40 plain 1`] = `
@@ -1442,6 +1461,9 @@ exports[`screen: 'help partner' > es 40 plain 1`] = `
     Crear, cambiar, suspender, cancelar
     y abrir los servidores de tus
     clientes
+  usage <comando>
+    Opera las cuentas de GPU y modelos
+    de IA de tus clientes y tu saldo
   vibe <comando>
     Gestionar las cuentas BladeCP Vibe
     de tus clientes
@@ -1478,6 +1500,8 @@ exports[`screen: 'help partner' > es 80 color 1`] = `
                           marca
   servers <comando>       Crear, cambiar, suspender, cancelar y abrir los
                           servidores de tus clientes
+  usage <comando>         Opera las cuentas de GPU y modelos de IA de tus
+                          clientes y tu saldo
   vibe <comando>          Gestionar las cuentas BladeCP Vibe de tus clientes
   marketplace <comando>   Seguir tus ventas en el marketplace, ganancias,
                           extractos y facturas del servidor base
@@ -1500,11 +1524,12 @@ exports[`screen: 'help partner' > es 80 color 1`] = `
 10: 2-8 f6366f1
 11: 2-9 f6366f1
 13: 2-8 f6366f1 | 10-18 fa78bfa
-15: 2-5 f6366f1 | 7-15 fa78bfa
-16: 2-12 f6366f1 | 14-22 fa78bfa
-18: 2-9 f6366f1 | 11-19 fa78bfa
-20: 2-11 f6366f1 | 13-21 fa78bfa
-23: 2-57 f8b8b98"
+15: 2-6 f6366f1 | 8-16 fa78bfa
+17: 2-5 f6366f1 | 7-15 fa78bfa
+18: 2-12 f6366f1 | 14-22 fa78bfa
+20: 2-9 f6366f1 | 11-19 fa78bfa
+22: 2-11 f6366f1 | 13-21 fa78bfa
+25: 2-57 f8b8b98"
 `;
 
 exports[`screen: 'help partner' > es 80 plain 1`] = `
@@ -1523,6 +1548,8 @@ exports[`screen: 'help partner' > es 80 plain 1`] = `
                           marca
   servers <comando>       Crear, cambiar, suspender, cancelar y abrir los
                           servidores de tus clientes
+  usage <comando>         Opera las cuentas de GPU y modelos de IA de tus
+                          clientes y tu saldo
   vibe <comando>          Gestionar las cuentas BladeCP Vibe de tus clientes
   marketplace <comando>   Seguir tus ventas en el marketplace, ganancias,
                           extractos y facturas del servidor base
@@ -1549,6 +1576,7 @@ exports[`screen: 'help partner' > es 120 color 1`] = `
   branding                Mostrar el nombre, el logotipo y el favicon de tu marca
   servers <comando>       Crear, cambiar, suspender, cancelar y abrir los servidores de tus
                           clientes
+  usage <comando>         Opera las cuentas de GPU y modelos de IA de tus clientes y tu saldo
   vibe <comando>          Gestionar las cuentas BladeCP Vibe de tus clientes
   marketplace <comando>   Seguir tus ventas en el marketplace, ganancias, extractos y facturas del
                           servidor base
@@ -1570,11 +1598,12 @@ exports[`screen: 'help partner' > es 120 color 1`] = `
 10: 2-8 f6366f1
 11: 2-9 f6366f1
 12: 2-8 f6366f1 | 10-18 fa78bfa
-14: 2-5 f6366f1 | 7-15 fa78bfa
-15: 2-12 f6366f1 | 14-22 fa78bfa
-17: 2-9 f6366f1 | 11-19 fa78bfa
-18: 2-11 f6366f1 | 13-21 fa78bfa
-21: 2-57 f8b8b98"
+14: 2-6 f6366f1 | 8-16 fa78bfa
+15: 2-5 f6366f1 | 7-15 fa78bfa
+16: 2-12 f6366f1 | 14-22 fa78bfa
+18: 2-9 f6366f1 | 11-19 fa78bfa
+19: 2-11 f6366f1 | 13-21 fa78bfa
+22: 2-57 f8b8b98"
 `;
 
 exports[`screen: 'help partner' > es 120 plain 1`] = `
@@ -1592,6 +1621,7 @@ exports[`screen: 'help partner' > es 120 plain 1`] = `
   branding                Mostrar el nombre, el logotipo y el favicon de tu marca
   servers <comando>       Crear, cambiar, suspender, cancelar y abrir los servidores de tus
                           clientes
+  usage <comando>         Opera las cuentas de GPU y modelos de IA de tus clientes y tu saldo
   vibe <comando>          Gestionar las cuentas BladeCP Vibe de tus clientes
   marketplace <comando>   Seguir tus ventas en el marketplace, ganancias, extractos y facturas del
                           servidor base
@@ -1629,6 +1659,9 @@ exports[`screen: 'help partner' > pt-BR 40 color 1`] = `
     Criar, alterar, suspender, cancelar
     e abrir os servidores dos seus
     clientes
+  usage <comando>
+    Opere as contas de GPU e modelos de
+    IA dos seus clientes e o seu saldo
   vibe <comando>
     Gerenciar as contas BladeCP Vibe
     dos seus clientes
@@ -1663,12 +1696,13 @@ exports[`screen: 'help partner' > pt-BR 40 color 1`] = `
 16: 2-8 f6366f1
 19: 2-9 f6366f1
 22: 2-8 f6366f1 | 10-18 fa78bfa
-26: 2-5 f6366f1 | 7-15 fa78bfa
-29: 2-12 f6366f1 | 14-22 fa78bfa
-33: 2-9 f6366f1 | 11-19 fa78bfa
-36: 2-11 f6366f1 | 13-21 fa78bfa
-42: 2-32 f8b8b98
-43: 2-25 f8b8b98"
+26: 2-6 f6366f1 | 8-16 fa78bfa
+29: 2-5 f6366f1 | 7-15 fa78bfa
+32: 2-12 f6366f1 | 14-22 fa78bfa
+36: 2-9 f6366f1 | 11-19 fa78bfa
+39: 2-11 f6366f1 | 13-21 fa78bfa
+45: 2-32 f8b8b98
+46: 2-25 f8b8b98"
 `;
 
 exports[`screen: 'help partner' > pt-BR 40 plain 1`] = `
@@ -1698,6 +1732,9 @@ exports[`screen: 'help partner' > pt-BR 40 plain 1`] = `
     Criar, alterar, suspender, cancelar
     e abrir os servidores dos seus
     clientes
+  usage <comando>
+    Opere as contas de GPU e modelos de
+    IA dos seus clientes e o seu saldo
   vibe <comando>
     Gerenciar as contas BladeCP Vibe
     dos seus clientes
@@ -1733,6 +1770,8 @@ exports[`screen: 'help partner' > pt-BR 80 color 1`] = `
   branding                Mostrar o nome, o logo e o favicon da sua marca
   servers <comando>       Criar, alterar, suspender, cancelar e abrir os
                           servidores dos seus clientes
+  usage <comando>         Opere as contas de GPU e modelos de IA dos seus
+                          clientes e o seu saldo
   vibe <comando>          Gerenciar as contas BladeCP Vibe dos seus clientes
   marketplace <comando>   Acompanhar suas vendas no marketplace, ganhos,
                           extratos e faturas do servidor-base
@@ -1755,11 +1794,12 @@ exports[`screen: 'help partner' > pt-BR 80 color 1`] = `
 10: 2-8 f6366f1
 11: 2-9 f6366f1
 12: 2-8 f6366f1 | 10-18 fa78bfa
-14: 2-5 f6366f1 | 7-15 fa78bfa
-15: 2-12 f6366f1 | 14-22 fa78bfa
-17: 2-9 f6366f1 | 11-19 fa78bfa
-19: 2-11 f6366f1 | 13-21 fa78bfa
-22: 2-57 f8b8b98"
+14: 2-6 f6366f1 | 8-16 fa78bfa
+16: 2-5 f6366f1 | 7-15 fa78bfa
+17: 2-12 f6366f1 | 14-22 fa78bfa
+19: 2-9 f6366f1 | 11-19 fa78bfa
+21: 2-11 f6366f1 | 13-21 fa78bfa
+24: 2-57 f8b8b98"
 `;
 
 exports[`screen: 'help partner' > pt-BR 80 plain 1`] = `
@@ -1777,6 +1817,8 @@ exports[`screen: 'help partner' > pt-BR 80 plain 1`] = `
   branding                Mostrar o nome, o logo e o favicon da sua marca
   servers <comando>       Criar, alterar, suspender, cancelar e abrir os
                           servidores dos seus clientes
+  usage <comando>         Opere as contas de GPU e modelos de IA dos seus
+                          clientes e o seu saldo
   vibe <comando>          Gerenciar as contas BladeCP Vibe dos seus clientes
   marketplace <comando>   Acompanhar suas vendas no marketplace, ganhos,
                           extratos e faturas do servidor-base
@@ -1803,6 +1845,7 @@ exports[`screen: 'help partner' > pt-BR 120 color 1`] = `
   branding                Mostrar o nome, o logo e o favicon da sua marca
   servers <comando>       Criar, alterar, suspender, cancelar e abrir os servidores dos seus
                           clientes
+  usage <comando>         Opere as contas de GPU e modelos de IA dos seus clientes e o seu saldo
   vibe <comando>          Gerenciar as contas BladeCP Vibe dos seus clientes
   marketplace <comando>   Acompanhar suas vendas no marketplace, ganhos, extratos e faturas do
                           servidor-base
@@ -1824,11 +1867,12 @@ exports[`screen: 'help partner' > pt-BR 120 color 1`] = `
 10: 2-8 f6366f1
 11: 2-9 f6366f1
 12: 2-8 f6366f1 | 10-18 fa78bfa
-14: 2-5 f6366f1 | 7-15 fa78bfa
-15: 2-12 f6366f1 | 14-22 fa78bfa
-17: 2-9 f6366f1 | 11-19 fa78bfa
-18: 2-11 f6366f1 | 13-21 fa78bfa
-21: 2-57 f8b8b98"
+14: 2-6 f6366f1 | 8-16 fa78bfa
+15: 2-5 f6366f1 | 7-15 fa78bfa
+16: 2-12 f6366f1 | 14-22 fa78bfa
+18: 2-9 f6366f1 | 11-19 fa78bfa
+19: 2-11 f6366f1 | 13-21 fa78bfa
+22: 2-57 f8b8b98"
 `;
 
 exports[`screen: 'help partner' > pt-BR 120 plain 1`] = `
@@ -1846,6 +1890,7 @@ exports[`screen: 'help partner' > pt-BR 120 plain 1`] = `
   branding                Mostrar o nome, o logo e o favicon da sua marca
   servers <comando>       Criar, alterar, suspender, cancelar e abrir os servidores dos seus
                           clientes
+  usage <comando>         Opere as contas de GPU e modelos de IA dos seus clientes e o seu saldo
   vibe <comando>          Gerenciar as contas BladeCP Vibe dos seus clientes
   marketplace <comando>   Acompanhar suas vendas no marketplace, ganhos, extratos e faturas do
                           servidor-base

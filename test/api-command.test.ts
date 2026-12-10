@@ -152,8 +152,13 @@ describe('bladecp api list', () => {
       command: string | null;
       apiOnly?: string;
     }[];
-    expect(routes.length).toBe(101);
+    expect(routes.length).toBe(150);
     expect(routes.find((r) => r.path === '/customer/me')?.command).toBe('bladecp whoami');
+    expect(routes.find((r) => r.path === '/customer/me/wallet')?.command).toBe('bladecp balance');
+    expect(routes.find((r) => r.path === '/customer/me/gpu/instances/{uuid}/usage')).toMatchObject({
+      command: null,
+      apiOnly: 'advanced',
+    });
     expect(routes.find((r) => r.path === '/customer/health')).toMatchObject({
       command: null,
       apiOnly: 'probe',

@@ -209,7 +209,7 @@ const SCENARIOS: Scenario[] = [
       mkdirSync(config, { recursive: true });
       writeFileSync(
         join(config, 'update-check.json'),
-        JSON.stringify({ checkedAt: new Date().toISOString(), latest: '0.5.0' }),
+        JSON.stringify({ checkedAt: new Date().toISOString(), latest: '0.6.0' }),
       );
       writeFileSync(
         join(config, 'config.json'),
@@ -226,7 +226,7 @@ const SCENARIOS: Scenario[] = [
       mkdirSync(config, { recursive: true });
       writeFileSync(
         join(config, 'update-check.json'),
-        JSON.stringify({ checkedAt: new Date().toISOString(), latest: '0.5.0' }),
+        JSON.stringify({ checkedAt: new Date().toISOString(), latest: '0.6.0' }),
       );
     },
   },

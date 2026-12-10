@@ -7305,12 +7305,12 @@ exports[`screen: 'approve' > pt-BR 120 plain 1`] = `
 
 exports[`screen: 'auto update' > en 40 color 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.4.3
-     to 0.5.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.5.0
+     to 0.6.0 before your command...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.5.0. Running your
+  ◇  Updated to 0.6.0. Running your
      command.
 
 --- styles ---
@@ -7323,21 +7323,21 @@ exports[`screen: 'auto update' > en 40 color 1`] = `
 
 exports[`screen: 'auto update' > en 40 plain 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.4.3
-     to 0.5.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.5.0
+     to 0.6.0 before your command...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.5.0. Running your
+  ◇  Updated to 0.6.0. Running your
      command."
 `;
 
 exports[`screen: 'auto update' > en 80 color 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.4.3 to 0.5.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.5.0 to 0.6.0 before your command...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.5.0. Running your command.
+  ◇  Updated to 0.6.0. Running your command.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7348,18 +7348,18 @@ exports[`screen: 'auto update' > en 80 color 1`] = `
 
 exports[`screen: 'auto update' > en 80 plain 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.4.3 to 0.5.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.5.0 to 0.6.0 before your command...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.5.0. Running your command."
+  ◇  Updated to 0.6.0. Running your command."
 `;
 
 exports[`screen: 'auto update' > en 120 color 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.4.3 to 0.5.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.5.0 to 0.6.0 before your command...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.5.0. Running your command.
+  ◇  Updated to 0.6.0. Running your command.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7370,21 +7370,21 @@ exports[`screen: 'auto update' > en 120 color 1`] = `
 
 exports[`screen: 'auto update' > en 120 plain 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.4.3 to 0.5.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.5.0 to 0.6.0 before your command...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.5.0. Running your command."
+  ◇  Updated to 0.6.0. Running your command."
 `;
 
 exports[`screen: 'auto update' > es 40 color 1`] = `
 "
   ◆  Actualizando la BladeCP CLI de la
-     0.4.3 a la 0.5.0 antes de tu
+     0.5.0 a la 0.6.0 antes de tu
      comando...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.5.0. Ejecutando
+  ◇  Actualizada a la 0.6.0. Ejecutando
      tu comando.
 
 --- styles ---
@@ -7398,21 +7398,21 @@ exports[`screen: 'auto update' > es 40 color 1`] = `
 exports[`screen: 'auto update' > es 40 plain 1`] = `
 "
   ◆  Actualizando la BladeCP CLI de la
-     0.4.3 a la 0.5.0 antes de tu
+     0.5.0 a la 0.6.0 antes de tu
      comando...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.5.0. Ejecutando
+  ◇  Actualizada a la 0.6.0. Ejecutando
      tu comando."
 `;
 
 exports[`screen: 'auto update' > es 80 color 1`] = `
 "
-  ◆  Actualizando la BladeCP CLI de la 0.4.3 a la 0.5.0 antes de tu comando...
+  ◆  Actualizando la BladeCP CLI de la 0.5.0 a la 0.6.0 antes de tu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.5.0. Ejecutando tu comando.
+  ◇  Actualizada a la 0.6.0. Ejecutando tu comando.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7423,18 +7423,18 @@ exports[`screen: 'auto update' > es 80 color 1`] = `
 
 exports[`screen: 'auto update' > es 80 plain 1`] = `
 "
-  ◆  Actualizando la BladeCP CLI de la 0.4.3 a la 0.5.0 antes de tu comando...
+  ◆  Actualizando la BladeCP CLI de la 0.5.0 a la 0.6.0 antes de tu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.5.0. Ejecutando tu comando."
+  ◇  Actualizada a la 0.6.0. Ejecutando tu comando."
 `;
 
 exports[`screen: 'auto update' > es 120 color 1`] = `
 "
-  ◆  Actualizando la BladeCP CLI de la 0.4.3 a la 0.5.0 antes de tu comando...
+  ◆  Actualizando la BladeCP CLI de la 0.5.0 a la 0.6.0 antes de tu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.5.0. Ejecutando tu comando.
+  ◇  Actualizada a la 0.6.0. Ejecutando tu comando.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7445,21 +7445,21 @@ exports[`screen: 'auto update' > es 120 color 1`] = `
 
 exports[`screen: 'auto update' > es 120 plain 1`] = `
 "
-  ◆  Actualizando la BladeCP CLI de la 0.4.3 a la 0.5.0 antes de tu comando...
+  ◆  Actualizando la BladeCP CLI de la 0.5.0 a la 0.6.0 antes de tu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.5.0. Ejecutando tu comando."
+  ◇  Actualizada a la 0.6.0. Ejecutando tu comando."
 `;
 
 exports[`screen: 'auto update' > pt-BR 40 color 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.4.3
-     para a 0.5.0 antes do seu
+  ◆  Atualizando a BladeCP CLI da 0.5.0
+     para a 0.6.0 antes do seu
      comando...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.5.0. Rodando
+  ◇  Atualizada para a 0.6.0. Rodando
      seu comando.
 
 --- styles ---
@@ -7472,22 +7472,22 @@ exports[`screen: 'auto update' > pt-BR 40 color 1`] = `
 
 exports[`screen: 'auto update' > pt-BR 40 plain 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.4.3
-     para a 0.5.0 antes do seu
+  ◆  Atualizando a BladeCP CLI da 0.5.0
+     para a 0.6.0 antes do seu
      comando...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.5.0. Rodando
+  ◇  Atualizada para a 0.6.0. Rodando
      seu comando."
 `;
 
 exports[`screen: 'auto update' > pt-BR 80 color 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.4.3 para a 0.5.0 antes do seu comando...
+  ◆  Atualizando a BladeCP CLI da 0.5.0 para a 0.6.0 antes do seu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.5.0. Rodando seu comando.
+  ◇  Atualizada para a 0.6.0. Rodando seu comando.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7498,18 +7498,18 @@ exports[`screen: 'auto update' > pt-BR 80 color 1`] = `
 
 exports[`screen: 'auto update' > pt-BR 80 plain 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.4.3 para a 0.5.0 antes do seu comando...
+  ◆  Atualizando a BladeCP CLI da 0.5.0 para a 0.6.0 antes do seu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.5.0. Rodando seu comando."
+  ◇  Atualizada para a 0.6.0. Rodando seu comando."
 `;
 
 exports[`screen: 'auto update' > pt-BR 120 color 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.4.3 para a 0.5.0 antes do seu comando...
+  ◆  Atualizando a BladeCP CLI da 0.5.0 para a 0.6.0 antes do seu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.5.0. Rodando seu comando.
+  ◇  Atualizada para a 0.6.0. Rodando seu comando.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7520,10 +7520,10 @@ exports[`screen: 'auto update' > pt-BR 120 color 1`] = `
 
 exports[`screen: 'auto update' > pt-BR 120 plain 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.4.3 para a 0.5.0 antes do seu comando...
+  ◆  Atualizando a BladeCP CLI da 0.5.0 para a 0.6.0 antes do seu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.5.0. Rodando seu comando."
+  ◇  Atualizada para a 0.6.0. Rodando seu comando."
 `;
 
 exports[`screen: 'cancel' > en 40 color 1`] = `
@@ -13461,7 +13461,7 @@ exports[`screen: 'help migrations' > pt-BR 120 plain 1`] = `
 `;
 
 exports[`screen: 'help' > en 40 color 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ━━━━━━━━━━━━━━━───────────────────────
   Migrate, manage and ship on BladeCP
   from your terminal.
@@ -13500,6 +13500,19 @@ exports[`screen: 'help' > en 40 color 1`] = `
     to date
   components <command>
     See the components a server can run
+
+  GPU, AI models and balance ──────────
+  gpu <command>
+    GPU machines on demand, paid from
+    the balance
+  ai <command>
+    The BladeCP AI models API: models,
+    keys, usage and budget
+  balance
+    See the balance that pays for GPU
+    and AI models
+  balance entries
+    List the statement of the balance
 
   Migrations ──────────────────────────
   analyze <backup.tar.gz>
@@ -13657,108 +13670,113 @@ exports[`screen: 'help' > en 40 color 1`] = `
 31: 2-5 f6366f1 | 7-15 fa78bfa
 34: 2-10 f6366f1 | 12-20 fa78bfa
 37: 2-11 f6366f1 | 13-21 fa78bfa
-40: 13-13 f4b4b62 | 14-14 f494960 | 15-15 f47475e | 16-16 f46465b | 17-17 f444459 | 18-18 f424257 | 19-19 f404055 | 20-20 f3e3e52 | 21-21 f3d3d50 | 22-22 f3b3b4e | 23-23 f39394c | 24-24 f373749 | 25-25 f353547 | 26-26 f343445 | 27-27 f323243 | 28-28 f303041 | 29-29 f2e2e3e | 30-30 f2c2c3c | 31-31 f2a2a3a | 32-32 f292938 | 33-33 f272735 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212f | 37-37 f20202c | 38-38 f1e1e2a
-41: 2-8 f6366f1 | 10-24 fa78bfa
-45: 2-8 f6366f1 | 10-24 fa78bfa
-48: 2-11 f6366f1 | 13-16 f6366f1
-50: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-53: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-56: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
-59: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-61: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
-64: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-65: 2-8 f6366f1 | 10-18 fa78bfa
-71: 13-13 f4b4b62 | 14-14 f494960 | 15-15 f47475e | 16-16 f46465b | 17-17 f444459 | 18-18 f424257 | 19-19 f404055 | 20-20 f3e3e52 | 21-21 f3d3d50 | 22-22 f3b3b4e | 23-23 f39394c | 24-24 f373749 | 25-25 f353547 | 26-26 f343445 | 27-27 f323243 | 28-28 f303041 | 29-29 f2e2e3e | 30-30 f2c2c3c | 31-31 f2a2a3a | 32-32 f292938 | 33-33 f272735 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212f | 37-37 f20202c | 38-38 f1e1e2a
-72: 2-4 f6366f1 | 6-11 fa78bfa
-75: 2-4 f6366f1 | 6-9 f6366f1
-79: 6-6 f4b4b62 | 7-7 f4a4a60 | 8-8 f48485e | 9-9 f47475d | 10-10 f45455b | 11-11 f444459 | 12-12 f424257 | 13-13 f414156 | 14-14 f404054 | 15-15 f3e3e52 | 16-16 f3d3d50 | 17-17 f3b3b4f | 18-18 f3a3a4d | 19-19 f38384b | 20-20 f373749 | 21-21 f363648 | 22-22 f343446 | 23-23 f333344 | 24-24 f313142 | 25-25 f303041 | 26-26 f2f2f3f | 27-27 f2d2d3d | 28-28 f2c2c3b | 29-29 f2a2a3a | 30-30 f292938 | 31-31 f272736 | 32-32 f262634 | 33-33 f252533 | 34-34 f232331 | 35-35 f22222f | 36-36 f20202d | 37-37 f1f1f2c | 38-38 f1d1d2a
-80: 2-7 f6366f1
-83: 2-7 f6366f1 | 9-12 f6366f1
-85: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
-87: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
-90: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-91: 2-2 fa78bfa
-92: 4-27 f8b8b98
-93: 2-2 fa78bfa
-94: 4-35 f8b8b98
-95: 4-10 f8b8b98
-96: 2-2 fa78bfa
-97: 4-33 f8b8b98
-98: 2-2 fa78bfa
-100: 4-36 f8b8b98
-101: 2-2 fa78bfa
-103: 4-28 f8b8b98
-105: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
-106: 2-7 f6366f1
-107: 4-34 f8b8b98
-108: 4-22 f8b8b98
-109: 2-10 f6366f1 | 12-16 f6366f1
-110: 4-23 f8b8b98
-111: 4-27 f8b8b98
-112: 2-7 f6366f1 | 9-21 f6366f1
-113: 4-24 f8b8b98
-114: 2-8 f6366f1
-115: 4-34 f8b8b98
-116: 4-27 f8b8b98
-117: 2-10 f6366f1
-118: 4-18 f8b8b98
-119: 2-4 f6366f1 | 6-11 f6366f1
-120: 4-12 f8b8b98
-121: 2-4 f6366f1 | 6-14 f6366f1
-122: 4-19 f8b8b98
-124: 14-14 f4b4b62 | 15-15 f494960 | 16-16 f47475d | 17-17 f45455b | 18-18 f434359 | 19-19 f424256 | 20-20 f404054 | 21-21 f3e3e52 | 22-22 f3c3c4f | 23-23 f3a3a4d | 24-24 f38384b | 25-25 f363648 | 26-26 f343446 | 27-27 f333344 | 28-28 f313142 | 29-29 f2f2f3f | 30-30 f2d2d3d | 31-31 f2b2b3b | 32-32 f292938 | 33-33 f272736 | 34-34 f252534 | 35-35 f242431 | 36-36 f22222f | 37-37 f20202d | 38-38 f1e1e2a
-125: 2-16 f6366f1
-126: 4-38 f8b8b98
-127: 4-10 f8b8b98
-128: 2-16 f6366f1
-129: 4-34 f8b8b98
-130: 2-16 f6366f1
-131: 4-34 f8b8b98
-132: 4-37 f8b8b98
-133: 4-11 f8b8b98
-134: 2-19 f6366f1
-135: 4-32 f8b8b98
-136: 4-34 f8b8b98
-137: 2-24 f6366f1
-138: 4-36 f8b8b98
-139: 4-35 f8b8b98
-140: 4-9 f8b8b98
-141: 2-15 f6366f1
-142: 4-37 f8b8b98
-143: 4-36 f8b8b98
-144: 2-9 f6366f1
-145: 4-35 f8b8b98
-146: 4-8 f8b8b98
-147: 2-12 f6366f1
-148: 4-35 f8b8b98
-149: 4-31 f8b8b98
-150: 2-3 f6366f1
-151: 4-37 f8b8b98
-152: 4-21 f8b8b98
-154: 13-13 f4b4b62 | 14-14 f494960 | 15-15 f47475e | 16-16 f46465b | 17-17 f444459 | 18-18 f424257 | 19-19 f404055 | 20-20 f3e3e52 | 21-21 f3d3d50 | 22-22 f3b3b4e | 23-23 f39394c | 24-24 f373749 | 25-25 f353547 | 26-26 f343445 | 27-27 f323243 | 28-28 f303041 | 29-29 f2e2e3e | 30-30 f2c2c3c | 31-31 f2a2a3a | 32-32 f292938 | 33-33 f272735 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212f | 37-37 f20202c | 38-38 f1e1e2a
-155: 4-4 f22c55e
-156: 2-4 fa78bfa
-157: 2-4 fa78bfa
-158: 2-4 fa78bfa
-159: 2-4 fa78bfa
-160: 2-4 fa78bfa
-161: 2-4 fa78bfa
-162: 2-4 fa78bfa
-163: 2-4 fa78bfa
-164: 4-4 ff43f5e
-165: 2-4 feab308
-166: 2-4 feab308
-167: 2-4 ff43f5e
-169: 2-38 fa78bfa
-170: 2-35 fa78bfa
-171: 2-31 fa78bfa
-173: 2-35 f8b8b98
-174: 2-17 f8b8b98
-175: 2-35 f8b8b98"
+40: 29-29 f4b4b62 | 30-30 f46465c | 31-31 f424256 | 32-32 f3d3d51 | 33-33 f38384b | 34-34 f343445 | 35-35 f2f2f3f | 36-36 f2a2a39 | 37-37 f252534 | 38-38 f21212e
+41: 2-4 f6366f1 | 6-14 fa78bfa
+44: 2-3 f6366f1 | 5-13 fa78bfa
+47: 2-8 f6366f1
+50: 2-8 f6366f1 | 10-16 f6366f1
+53: 13-13 f4b4b62 | 14-14 f494960 | 15-15 f47475e | 16-16 f46465b | 17-17 f444459 | 18-18 f424257 | 19-19 f404055 | 20-20 f3e3e52 | 21-21 f3d3d50 | 22-22 f3b3b4e | 23-23 f39394c | 24-24 f373749 | 25-25 f353547 | 26-26 f343445 | 27-27 f323243 | 28-28 f303041 | 29-29 f2e2e3e | 30-30 f2c2c3c | 31-31 f2a2a3a | 32-32 f292938 | 33-33 f272735 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212f | 37-37 f20202c | 38-38 f1e1e2a
+54: 2-8 f6366f1 | 10-24 fa78bfa
+58: 2-8 f6366f1 | 10-24 fa78bfa
+61: 2-11 f6366f1 | 13-16 f6366f1
+63: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+66: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+69: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
+72: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+74: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
+77: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+78: 2-8 f6366f1 | 10-18 fa78bfa
+84: 13-13 f4b4b62 | 14-14 f494960 | 15-15 f47475e | 16-16 f46465b | 17-17 f444459 | 18-18 f424257 | 19-19 f404055 | 20-20 f3e3e52 | 21-21 f3d3d50 | 22-22 f3b3b4e | 23-23 f39394c | 24-24 f373749 | 25-25 f353547 | 26-26 f343445 | 27-27 f323243 | 28-28 f303041 | 29-29 f2e2e3e | 30-30 f2c2c3c | 31-31 f2a2a3a | 32-32 f292938 | 33-33 f272735 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212f | 37-37 f20202c | 38-38 f1e1e2a
+85: 2-4 f6366f1 | 6-11 fa78bfa
+88: 2-4 f6366f1 | 6-9 f6366f1
+92: 6-6 f4b4b62 | 7-7 f4a4a60 | 8-8 f48485e | 9-9 f47475d | 10-10 f45455b | 11-11 f444459 | 12-12 f424257 | 13-13 f414156 | 14-14 f404054 | 15-15 f3e3e52 | 16-16 f3d3d50 | 17-17 f3b3b4f | 18-18 f3a3a4d | 19-19 f38384b | 20-20 f373749 | 21-21 f363648 | 22-22 f343446 | 23-23 f333344 | 24-24 f313142 | 25-25 f303041 | 26-26 f2f2f3f | 27-27 f2d2d3d | 28-28 f2c2c3b | 29-29 f2a2a3a | 30-30 f292938 | 31-31 f272736 | 32-32 f262634 | 33-33 f252533 | 34-34 f232331 | 35-35 f22222f | 36-36 f20202d | 37-37 f1f1f2c | 38-38 f1d1d2a
+93: 2-7 f6366f1
+96: 2-7 f6366f1 | 9-12 f6366f1
+98: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
+100: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
+103: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+104: 2-2 fa78bfa
+105: 4-27 f8b8b98
+106: 2-2 fa78bfa
+107: 4-35 f8b8b98
+108: 4-10 f8b8b98
+109: 2-2 fa78bfa
+110: 4-33 f8b8b98
+111: 2-2 fa78bfa
+113: 4-36 f8b8b98
+114: 2-2 fa78bfa
+116: 4-28 f8b8b98
+118: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
+119: 2-7 f6366f1
+120: 4-34 f8b8b98
+121: 4-22 f8b8b98
+122: 2-10 f6366f1 | 12-16 f6366f1
+123: 4-23 f8b8b98
+124: 4-27 f8b8b98
+125: 2-7 f6366f1 | 9-21 f6366f1
+126: 4-24 f8b8b98
+127: 2-8 f6366f1
+128: 4-34 f8b8b98
+129: 4-27 f8b8b98
+130: 2-10 f6366f1
+131: 4-18 f8b8b98
+132: 2-4 f6366f1 | 6-11 f6366f1
+133: 4-12 f8b8b98
+134: 2-4 f6366f1 | 6-14 f6366f1
+135: 4-19 f8b8b98
+137: 14-14 f4b4b62 | 15-15 f494960 | 16-16 f47475d | 17-17 f45455b | 18-18 f434359 | 19-19 f424256 | 20-20 f404054 | 21-21 f3e3e52 | 22-22 f3c3c4f | 23-23 f3a3a4d | 24-24 f38384b | 25-25 f363648 | 26-26 f343446 | 27-27 f333344 | 28-28 f313142 | 29-29 f2f2f3f | 30-30 f2d2d3d | 31-31 f2b2b3b | 32-32 f292938 | 33-33 f272736 | 34-34 f252534 | 35-35 f242431 | 36-36 f22222f | 37-37 f20202d | 38-38 f1e1e2a
+138: 2-16 f6366f1
+139: 4-38 f8b8b98
+140: 4-10 f8b8b98
+141: 2-16 f6366f1
+142: 4-34 f8b8b98
+143: 2-16 f6366f1
+144: 4-34 f8b8b98
+145: 4-37 f8b8b98
+146: 4-11 f8b8b98
+147: 2-19 f6366f1
+148: 4-32 f8b8b98
+149: 4-34 f8b8b98
+150: 2-24 f6366f1
+151: 4-36 f8b8b98
+152: 4-35 f8b8b98
+153: 4-9 f8b8b98
+154: 2-15 f6366f1
+155: 4-37 f8b8b98
+156: 4-36 f8b8b98
+157: 2-9 f6366f1
+158: 4-35 f8b8b98
+159: 4-8 f8b8b98
+160: 2-12 f6366f1
+161: 4-35 f8b8b98
+162: 4-31 f8b8b98
+163: 2-3 f6366f1
+164: 4-37 f8b8b98
+165: 4-21 f8b8b98
+167: 13-13 f4b4b62 | 14-14 f494960 | 15-15 f47475e | 16-16 f46465b | 17-17 f444459 | 18-18 f424257 | 19-19 f404055 | 20-20 f3e3e52 | 21-21 f3d3d50 | 22-22 f3b3b4e | 23-23 f39394c | 24-24 f373749 | 25-25 f353547 | 26-26 f343445 | 27-27 f323243 | 28-28 f303041 | 29-29 f2e2e3e | 30-30 f2c2c3c | 31-31 f2a2a3a | 32-32 f292938 | 33-33 f272735 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212f | 37-37 f20202c | 38-38 f1e1e2a
+168: 4-4 f22c55e
+169: 2-4 fa78bfa
+170: 2-4 fa78bfa
+171: 2-4 fa78bfa
+172: 2-4 fa78bfa
+173: 2-4 fa78bfa
+174: 2-4 fa78bfa
+175: 2-4 fa78bfa
+176: 2-4 fa78bfa
+177: 4-4 ff43f5e
+178: 2-4 feab308
+179: 2-4 feab308
+180: 2-4 ff43f5e
+182: 2-38 fa78bfa
+183: 2-35 fa78bfa
+184: 2-31 fa78bfa
+186: 2-35 f8b8b98
+187: 2-17 f8b8b98
+188: 2-35 f8b8b98"
 `;
 
 exports[`screen: 'help' > en 40 plain 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ──────────────────────────────────────
   Migrate, manage and ship on BladeCP
   from your terminal.
@@ -13797,6 +13815,19 @@ exports[`screen: 'help' > en 40 plain 1`] = `
     to date
   components <command>
     See the components a server can run
+
+  GPU, AI models and balance ──────────
+  gpu <command>
+    GPU machines on demand, paid from
+    the balance
+  ai <command>
+    The BladeCP AI models API: models,
+    keys, usage and budget
+  balance
+    See the balance that pays for GPU
+    and AI models
+  balance entries
+    List the statement of the balance
 
   Migrations ──────────────────────────
   analyze <backup.tar.gz>
@@ -13937,7 +13968,7 @@ exports[`screen: 'help' > en 40 plain 1`] = `
 `;
 
 exports[`screen: 'help' > en 80 color 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migrate, manage and ship on BladeCP from your terminal.
 
@@ -13959,6 +13990,13 @@ exports[`screen: 'help' > en 80 color 1`] = `
   apps <command>              Install apps like WordPress on your servers
   wordpress <command>         Keep the WordPress of a server up to date
   components <command>        See the components a server can run
+
+  GPU, AI models and balance ─────────────────
+  gpu <command>               GPU machines on demand, paid from the balance
+  ai <command>                The BladeCP AI models API: models, keys, usage
+                              and budget
+  balance                     See the balance that pays for GPU and AI models
+  balance entries             List the statement of the balance
 
   Migrations ─────────────────────────────────
   analyze <backup.tar.gz>     See what a cPanel backup holds and what comes to
@@ -14060,77 +14098,82 @@ exports[`screen: 'help' > en 80 color 1`] = `
 19: 2-5 f6366f1 | 7-15 fa78bfa
 20: 2-10 f6366f1 | 12-20 fa78bfa
 21: 2-11 f6366f1 | 13-21 fa78bfa
-23: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
-24: 2-8 f6366f1 | 10-24 fa78bfa
-26: 2-8 f6366f1 | 10-24 fa78bfa
-28: 2-11 f6366f1 | 13-16 f6366f1
-29: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-30: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-31: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
-32: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-33: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
-35: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-36: 2-8 f6366f1 | 10-18 fa78bfa
-40: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
-41: 2-4 f6366f1 | 6-11 fa78bfa
-42: 2-4 f6366f1 | 6-9 f6366f1
-45: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
-46: 2-7 f6366f1
-47: 2-7 f6366f1 | 9-12 f6366f1
-48: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
-49: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
-51: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-52: 2-2 fa78bfa
-53: 4-27 f8b8b98
-54: 2-2 fa78bfa
-55: 4-43 f8b8b98
-56: 2-2 fa78bfa
-57: 4-33 f8b8b98
-58: 2-2 fa78bfa
-59: 4-36 f8b8b98
-60: 2-2 fa78bfa
-61: 4-28 f8b8b98
-63: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-64: 2-7 f6366f1 | 25-75 f8b8b98
-65: 2-10 f6366f1 | 12-16 f6366f1 | 25-69 f8b8b98
-66: 2-7 f6366f1 | 9-21 f6366f1 | 25-45 f8b8b98
-67: 2-8 f6366f1 | 25-73 f8b8b98
-68: 25-30 f8b8b98
-69: 2-10 f6366f1 | 25-39 f8b8b98
-70: 2-4 f6366f1 | 6-11 f6366f1 | 25-33 f8b8b98
-71: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
-73: 14-14 f4b4b62 | 15-15 f4a4a60 | 16-16 f48485e | 17-17 f47475d | 18-18 f45455b | 19-19 f444459 | 20-20 f424257 | 21-21 f414155 | 22-22 f3f3f54 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3b3b4e | 26-26 f39394c | 27-27 f38384a | 28-28 f363649 | 29-29 f353547 | 30-30 f343445 | 31-31 f323243 | 32-32 f313141 | 33-33 f2f2f40 | 34-34 f2e2e3e | 35-35 f2c2c3c | 36-36 f2b2b3a | 37-37 f292938 | 38-38 f282837 | 39-39 f262635 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
-74: 2-16 f6366f1 | 28-70 f8b8b98
-75: 2-16 f6366f1 | 28-58 f8b8b98
-76: 2-16 f6366f1 | 28-78 f8b8b98
-77: 28-50 f8b8b98
-78: 2-19 f6366f1 | 28-72 f8b8b98
-79: 28-42 f8b8b98
-80: 2-24 f6366f1 | 28-68 f8b8b98
-81: 28-58 f8b8b98
-82: 2-15 f6366f1 | 28-75 f8b8b98
-83: 28-46 f8b8b98
-84: 2-9 f6366f1 | 28-65 f8b8b98
-85: 2-12 f6366f1 | 28-75 f8b8b98
-86: 28-39 f8b8b98
-87: 2-3 f6366f1 | 28-71 f8b8b98
-88: 28-35 f8b8b98
-90: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
-91: 4-4 f22c55e | 39-41 fa78bfa
-92: 2-4 fa78bfa | 39-41 fa78bfa
-93: 2-4 fa78bfa | 41-41 ff43f5e
-94: 2-4 fa78bfa | 39-41 feab308
-95: 2-4 fa78bfa | 39-41 feab308
-96: 2-4 fa78bfa | 39-41 ff43f5e
-97: 2-4 fa78bfa
-99: 2-78 fa78bfa
-100: 2-26 fa78bfa
-102: 2-52 f8b8b98
-103: 2-35 f8b8b98"
+23: 29-29 f4b4b62 | 30-30 f48485f | 31-31 f45455b | 32-32 f434358 | 33-33 f404054 | 34-34 f3d3d51 | 35-35 f3a3a4e | 36-36 f38384a | 37-37 f353547 | 38-38 f323243 | 39-39 f2f2f40 | 40-40 f2d2d3c | 41-41 f2a2a39 | 42-42 f272736 | 43-43 f242432 | 44-44 f22222f | 45-45 f1f1f2b
+24: 2-4 f6366f1 | 6-14 fa78bfa
+25: 2-3 f6366f1 | 5-13 fa78bfa
+27: 2-8 f6366f1
+28: 2-8 f6366f1 | 10-16 f6366f1
+30: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
+31: 2-8 f6366f1 | 10-24 fa78bfa
+33: 2-8 f6366f1 | 10-24 fa78bfa
+35: 2-11 f6366f1 | 13-16 f6366f1
+36: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+37: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+38: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
+39: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+40: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
+42: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+43: 2-8 f6366f1 | 10-18 fa78bfa
+47: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
+48: 2-4 f6366f1 | 6-11 fa78bfa
+49: 2-4 f6366f1 | 6-9 f6366f1
+52: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
+53: 2-7 f6366f1
+54: 2-7 f6366f1 | 9-12 f6366f1
+55: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
+56: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
+58: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+59: 2-2 fa78bfa
+60: 4-27 f8b8b98
+61: 2-2 fa78bfa
+62: 4-43 f8b8b98
+63: 2-2 fa78bfa
+64: 4-33 f8b8b98
+65: 2-2 fa78bfa
+66: 4-36 f8b8b98
+67: 2-2 fa78bfa
+68: 4-28 f8b8b98
+70: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+71: 2-7 f6366f1 | 25-75 f8b8b98
+72: 2-10 f6366f1 | 12-16 f6366f1 | 25-69 f8b8b98
+73: 2-7 f6366f1 | 9-21 f6366f1 | 25-45 f8b8b98
+74: 2-8 f6366f1 | 25-73 f8b8b98
+75: 25-30 f8b8b98
+76: 2-10 f6366f1 | 25-39 f8b8b98
+77: 2-4 f6366f1 | 6-11 f6366f1 | 25-33 f8b8b98
+78: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+80: 14-14 f4b4b62 | 15-15 f4a4a60 | 16-16 f48485e | 17-17 f47475d | 18-18 f45455b | 19-19 f444459 | 20-20 f424257 | 21-21 f414155 | 22-22 f3f3f54 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3b3b4e | 26-26 f39394c | 27-27 f38384a | 28-28 f363649 | 29-29 f353547 | 30-30 f343445 | 31-31 f323243 | 32-32 f313141 | 33-33 f2f2f40 | 34-34 f2e2e3e | 35-35 f2c2c3c | 36-36 f2b2b3a | 37-37 f292938 | 38-38 f282837 | 39-39 f262635 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
+81: 2-16 f6366f1 | 28-70 f8b8b98
+82: 2-16 f6366f1 | 28-58 f8b8b98
+83: 2-16 f6366f1 | 28-78 f8b8b98
+84: 28-50 f8b8b98
+85: 2-19 f6366f1 | 28-72 f8b8b98
+86: 28-42 f8b8b98
+87: 2-24 f6366f1 | 28-68 f8b8b98
+88: 28-58 f8b8b98
+89: 2-15 f6366f1 | 28-75 f8b8b98
+90: 28-46 f8b8b98
+91: 2-9 f6366f1 | 28-65 f8b8b98
+92: 2-12 f6366f1 | 28-75 f8b8b98
+93: 28-39 f8b8b98
+94: 2-3 f6366f1 | 28-71 f8b8b98
+95: 28-35 f8b8b98
+97: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
+98: 4-4 f22c55e | 39-41 fa78bfa
+99: 2-4 fa78bfa | 39-41 fa78bfa
+100: 2-4 fa78bfa | 41-41 ff43f5e
+101: 2-4 fa78bfa | 39-41 feab308
+102: 2-4 fa78bfa | 39-41 feab308
+103: 2-4 fa78bfa | 39-41 ff43f5e
+104: 2-4 fa78bfa
+106: 2-78 fa78bfa
+107: 2-26 fa78bfa
+109: 2-52 f8b8b98
+110: 2-35 f8b8b98"
 `;
 
 exports[`screen: 'help' > en 80 plain 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ──────────────────────────────────────────────────────────────────────────────
   Migrate, manage and ship on BladeCP from your terminal.
 
@@ -14152,6 +14195,13 @@ exports[`screen: 'help' > en 80 plain 1`] = `
   apps <command>              Install apps like WordPress on your servers
   wordpress <command>         Keep the WordPress of a server up to date
   components <command>        See the components a server can run
+
+  GPU, AI models and balance ─────────────────
+  gpu <command>               GPU machines on demand, paid from the balance
+  ai <command>                The BladeCP AI models API: models, keys, usage
+                              and budget
+  balance                     See the balance that pays for GPU and AI models
+  balance entries             List the statement of the balance
 
   Migrations ─────────────────────────────────
   analyze <backup.tar.gz>     See what a cPanel backup holds and what comes to
@@ -14237,7 +14287,7 @@ exports[`screen: 'help' > en 80 plain 1`] = `
 `;
 
 exports[`screen: 'help' > en 120 color 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migrate, manage and ship on BladeCP from your terminal.
 
@@ -14258,6 +14308,12 @@ exports[`screen: 'help' > en 120 color 1`] = `
   apps <command>              Install apps like WordPress on your servers
   wordpress <command>         Keep the WordPress of a server up to date
   components <command>        See the components a server can run
+
+  GPU, AI models and balance ─────────────────
+  gpu <command>               GPU machines on demand, paid from the balance
+  ai <command>                The BladeCP AI models API: models, keys, usage and budget
+  balance                     See the balance that pays for GPU and AI models
+  balance entries             List the statement of the balance
 
   Migrations ─────────────────────────────────
   analyze <backup.tar.gz>     See what a cPanel backup holds and what comes to BladeCP, on this
@@ -14350,71 +14406,76 @@ exports[`screen: 'help' > en 120 color 1`] = `
 18: 2-5 f6366f1 | 7-15 fa78bfa
 19: 2-10 f6366f1 | 12-20 fa78bfa
 20: 2-11 f6366f1 | 13-21 fa78bfa
-22: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
-23: 2-8 f6366f1 | 10-24 fa78bfa
-25: 2-8 f6366f1 | 10-24 fa78bfa
-26: 2-11 f6366f1 | 13-16 f6366f1
-27: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-28: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-29: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
-30: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-31: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
-33: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-34: 2-8 f6366f1 | 10-18 fa78bfa
-37: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
-38: 2-4 f6366f1 | 6-11 fa78bfa
-39: 2-4 f6366f1 | 6-9 f6366f1
-41: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
-42: 2-7 f6366f1
-43: 2-7 f6366f1 | 9-12 f6366f1
-44: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
-45: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
-47: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-48: 2-2 fa78bfa
-49: 4-27 f8b8b98
-50: 2-2 fa78bfa
-51: 4-43 f8b8b98
-52: 2-2 fa78bfa
-53: 4-33 f8b8b98
+22: 29-29 f4b4b62 | 30-30 f48485f | 31-31 f45455b | 32-32 f434358 | 33-33 f404054 | 34-34 f3d3d51 | 35-35 f3a3a4e | 36-36 f38384a | 37-37 f353547 | 38-38 f323243 | 39-39 f2f2f40 | 40-40 f2d2d3c | 41-41 f2a2a39 | 42-42 f272736 | 43-43 f242432 | 44-44 f22222f | 45-45 f1f1f2b
+23: 2-4 f6366f1 | 6-14 fa78bfa
+24: 2-3 f6366f1 | 5-13 fa78bfa
+25: 2-8 f6366f1
+26: 2-8 f6366f1 | 10-16 f6366f1
+28: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
+29: 2-8 f6366f1 | 10-24 fa78bfa
+31: 2-8 f6366f1 | 10-24 fa78bfa
+32: 2-11 f6366f1 | 13-16 f6366f1
+33: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+34: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+35: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
+36: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+37: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
+39: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+40: 2-8 f6366f1 | 10-18 fa78bfa
+43: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
+44: 2-4 f6366f1 | 6-11 fa78bfa
+45: 2-4 f6366f1 | 6-9 f6366f1
+47: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
+48: 2-7 f6366f1
+49: 2-7 f6366f1 | 9-12 f6366f1
+50: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
+51: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
+53: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
 54: 2-2 fa78bfa
-55: 4-36 f8b8b98
+55: 4-27 f8b8b98
 56: 2-2 fa78bfa
-57: 4-28 f8b8b98
-59: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-60: 2-7 f6366f1 | 25-75 f8b8b98
-61: 2-10 f6366f1 | 12-16 f6366f1 | 25-69 f8b8b98
-62: 2-7 f6366f1 | 9-21 f6366f1 | 25-45 f8b8b98
-63: 2-8 f6366f1 | 25-80 f8b8b98
-64: 2-10 f6366f1 | 25-39 f8b8b98
-65: 2-4 f6366f1 | 6-11 f6366f1 | 25-33 f8b8b98
-66: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
-68: 14-14 f4b4b62 | 15-15 f4a4a60 | 16-16 f48485e | 17-17 f47475d | 18-18 f45455b | 19-19 f444459 | 20-20 f424257 | 21-21 f414155 | 22-22 f3f3f54 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3b3b4e | 26-26 f39394c | 27-27 f38384a | 28-28 f363649 | 29-29 f353547 | 30-30 f343445 | 31-31 f323243 | 32-32 f313141 | 33-33 f2f2f40 | 34-34 f2e2e3e | 35-35 f2c2c3c | 36-36 f2b2b3a | 37-37 f292938 | 38-38 f282837 | 39-39 f262635 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
-69: 2-16 f6366f1 | 28-70 f8b8b98
-70: 2-16 f6366f1 | 28-58 f8b8b98
-71: 2-16 f6366f1 | 28-93 f8b8b98
-72: 28-35 f8b8b98
-73: 2-19 f6366f1 | 28-88 f8b8b98
-74: 2-24 f6366f1 | 28-93 f8b8b98
-75: 28-33 f8b8b98
-76: 2-15 f6366f1 | 28-95 f8b8b98
-77: 2-9 f6366f1 | 28-65 f8b8b98
-78: 2-12 f6366f1 | 28-88 f8b8b98
-79: 2-3 f6366f1 | 28-80 f8b8b98
-81: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
-82: 4-4 f22c55e | 39-41 fa78bfa
-83: 2-4 fa78bfa | 39-41 fa78bfa
-84: 2-4 fa78bfa | 41-41 ff43f5e
-85: 2-4 fa78bfa | 39-41 feab308
-86: 2-4 fa78bfa | 39-41 feab308
-87: 2-4 fa78bfa | 39-41 ff43f5e
-88: 2-4 fa78bfa
-90: 2-95 fa78bfa
-91: 2-9 fa78bfa
-93: 2-87 f8b8b98"
+57: 4-43 f8b8b98
+58: 2-2 fa78bfa
+59: 4-33 f8b8b98
+60: 2-2 fa78bfa
+61: 4-36 f8b8b98
+62: 2-2 fa78bfa
+63: 4-28 f8b8b98
+65: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+66: 2-7 f6366f1 | 25-75 f8b8b98
+67: 2-10 f6366f1 | 12-16 f6366f1 | 25-69 f8b8b98
+68: 2-7 f6366f1 | 9-21 f6366f1 | 25-45 f8b8b98
+69: 2-8 f6366f1 | 25-80 f8b8b98
+70: 2-10 f6366f1 | 25-39 f8b8b98
+71: 2-4 f6366f1 | 6-11 f6366f1 | 25-33 f8b8b98
+72: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+74: 14-14 f4b4b62 | 15-15 f4a4a60 | 16-16 f48485e | 17-17 f47475d | 18-18 f45455b | 19-19 f444459 | 20-20 f424257 | 21-21 f414155 | 22-22 f3f3f54 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3b3b4e | 26-26 f39394c | 27-27 f38384a | 28-28 f363649 | 29-29 f353547 | 30-30 f343445 | 31-31 f323243 | 32-32 f313141 | 33-33 f2f2f40 | 34-34 f2e2e3e | 35-35 f2c2c3c | 36-36 f2b2b3a | 37-37 f292938 | 38-38 f282837 | 39-39 f262635 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
+75: 2-16 f6366f1 | 28-70 f8b8b98
+76: 2-16 f6366f1 | 28-58 f8b8b98
+77: 2-16 f6366f1 | 28-93 f8b8b98
+78: 28-35 f8b8b98
+79: 2-19 f6366f1 | 28-88 f8b8b98
+80: 2-24 f6366f1 | 28-93 f8b8b98
+81: 28-33 f8b8b98
+82: 2-15 f6366f1 | 28-95 f8b8b98
+83: 2-9 f6366f1 | 28-65 f8b8b98
+84: 2-12 f6366f1 | 28-88 f8b8b98
+85: 2-3 f6366f1 | 28-80 f8b8b98
+87: 13-13 f4b4b62 | 14-14 f4a4a60 | 15-15 f48485e | 16-16 f47475d | 17-17 f45455b | 18-18 f444459 | 19-19 f424257 | 20-20 f414156 | 21-21 f404054 | 22-22 f3e3e52 | 23-23 f3d3d50 | 24-24 f3b3b4f | 25-25 f3a3a4d | 26-26 f38384b | 27-27 f373749 | 28-28 f363648 | 29-29 f343446 | 30-30 f333344 | 31-31 f313142 | 32-32 f303041 | 33-33 f2f2f3f | 34-34 f2d2d3d | 35-35 f2c2c3b | 36-36 f2a2a3a | 37-37 f292938 | 38-38 f272736 | 39-39 f262634 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
+88: 4-4 f22c55e | 39-41 fa78bfa
+89: 2-4 fa78bfa | 39-41 fa78bfa
+90: 2-4 fa78bfa | 41-41 ff43f5e
+91: 2-4 fa78bfa | 39-41 feab308
+92: 2-4 fa78bfa | 39-41 feab308
+93: 2-4 fa78bfa | 39-41 ff43f5e
+94: 2-4 fa78bfa
+96: 2-95 fa78bfa
+97: 2-9 fa78bfa
+99: 2-87 f8b8b98"
 `;
 
 exports[`screen: 'help' > en 120 plain 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ──────────────────────────────────────────────────────────────────────────────
   Migrate, manage and ship on BladeCP from your terminal.
 
@@ -14435,6 +14496,12 @@ exports[`screen: 'help' > en 120 plain 1`] = `
   apps <command>              Install apps like WordPress on your servers
   wordpress <command>         Keep the WordPress of a server up to date
   components <command>        See the components a server can run
+
+  GPU, AI models and balance ─────────────────
+  gpu <command>               GPU machines on demand, paid from the balance
+  ai <command>                The BladeCP AI models API: models, keys, usage and budget
+  balance                     See the balance that pays for GPU and AI models
+  balance entries             List the statement of the balance
 
   Migrations ─────────────────────────────────
   analyze <backup.tar.gz>     See what a cPanel backup holds and what comes to BladeCP, on this
@@ -14511,7 +14578,7 @@ exports[`screen: 'help' > en 120 plain 1`] = `
 `;
 
 exports[`screen: 'help' > es 40 color 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ━━━━━━━━━━━━━━━───────────────────────
   Migra, gestiona y publica en BladeCP
   desde tu terminal.
@@ -14551,6 +14618,19 @@ exports[`screen: 'help' > es 40 color 1`] = `
   components <comando>
     Ver los componentes que puede
     ejecutar un servidor
+
+  GPU, modelos de IA y saldo ──────────
+  gpu <comando>
+    Máquinas de GPU bajo demanda,
+    pagadas con el saldo
+  ai <comando>
+    La API de modelos de IA de BladeCP:
+    modelos, claves, uso y presupuesto
+  balance
+    Ver el saldo que paga GPU y modelos
+    de IA
+  balance entries
+    Listar el extracto del saldo
 
   Migraciones ─────────────────────────
   analyze <backup.tar.gz>
@@ -14711,111 +14791,116 @@ exports[`screen: 'help' > es 40 color 1`] = `
 31: 2-5 f6366f1 | 7-15 fa78bfa
 34: 2-10 f6366f1 | 12-20 fa78bfa
 37: 2-11 f6366f1 | 13-21 fa78bfa
-41: 14-14 f4b4b62 | 15-15 f494960 | 16-16 f47475d | 17-17 f45455b | 18-18 f434359 | 19-19 f424256 | 20-20 f404054 | 21-21 f3e3e52 | 22-22 f3c3c4f | 23-23 f3a3a4d | 24-24 f38384b | 25-25 f363648 | 26-26 f343446 | 27-27 f333344 | 28-28 f313142 | 29-29 f2f2f3f | 30-30 f2d2d3d | 31-31 f2b2b3b | 32-32 f292938 | 33-33 f272736 | 34-34 f252534 | 35-35 f242431 | 36-36 f22222f | 37-37 f20202d | 38-38 f1e1e2a
-42: 2-8 f6366f1 | 10-24 fa78bfa
-46: 2-8 f6366f1 | 10-24 fa78bfa
-49: 2-11 f6366f1 | 13-16 f6366f1
-51: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-54: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-57: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
-60: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-62: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
-65: 9-9 f4b4b62 | 10-10 f494960 | 11-11 f48485e | 12-12 f46465c | 13-13 f45455a | 14-14 f434358 | 15-15 f424256 | 16-16 f404054 | 17-17 f3e3e53 | 18-18 f3d3d51 | 19-19 f3b3b4f | 20-20 f3a3a4d | 21-21 f38384b | 22-22 f373749 | 23-23 f353547 | 24-24 f343445 | 25-25 f323243 | 26-26 f303041 | 27-27 f2f2f3f | 28-28 f2d2d3d | 29-29 f2c2c3b | 30-30 f2a2a39 | 31-31 f292937 | 32-32 f272736 | 33-33 f252534 | 34-34 f242432 | 35-35 f222230 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-66: 2-8 f6366f1 | 10-18 fa78bfa
-72: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
-73: 2-4 f6366f1 | 6-11 fa78bfa
-76: 2-4 f6366f1 | 6-9 f6366f1
-80: 6-6 f4b4b62 | 7-7 f4a4a60 | 8-8 f48485e | 9-9 f47475d | 10-10 f45455b | 11-11 f444459 | 12-12 f424257 | 13-13 f414156 | 14-14 f404054 | 15-15 f3e3e52 | 16-16 f3d3d50 | 17-17 f3b3b4f | 18-18 f3a3a4d | 19-19 f38384b | 20-20 f373749 | 21-21 f363648 | 22-22 f343446 | 23-23 f333344 | 24-24 f313142 | 25-25 f303041 | 26-26 f2f2f3f | 27-27 f2d2d3d | 28-28 f2c2c3b | 29-29 f2a2a3a | 30-30 f292938 | 31-31 f272736 | 32-32 f262634 | 33-33 f252533 | 34-34 f232331 | 35-35 f22222f | 36-36 f20202d | 37-37 f1f1f2c | 38-38 f1d1d2a
-81: 2-7 f6366f1
-84: 2-7 f6366f1 | 9-12 f6366f1
-86: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
-88: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
-91: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-92: 2-2 fa78bfa
-93: 4-34 f8b8b98
-94: 2-2 fa78bfa
-95: 4-31 f8b8b98
-96: 4-23 f8b8b98
-97: 2-2 fa78bfa
-98: 4-26 f8b8b98
-99: 2-2 fa78bfa
-101: 4-32 f8b8b98
-102: 2-2 fa78bfa
-104: 4-31 f8b8b98
-106: 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f414156 | 25-25 f3f3f53 | 26-26 f3c3c50 | 27-27 f3a3a4d | 28-28 f37374a | 29-29 f353547 | 30-30 f323243 | 31-31 f303040 | 32-32 f2d2d3d | 33-33 f2b2b3a | 34-34 f282837 | 35-35 f262634 | 36-36 f232331 | 37-37 f21212e | 38-38 f1e1e2b
-107: 2-7 f6366f1
-108: 4-35 f8b8b98
-109: 4-24 f8b8b98
-110: 2-10 f6366f1 | 12-16 f6366f1
-111: 4-38 f8b8b98
-112: 4-27 f8b8b98
-113: 2-7 f6366f1 | 9-21 f6366f1
-114: 4-25 f8b8b98
-115: 2-8 f6366f1
-116: 4-37 f8b8b98
-117: 4-27 f8b8b98
-118: 2-10 f6366f1
-119: 4-23 f8b8b98
-120: 2-4 f6366f1 | 6-11 f6366f1
-121: 4-19 f8b8b98
-122: 2-4 f6366f1 | 6-14 f6366f1
-123: 4-21 f8b8b98
-125: 10-10 f4b4b62 | 11-11 f494960 | 12-12 f48485e | 13-13 f46465c | 14-14 f45455a | 15-15 f434358 | 16-16 f414156 | 17-17 f404054 | 18-18 f3e3e52 | 19-19 f3c3c50 | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384a | 23-23 f363648 | 24-24 f343446 | 25-25 f333344 | 26-26 f313142 | 27-27 f2f2f40 | 28-28 f2e2e3e | 29-29 f2c2c3c | 30-30 f2b2b3a | 31-31 f292938 | 32-32 f272736 | 33-33 f262634 | 34-34 f242432 | 35-35 f222230 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-126: 2-16 f6366f1
-127: 4-35 f8b8b98
-128: 4-32 f8b8b98
-129: 2-16 f6366f1
-130: 4-33 f8b8b98
-131: 4-13 f8b8b98
-132: 2-16 f6366f1
-133: 4-38 f8b8b98
-134: 4-37 f8b8b98
-135: 4-20 f8b8b98
-136: 2-19 f6366f1
-137: 4-31 f8b8b98
-138: 4-34 f8b8b98
-139: 4-26 f8b8b98
-140: 2-24 f6366f1
-141: 4-33 f8b8b98
-142: 4-36 f8b8b98
-143: 4-9 f8b8b98
-144: 2-15 f6366f1
-145: 4-34 f8b8b98
-146: 4-33 f8b8b98
-147: 4-9 f8b8b98
-148: 2-9 f6366f1
-149: 4-34 f8b8b98
-150: 4-8 f8b8b98
-151: 2-12 f6366f1
-152: 4-36 f8b8b98
-153: 4-34 f8b8b98
-154: 2-3 f6366f1
-155: 4-38 f8b8b98
-156: 4-8 f8b8b98
-158: 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f414156 | 25-25 f3f3f53 | 26-26 f3c3c50 | 27-27 f3a3a4d | 28-28 f37374a | 29-29 f353547 | 30-30 f323243 | 31-31 f303040 | 32-32 f2d2d3d | 33-33 f2b2b3a | 34-34 f282837 | 35-35 f262634 | 36-36 f232331 | 37-37 f21212e | 38-38 f1e1e2b
-159: 4-4 f22c55e
-160: 2-4 fa78bfa
-161: 2-4 fa78bfa
-162: 2-4 fa78bfa
-163: 2-4 fa78bfa
-164: 2-4 fa78bfa
-165: 2-4 fa78bfa
-166: 2-4 fa78bfa
-167: 2-4 fa78bfa
-168: 4-4 ff43f5e
-169: 2-4 feab308
-170: 2-4 feab308
-171: 2-4 ff43f5e
-173: 2-34 fa78bfa
-174: 2-36 fa78bfa
-175: 2-32 fa78bfa
-177: 2-35 f8b8b98
-178: 2-29 f8b8b98
-179: 2-35 f8b8b98"
+41: 29-29 f4b4b62 | 30-30 f46465c | 31-31 f424256 | 32-32 f3d3d51 | 33-33 f38384b | 34-34 f343445 | 35-35 f2f2f3f | 36-36 f2a2a39 | 37-37 f252534 | 38-38 f21212e
+42: 2-4 f6366f1 | 6-14 fa78bfa
+45: 2-3 f6366f1 | 5-13 fa78bfa
+48: 2-8 f6366f1
+51: 2-8 f6366f1 | 10-16 f6366f1
+54: 14-14 f4b4b62 | 15-15 f494960 | 16-16 f47475d | 17-17 f45455b | 18-18 f434359 | 19-19 f424256 | 20-20 f404054 | 21-21 f3e3e52 | 22-22 f3c3c4f | 23-23 f3a3a4d | 24-24 f38384b | 25-25 f363648 | 26-26 f343446 | 27-27 f333344 | 28-28 f313142 | 29-29 f2f2f3f | 30-30 f2d2d3d | 31-31 f2b2b3b | 32-32 f292938 | 33-33 f272736 | 34-34 f252534 | 35-35 f242431 | 36-36 f22222f | 37-37 f20202d | 38-38 f1e1e2a
+55: 2-8 f6366f1 | 10-24 fa78bfa
+59: 2-8 f6366f1 | 10-24 fa78bfa
+62: 2-11 f6366f1 | 13-16 f6366f1
+64: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+67: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+70: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
+73: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+75: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
+78: 9-9 f4b4b62 | 10-10 f494960 | 11-11 f48485e | 12-12 f46465c | 13-13 f45455a | 14-14 f434358 | 15-15 f424256 | 16-16 f404054 | 17-17 f3e3e53 | 18-18 f3d3d51 | 19-19 f3b3b4f | 20-20 f3a3a4d | 21-21 f38384b | 22-22 f373749 | 23-23 f353547 | 24-24 f343445 | 25-25 f323243 | 26-26 f303041 | 27-27 f2f2f3f | 28-28 f2d2d3d | 29-29 f2c2c3b | 30-30 f2a2a39 | 31-31 f292937 | 32-32 f272736 | 33-33 f252534 | 34-34 f242432 | 35-35 f222230 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+79: 2-8 f6366f1 | 10-18 fa78bfa
+85: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
+86: 2-4 f6366f1 | 6-11 fa78bfa
+89: 2-4 f6366f1 | 6-9 f6366f1
+93: 6-6 f4b4b62 | 7-7 f4a4a60 | 8-8 f48485e | 9-9 f47475d | 10-10 f45455b | 11-11 f444459 | 12-12 f424257 | 13-13 f414156 | 14-14 f404054 | 15-15 f3e3e52 | 16-16 f3d3d50 | 17-17 f3b3b4f | 18-18 f3a3a4d | 19-19 f38384b | 20-20 f373749 | 21-21 f363648 | 22-22 f343446 | 23-23 f333344 | 24-24 f313142 | 25-25 f303041 | 26-26 f2f2f3f | 27-27 f2d2d3d | 28-28 f2c2c3b | 29-29 f2a2a3a | 30-30 f292938 | 31-31 f272736 | 32-32 f262634 | 33-33 f252533 | 34-34 f232331 | 35-35 f22222f | 36-36 f20202d | 37-37 f1f1f2c | 38-38 f1d1d2a
+94: 2-7 f6366f1
+97: 2-7 f6366f1 | 9-12 f6366f1
+99: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
+101: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
+104: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+105: 2-2 fa78bfa
+106: 4-34 f8b8b98
+107: 2-2 fa78bfa
+108: 4-31 f8b8b98
+109: 4-23 f8b8b98
+110: 2-2 fa78bfa
+111: 4-26 f8b8b98
+112: 2-2 fa78bfa
+114: 4-32 f8b8b98
+115: 2-2 fa78bfa
+117: 4-31 f8b8b98
+119: 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f414156 | 25-25 f3f3f53 | 26-26 f3c3c50 | 27-27 f3a3a4d | 28-28 f37374a | 29-29 f353547 | 30-30 f323243 | 31-31 f303040 | 32-32 f2d2d3d | 33-33 f2b2b3a | 34-34 f282837 | 35-35 f262634 | 36-36 f232331 | 37-37 f21212e | 38-38 f1e1e2b
+120: 2-7 f6366f1
+121: 4-35 f8b8b98
+122: 4-24 f8b8b98
+123: 2-10 f6366f1 | 12-16 f6366f1
+124: 4-38 f8b8b98
+125: 4-27 f8b8b98
+126: 2-7 f6366f1 | 9-21 f6366f1
+127: 4-25 f8b8b98
+128: 2-8 f6366f1
+129: 4-37 f8b8b98
+130: 4-27 f8b8b98
+131: 2-10 f6366f1
+132: 4-23 f8b8b98
+133: 2-4 f6366f1 | 6-11 f6366f1
+134: 4-19 f8b8b98
+135: 2-4 f6366f1 | 6-14 f6366f1
+136: 4-21 f8b8b98
+138: 10-10 f4b4b62 | 11-11 f494960 | 12-12 f48485e | 13-13 f46465c | 14-14 f45455a | 15-15 f434358 | 16-16 f414156 | 17-17 f404054 | 18-18 f3e3e52 | 19-19 f3c3c50 | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384a | 23-23 f363648 | 24-24 f343446 | 25-25 f333344 | 26-26 f313142 | 27-27 f2f2f40 | 28-28 f2e2e3e | 29-29 f2c2c3c | 30-30 f2b2b3a | 31-31 f292938 | 32-32 f272736 | 33-33 f262634 | 34-34 f242432 | 35-35 f222230 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+139: 2-16 f6366f1
+140: 4-35 f8b8b98
+141: 4-32 f8b8b98
+142: 2-16 f6366f1
+143: 4-33 f8b8b98
+144: 4-13 f8b8b98
+145: 2-16 f6366f1
+146: 4-38 f8b8b98
+147: 4-37 f8b8b98
+148: 4-20 f8b8b98
+149: 2-19 f6366f1
+150: 4-31 f8b8b98
+151: 4-34 f8b8b98
+152: 4-26 f8b8b98
+153: 2-24 f6366f1
+154: 4-33 f8b8b98
+155: 4-36 f8b8b98
+156: 4-9 f8b8b98
+157: 2-15 f6366f1
+158: 4-34 f8b8b98
+159: 4-33 f8b8b98
+160: 4-9 f8b8b98
+161: 2-9 f6366f1
+162: 4-34 f8b8b98
+163: 4-8 f8b8b98
+164: 2-12 f6366f1
+165: 4-36 f8b8b98
+166: 4-34 f8b8b98
+167: 2-3 f6366f1
+168: 4-38 f8b8b98
+169: 4-8 f8b8b98
+171: 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f414156 | 25-25 f3f3f53 | 26-26 f3c3c50 | 27-27 f3a3a4d | 28-28 f37374a | 29-29 f353547 | 30-30 f323243 | 31-31 f303040 | 32-32 f2d2d3d | 33-33 f2b2b3a | 34-34 f282837 | 35-35 f262634 | 36-36 f232331 | 37-37 f21212e | 38-38 f1e1e2b
+172: 4-4 f22c55e
+173: 2-4 fa78bfa
+174: 2-4 fa78bfa
+175: 2-4 fa78bfa
+176: 2-4 fa78bfa
+177: 2-4 fa78bfa
+178: 2-4 fa78bfa
+179: 2-4 fa78bfa
+180: 2-4 fa78bfa
+181: 4-4 ff43f5e
+182: 2-4 feab308
+183: 2-4 feab308
+184: 2-4 ff43f5e
+186: 2-34 fa78bfa
+187: 2-36 fa78bfa
+188: 2-32 fa78bfa
+190: 2-35 f8b8b98
+191: 2-29 f8b8b98
+192: 2-35 f8b8b98"
 `;
 
 exports[`screen: 'help' > es 40 plain 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ──────────────────────────────────────
   Migra, gestiona y publica en BladeCP
   desde tu terminal.
@@ -14855,6 +14940,19 @@ exports[`screen: 'help' > es 40 plain 1`] = `
   components <comando>
     Ver los componentes que puede
     ejecutar un servidor
+
+  GPU, modelos de IA y saldo ──────────
+  gpu <comando>
+    Máquinas de GPU bajo demanda,
+    pagadas con el saldo
+  ai <comando>
+    La API de modelos de IA de BladeCP:
+    modelos, claves, uso y presupuesto
+  balance
+    Ver el saldo que paga GPU y modelos
+    de IA
+  balance entries
+    Listar el extracto del saldo
 
   Migraciones ─────────────────────────
   analyze <backup.tar.gz>
@@ -14998,7 +15096,7 @@ exports[`screen: 'help' > es 40 plain 1`] = `
 `;
 
 exports[`screen: 'help' > es 80 color 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migra, gestiona y publica en BladeCP desde tu terminal.
 
@@ -15023,6 +15121,14 @@ exports[`screen: 'help' > es 80 color 1`] = `
   wordpress <comando>         Mantener al día el WordPress de un servidor
   components <comando>        Ver los componentes que puede ejecutar un
                               servidor
+
+  GPU, modelos de IA y saldo ─────────────────
+  gpu <comando>               Máquinas de GPU bajo demanda, pagadas con el
+                              saldo
+  ai <comando>                La API de modelos de IA de BladeCP: modelos,
+                              claves, uso y presupuesto
+  balance                     Ver el saldo que paga GPU y modelos de IA
+  balance entries             Listar el extracto del saldo
 
   Migraciones ────────────────────────────────
   analyze <backup.tar.gz>     Ver qué tiene un respaldo de cPanel y qué llega a
@@ -15127,78 +15233,83 @@ exports[`screen: 'help' > es 80 color 1`] = `
 21: 2-5 f6366f1 | 7-15 fa78bfa
 22: 2-10 f6366f1 | 12-20 fa78bfa
 23: 2-11 f6366f1 | 13-21 fa78bfa
-26: 14-14 f4b4b62 | 15-15 f4a4a60 | 16-16 f48485e | 17-17 f47475d | 18-18 f45455b | 19-19 f444459 | 20-20 f424257 | 21-21 f414155 | 22-22 f3f3f54 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3b3b4e | 26-26 f39394c | 27-27 f38384a | 28-28 f363649 | 29-29 f353547 | 30-30 f343445 | 31-31 f323243 | 32-32 f313141 | 33-33 f2f2f40 | 34-34 f2e2e3e | 35-35 f2c2c3c | 36-36 f2b2b3a | 37-37 f292938 | 38-38 f282837 | 39-39 f262635 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
-27: 2-8 f6366f1 | 10-24 fa78bfa
-29: 2-8 f6366f1 | 10-24 fa78bfa
-31: 2-11 f6366f1 | 13-16 f6366f1
-32: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-33: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-34: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
-36: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-37: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
-39: 9-9 f4b4b62 | 10-10 f4a4a60 | 11-11 f48485f | 12-12 f47475d | 13-13 f46465c | 14-14 f45455a | 15-15 f434359 | 16-16 f424257 | 17-17 f414155 | 18-18 f404054 | 19-19 f3e3e52 | 20-20 f3d3d51 | 21-21 f3c3c4f | 22-22 f3a3a4e | 23-23 f39394c | 24-24 f38384a | 25-25 f373749 | 26-26 f353547 | 27-27 f343446 | 28-28 f333344 | 29-29 f323243 | 30-30 f303041 | 31-31 f2f2f40 | 32-32 f2e2e3e | 33-33 f2d2d3c | 34-34 f2b2b3b | 35-35 f2a2a39 | 36-36 f292938 | 37-37 f272736 | 38-38 f262635 | 39-39 f252533 | 40-40 f242431 | 41-41 f222230 | 42-42 f21212e | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-40: 2-8 f6366f1 | 10-18 fa78bfa
-44: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-45: 2-4 f6366f1 | 6-11 fa78bfa
-47: 2-4 f6366f1 | 6-9 f6366f1
-50: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
-51: 2-7 f6366f1
-52: 2-7 f6366f1 | 9-12 f6366f1
-53: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
-54: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
-56: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-57: 2-2 fa78bfa
-58: 4-34 f8b8b98
-59: 2-2 fa78bfa
-60: 4-52 f8b8b98
-61: 2-2 fa78bfa
-62: 4-26 f8b8b98
-63: 2-2 fa78bfa
-64: 4-32 f8b8b98
+26: 29-29 f4b4b62 | 30-30 f48485f | 31-31 f45455b | 32-32 f434358 | 33-33 f404054 | 34-34 f3d3d51 | 35-35 f3a3a4e | 36-36 f38384a | 37-37 f353547 | 38-38 f323243 | 39-39 f2f2f40 | 40-40 f2d2d3c | 41-41 f2a2a39 | 42-42 f272736 | 43-43 f242432 | 44-44 f22222f | 45-45 f1f1f2b
+27: 2-4 f6366f1 | 6-14 fa78bfa
+29: 2-3 f6366f1 | 5-13 fa78bfa
+31: 2-8 f6366f1
+32: 2-8 f6366f1 | 10-16 f6366f1
+34: 14-14 f4b4b62 | 15-15 f4a4a60 | 16-16 f48485e | 17-17 f47475d | 18-18 f45455b | 19-19 f444459 | 20-20 f424257 | 21-21 f414155 | 22-22 f3f3f54 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3b3b4e | 26-26 f39394c | 27-27 f38384a | 28-28 f363649 | 29-29 f353547 | 30-30 f343445 | 31-31 f323243 | 32-32 f313141 | 33-33 f2f2f40 | 34-34 f2e2e3e | 35-35 f2c2c3c | 36-36 f2b2b3a | 37-37 f292938 | 38-38 f282837 | 39-39 f262635 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
+35: 2-8 f6366f1 | 10-24 fa78bfa
+37: 2-8 f6366f1 | 10-24 fa78bfa
+39: 2-11 f6366f1 | 13-16 f6366f1
+40: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+41: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+42: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
+44: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+45: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
+47: 9-9 f4b4b62 | 10-10 f4a4a60 | 11-11 f48485f | 12-12 f47475d | 13-13 f46465c | 14-14 f45455a | 15-15 f434359 | 16-16 f424257 | 17-17 f414155 | 18-18 f404054 | 19-19 f3e3e52 | 20-20 f3d3d51 | 21-21 f3c3c4f | 22-22 f3a3a4e | 23-23 f39394c | 24-24 f38384a | 25-25 f373749 | 26-26 f353547 | 27-27 f343446 | 28-28 f333344 | 29-29 f323243 | 30-30 f303041 | 31-31 f2f2f40 | 32-32 f2e2e3e | 33-33 f2d2d3c | 34-34 f2b2b3b | 35-35 f2a2a39 | 36-36 f292938 | 37-37 f272736 | 38-38 f262635 | 39-39 f252533 | 40-40 f242431 | 41-41 f222230 | 42-42 f21212e | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+48: 2-8 f6366f1 | 10-18 fa78bfa
+52: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+53: 2-4 f6366f1 | 6-11 fa78bfa
+55: 2-4 f6366f1 | 6-9 f6366f1
+58: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
+59: 2-7 f6366f1
+60: 2-7 f6366f1 | 9-12 f6366f1
+61: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
+62: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
+64: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
 65: 2-2 fa78bfa
-66: 4-31 f8b8b98
-68: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
-69: 2-7 f6366f1 | 25-78 f8b8b98
-70: 2-10 f6366f1 | 12-16 f6366f1 | 25-59 f8b8b98
-71: 25-48 f8b8b98
-72: 2-7 f6366f1 | 9-21 f6366f1 | 25-46 f8b8b98
-73: 2-8 f6366f1 | 25-74 f8b8b98
-74: 25-32 f8b8b98
-75: 2-10 f6366f1 | 25-44 f8b8b98
-76: 2-4 f6366f1 | 6-11 f6366f1 | 25-40 f8b8b98
-77: 2-4 f6366f1 | 6-14 f6366f1 | 25-42 f8b8b98
-79: 10-10 f4b4b62 | 11-11 f4a4a60 | 12-12 f48485f | 13-13 f47475d | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f424257 | 18-18 f414155 | 19-19 f3f3f54 | 20-20 f3e3e52 | 21-21 f3d3d50 | 22-22 f3b3b4f | 23-23 f3a3a4d | 24-24 f39394b | 25-25 f37374a | 26-26 f363648 | 27-27 f353547 | 28-28 f343445 | 29-29 f323243 | 30-30 f313142 | 31-31 f303040 | 32-32 f2e2e3f | 33-33 f2d2d3d | 34-34 f2c2c3b | 35-35 f2a2a3a | 36-36 f292938 | 37-37 f282837 | 38-38 f262635 | 39-39 f252533 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212e | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-80: 2-16 f6366f1 | 28-73 f8b8b98
-81: 28-42 f8b8b98
-82: 2-16 f6366f1 | 28-68 f8b8b98
-83: 2-16 f6366f1 | 28-75 f8b8b98
-84: 28-66 f8b8b98
-85: 2-19 f6366f1 | 28-69 f8b8b98
-86: 28-68 f8b8b98
-87: 2-24 f6366f1 | 28-63 f8b8b98
-88: 28-61 f8b8b98
-89: 2-15 f6366f1 | 28-74 f8b8b98
-90: 28-48 f8b8b98
-91: 2-9 f6366f1 | 28-64 f8b8b98
-92: 2-12 f6366f1 | 28-78 f8b8b98
-93: 28-40 f8b8b98
-94: 2-3 f6366f1 | 28-68 f8b8b98
-96: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
-97: 4-4 f22c55e | 39-41 fa78bfa
-98: 2-4 fa78bfa | 39-41 fa78bfa
-99: 2-4 fa78bfa | 41-41 ff43f5e
-100: 2-4 fa78bfa | 39-41 feab308
-101: 2-4 fa78bfa | 39-41 feab308
-102: 2-4 fa78bfa | 39-41 ff43f5e
-103: 2-4 fa78bfa
-105: 2-76 fa78bfa
-106: 2-26 fa78bfa
-108: 2-64 f8b8b98
-109: 2-35 f8b8b98"
+66: 4-34 f8b8b98
+67: 2-2 fa78bfa
+68: 4-52 f8b8b98
+69: 2-2 fa78bfa
+70: 4-26 f8b8b98
+71: 2-2 fa78bfa
+72: 4-32 f8b8b98
+73: 2-2 fa78bfa
+74: 4-31 f8b8b98
+76: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
+77: 2-7 f6366f1 | 25-78 f8b8b98
+78: 2-10 f6366f1 | 12-16 f6366f1 | 25-59 f8b8b98
+79: 25-48 f8b8b98
+80: 2-7 f6366f1 | 9-21 f6366f1 | 25-46 f8b8b98
+81: 2-8 f6366f1 | 25-74 f8b8b98
+82: 25-32 f8b8b98
+83: 2-10 f6366f1 | 25-44 f8b8b98
+84: 2-4 f6366f1 | 6-11 f6366f1 | 25-40 f8b8b98
+85: 2-4 f6366f1 | 6-14 f6366f1 | 25-42 f8b8b98
+87: 10-10 f4b4b62 | 11-11 f4a4a60 | 12-12 f48485f | 13-13 f47475d | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f424257 | 18-18 f414155 | 19-19 f3f3f54 | 20-20 f3e3e52 | 21-21 f3d3d50 | 22-22 f3b3b4f | 23-23 f3a3a4d | 24-24 f39394b | 25-25 f37374a | 26-26 f363648 | 27-27 f353547 | 28-28 f343445 | 29-29 f323243 | 30-30 f313142 | 31-31 f303040 | 32-32 f2e2e3f | 33-33 f2d2d3d | 34-34 f2c2c3b | 35-35 f2a2a3a | 36-36 f292938 | 37-37 f282837 | 38-38 f262635 | 39-39 f252533 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212e | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+88: 2-16 f6366f1 | 28-73 f8b8b98
+89: 28-42 f8b8b98
+90: 2-16 f6366f1 | 28-68 f8b8b98
+91: 2-16 f6366f1 | 28-75 f8b8b98
+92: 28-66 f8b8b98
+93: 2-19 f6366f1 | 28-69 f8b8b98
+94: 28-68 f8b8b98
+95: 2-24 f6366f1 | 28-63 f8b8b98
+96: 28-61 f8b8b98
+97: 2-15 f6366f1 | 28-74 f8b8b98
+98: 28-48 f8b8b98
+99: 2-9 f6366f1 | 28-64 f8b8b98
+100: 2-12 f6366f1 | 28-78 f8b8b98
+101: 28-40 f8b8b98
+102: 2-3 f6366f1 | 28-68 f8b8b98
+104: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
+105: 4-4 f22c55e | 39-41 fa78bfa
+106: 2-4 fa78bfa | 39-41 fa78bfa
+107: 2-4 fa78bfa | 41-41 ff43f5e
+108: 2-4 fa78bfa | 39-41 feab308
+109: 2-4 fa78bfa | 39-41 feab308
+110: 2-4 fa78bfa | 39-41 ff43f5e
+111: 2-4 fa78bfa
+113: 2-76 fa78bfa
+114: 2-26 fa78bfa
+116: 2-64 f8b8b98
+117: 2-35 f8b8b98"
 `;
 
 exports[`screen: 'help' > es 80 plain 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ──────────────────────────────────────────────────────────────────────────────
   Migra, gestiona y publica en BladeCP desde tu terminal.
 
@@ -15223,6 +15334,14 @@ exports[`screen: 'help' > es 80 plain 1`] = `
   wordpress <comando>         Mantener al día el WordPress de un servidor
   components <comando>        Ver los componentes que puede ejecutar un
                               servidor
+
+  GPU, modelos de IA y saldo ─────────────────
+  gpu <comando>               Máquinas de GPU bajo demanda, pagadas con el
+                              saldo
+  ai <comando>                La API de modelos de IA de BladeCP: modelos,
+                              claves, uso y presupuesto
+  balance                     Ver el saldo que paga GPU y modelos de IA
+  balance entries             Listar el extracto del saldo
 
   Migraciones ────────────────────────────────
   analyze <backup.tar.gz>     Ver qué tiene un respaldo de cPanel y qué llega a
@@ -15311,7 +15430,7 @@ exports[`screen: 'help' > es 80 plain 1`] = `
 `;
 
 exports[`screen: 'help' > es 120 color 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migra, gestiona y publica en BladeCP desde tu terminal.
 
@@ -15332,6 +15451,13 @@ exports[`screen: 'help' > es 120 color 1`] = `
   apps <comando>              Instalar apps como WordPress en tus servidores
   wordpress <comando>         Mantener al día el WordPress de un servidor
   components <comando>        Ver los componentes que puede ejecutar un servidor
+
+  GPU, modelos de IA y saldo ─────────────────
+  gpu <comando>               Máquinas de GPU bajo demanda, pagadas con el saldo
+  ai <comando>                La API de modelos de IA de BladeCP: modelos, claves, uso y
+                              presupuesto
+  balance                     Ver el saldo que paga GPU y modelos de IA
+  balance entries             Listar el extracto del saldo
 
   Migraciones ────────────────────────────────
   analyze <backup.tar.gz>     Ver qué tiene un respaldo de cPanel y qué llega a BladeCP, en este
@@ -15425,72 +15551,77 @@ exports[`screen: 'help' > es 120 color 1`] = `
 18: 2-5 f6366f1 | 7-15 fa78bfa
 19: 2-10 f6366f1 | 12-20 fa78bfa
 20: 2-11 f6366f1 | 13-21 fa78bfa
-22: 14-14 f4b4b62 | 15-15 f4a4a60 | 16-16 f48485e | 17-17 f47475d | 18-18 f45455b | 19-19 f444459 | 20-20 f424257 | 21-21 f414155 | 22-22 f3f3f54 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3b3b4e | 26-26 f39394c | 27-27 f38384a | 28-28 f363649 | 29-29 f353547 | 30-30 f343445 | 31-31 f323243 | 32-32 f313141 | 33-33 f2f2f40 | 34-34 f2e2e3e | 35-35 f2c2c3c | 36-36 f2b2b3a | 37-37 f292938 | 38-38 f282837 | 39-39 f262635 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
-23: 2-8 f6366f1 | 10-24 fa78bfa
-25: 2-8 f6366f1 | 10-24 fa78bfa
-26: 2-11 f6366f1 | 13-16 f6366f1
-27: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-28: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-29: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
-30: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-31: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
-33: 9-9 f4b4b62 | 10-10 f4a4a60 | 11-11 f48485f | 12-12 f47475d | 13-13 f46465c | 14-14 f45455a | 15-15 f434359 | 16-16 f424257 | 17-17 f414155 | 18-18 f404054 | 19-19 f3e3e52 | 20-20 f3d3d51 | 21-21 f3c3c4f | 22-22 f3a3a4e | 23-23 f39394c | 24-24 f38384a | 25-25 f373749 | 26-26 f353547 | 27-27 f343446 | 28-28 f333344 | 29-29 f323243 | 30-30 f303041 | 31-31 f2f2f40 | 32-32 f2e2e3e | 33-33 f2d2d3c | 34-34 f2b2b3b | 35-35 f2a2a39 | 36-36 f292938 | 37-37 f272736 | 38-38 f262635 | 39-39 f252533 | 40-40 f242431 | 41-41 f222230 | 42-42 f21212e | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-34: 2-8 f6366f1 | 10-18 fa78bfa
-37: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-38: 2-4 f6366f1 | 6-11 fa78bfa
-39: 2-4 f6366f1 | 6-9 f6366f1
-41: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
-42: 2-7 f6366f1
-43: 2-7 f6366f1 | 9-12 f6366f1
-44: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
-45: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
-47: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-48: 2-2 fa78bfa
-49: 4-34 f8b8b98
-50: 2-2 fa78bfa
-51: 4-52 f8b8b98
-52: 2-2 fa78bfa
-53: 4-26 f8b8b98
-54: 2-2 fa78bfa
-55: 4-32 f8b8b98
-56: 2-2 fa78bfa
-57: 4-31 f8b8b98
-59: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
-60: 2-7 f6366f1 | 25-78 f8b8b98
-61: 2-10 f6366f1 | 12-16 f6366f1 | 25-84 f8b8b98
-62: 2-7 f6366f1 | 9-21 f6366f1 | 25-46 f8b8b98
-63: 2-8 f6366f1 | 25-83 f8b8b98
-64: 2-10 f6366f1 | 25-44 f8b8b98
-65: 2-4 f6366f1 | 6-11 f6366f1 | 25-40 f8b8b98
-66: 2-4 f6366f1 | 6-14 f6366f1 | 25-42 f8b8b98
-68: 10-10 f4b4b62 | 11-11 f4a4a60 | 12-12 f48485f | 13-13 f47475d | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f424257 | 18-18 f414155 | 19-19 f3f3f54 | 20-20 f3e3e52 | 21-21 f3d3d50 | 22-22 f3b3b4f | 23-23 f3a3a4d | 24-24 f39394b | 25-25 f37374a | 26-26 f363648 | 27-27 f353547 | 28-28 f343445 | 29-29 f323243 | 30-30 f313142 | 31-31 f303040 | 32-32 f2e2e3f | 33-33 f2d2d3d | 34-34 f2c2c3b | 35-35 f2a2a3a | 36-36 f292938 | 37-37 f282837 | 38-38 f262635 | 39-39 f252533 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212e | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-69: 2-16 f6366f1 | 28-89 f8b8b98
-70: 2-16 f6366f1 | 28-68 f8b8b98
-71: 2-16 f6366f1 | 28-97 f8b8b98
-72: 28-44 f8b8b98
-73: 2-19 f6366f1 | 28-96 f8b8b98
-74: 28-41 f8b8b98
-75: 2-24 f6366f1 | 28-98 f8b8b98
-76: 2-15 f6366f1 | 28-96 f8b8b98
-77: 2-9 f6366f1 | 28-64 f8b8b98
-78: 2-12 f6366f1 | 28-92 f8b8b98
-79: 2-3 f6366f1 | 28-68 f8b8b98
-81: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
-82: 4-4 f22c55e | 39-41 fa78bfa
-83: 2-4 fa78bfa | 39-41 fa78bfa
-84: 2-4 fa78bfa | 41-41 ff43f5e
-85: 2-4 fa78bfa | 39-41 feab308
-86: 2-4 fa78bfa | 39-41 feab308
-87: 2-4 fa78bfa | 39-41 ff43f5e
-88: 2-4 fa78bfa
-90: 2-91 fa78bfa
-91: 2-11 fa78bfa
-93: 2-64 f8b8b98
-94: 2-35 f8b8b98"
+22: 29-29 f4b4b62 | 30-30 f48485f | 31-31 f45455b | 32-32 f434358 | 33-33 f404054 | 34-34 f3d3d51 | 35-35 f3a3a4e | 36-36 f38384a | 37-37 f353547 | 38-38 f323243 | 39-39 f2f2f40 | 40-40 f2d2d3c | 41-41 f2a2a39 | 42-42 f272736 | 43-43 f242432 | 44-44 f22222f | 45-45 f1f1f2b
+23: 2-4 f6366f1 | 6-14 fa78bfa
+24: 2-3 f6366f1 | 5-13 fa78bfa
+26: 2-8 f6366f1
+27: 2-8 f6366f1 | 10-16 f6366f1
+29: 14-14 f4b4b62 | 15-15 f4a4a60 | 16-16 f48485e | 17-17 f47475d | 18-18 f45455b | 19-19 f444459 | 20-20 f424257 | 21-21 f414155 | 22-22 f3f3f54 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3b3b4e | 26-26 f39394c | 27-27 f38384a | 28-28 f363649 | 29-29 f353547 | 30-30 f343445 | 31-31 f323243 | 32-32 f313141 | 33-33 f2f2f40 | 34-34 f2e2e3e | 35-35 f2c2c3c | 36-36 f2b2b3a | 37-37 f292938 | 38-38 f282837 | 39-39 f262635 | 40-40 f252533 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2c | 45-45 f1d1d2a
+30: 2-8 f6366f1 | 10-24 fa78bfa
+32: 2-8 f6366f1 | 10-24 fa78bfa
+33: 2-11 f6366f1 | 13-16 f6366f1
+34: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+35: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+36: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
+37: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+38: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
+40: 9-9 f4b4b62 | 10-10 f4a4a60 | 11-11 f48485f | 12-12 f47475d | 13-13 f46465c | 14-14 f45455a | 15-15 f434359 | 16-16 f424257 | 17-17 f414155 | 18-18 f404054 | 19-19 f3e3e52 | 20-20 f3d3d51 | 21-21 f3c3c4f | 22-22 f3a3a4e | 23-23 f39394c | 24-24 f38384a | 25-25 f373749 | 26-26 f353547 | 27-27 f343446 | 28-28 f333344 | 29-29 f323243 | 30-30 f303041 | 31-31 f2f2f40 | 32-32 f2e2e3e | 33-33 f2d2d3c | 34-34 f2b2b3b | 35-35 f2a2a39 | 36-36 f292938 | 37-37 f272736 | 38-38 f262635 | 39-39 f252533 | 40-40 f242431 | 41-41 f222230 | 42-42 f21212e | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+41: 2-8 f6366f1 | 10-18 fa78bfa
+44: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+45: 2-4 f6366f1 | 6-11 fa78bfa
+46: 2-4 f6366f1 | 6-9 f6366f1
+48: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
+49: 2-7 f6366f1
+50: 2-7 f6366f1 | 9-12 f6366f1
+51: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
+52: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
+54: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+55: 2-2 fa78bfa
+56: 4-34 f8b8b98
+57: 2-2 fa78bfa
+58: 4-52 f8b8b98
+59: 2-2 fa78bfa
+60: 4-26 f8b8b98
+61: 2-2 fa78bfa
+62: 4-32 f8b8b98
+63: 2-2 fa78bfa
+64: 4-31 f8b8b98
+66: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
+67: 2-7 f6366f1 | 25-78 f8b8b98
+68: 2-10 f6366f1 | 12-16 f6366f1 | 25-84 f8b8b98
+69: 2-7 f6366f1 | 9-21 f6366f1 | 25-46 f8b8b98
+70: 2-8 f6366f1 | 25-83 f8b8b98
+71: 2-10 f6366f1 | 25-44 f8b8b98
+72: 2-4 f6366f1 | 6-11 f6366f1 | 25-40 f8b8b98
+73: 2-4 f6366f1 | 6-14 f6366f1 | 25-42 f8b8b98
+75: 10-10 f4b4b62 | 11-11 f4a4a60 | 12-12 f48485f | 13-13 f47475d | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f424257 | 18-18 f414155 | 19-19 f3f3f54 | 20-20 f3e3e52 | 21-21 f3d3d50 | 22-22 f3b3b4f | 23-23 f3a3a4d | 24-24 f39394b | 25-25 f37374a | 26-26 f363648 | 27-27 f353547 | 28-28 f343445 | 29-29 f323243 | 30-30 f313142 | 31-31 f303040 | 32-32 f2e2e3f | 33-33 f2d2d3d | 34-34 f2c2c3b | 35-35 f2a2a3a | 36-36 f292938 | 37-37 f282837 | 38-38 f262635 | 39-39 f252533 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212e | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+76: 2-16 f6366f1 | 28-89 f8b8b98
+77: 2-16 f6366f1 | 28-68 f8b8b98
+78: 2-16 f6366f1 | 28-97 f8b8b98
+79: 28-44 f8b8b98
+80: 2-19 f6366f1 | 28-96 f8b8b98
+81: 28-41 f8b8b98
+82: 2-24 f6366f1 | 28-98 f8b8b98
+83: 2-15 f6366f1 | 28-96 f8b8b98
+84: 2-9 f6366f1 | 28-64 f8b8b98
+85: 2-12 f6366f1 | 28-92 f8b8b98
+86: 2-3 f6366f1 | 28-68 f8b8b98
+88: 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
+89: 4-4 f22c55e | 39-41 fa78bfa
+90: 2-4 fa78bfa | 39-41 fa78bfa
+91: 2-4 fa78bfa | 41-41 ff43f5e
+92: 2-4 fa78bfa | 39-41 feab308
+93: 2-4 fa78bfa | 39-41 feab308
+94: 2-4 fa78bfa | 39-41 ff43f5e
+95: 2-4 fa78bfa
+97: 2-91 fa78bfa
+98: 2-11 fa78bfa
+100: 2-64 f8b8b98
+101: 2-35 f8b8b98"
 `;
 
 exports[`screen: 'help' > es 120 plain 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ──────────────────────────────────────────────────────────────────────────────
   Migra, gestiona y publica en BladeCP desde tu terminal.
 
@@ -15511,6 +15642,13 @@ exports[`screen: 'help' > es 120 plain 1`] = `
   apps <comando>              Instalar apps como WordPress en tus servidores
   wordpress <comando>         Mantener al día el WordPress de un servidor
   components <comando>        Ver los componentes que puede ejecutar un servidor
+
+  GPU, modelos de IA y saldo ─────────────────
+  gpu <comando>               Máquinas de GPU bajo demanda, pagadas con el saldo
+  ai <comando>                La API de modelos de IA de BladeCP: modelos, claves, uso y
+                              presupuesto
+  balance                     Ver el saldo que paga GPU y modelos de IA
+  balance entries             Listar el extracto del saldo
 
   Migraciones ────────────────────────────────
   analyze <backup.tar.gz>     Ver qué tiene un respaldo de cPanel y qué llega a BladeCP, en este
@@ -15588,7 +15726,7 @@ exports[`screen: 'help' > es 120 plain 1`] = `
 `;
 
 exports[`screen: 'help' > pt-BR 40 color 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ━━━━━━━━━━━━━━━───────────────────────
   Migre, gerencie e publique na BladeCP
   direto do terminal.
@@ -15628,6 +15766,19 @@ exports[`screen: 'help' > pt-BR 40 color 1`] = `
   components <comando>
     Ver os componentes que um servidor
     pode rodar
+
+  GPU, modelos de IA e saldo ──────────
+  gpu <comando>
+    Máquinas de GPU sob demanda, pagas
+    pelo saldo
+  ai <comando>
+    A API de modelos de IA da BladeCP:
+    modelos, chaves, uso e orçamento
+  balance
+    Ver o saldo que paga GPU e modelos
+    de IA
+  balance entries
+    Listar o extrato do saldo
 
   Migrações ───────────────────────────
   analyze <backup.tar.gz>
@@ -15785,108 +15936,113 @@ exports[`screen: 'help' > pt-BR 40 color 1`] = `
 31: 2-5 f6366f1 | 7-15 fa78bfa
 34: 2-10 f6366f1 | 12-20 fa78bfa
 37: 2-11 f6366f1 | 13-21 fa78bfa
-41: 12-12 f4b4b62 | 13-13 f494960 | 14-14 f48485e | 15-15 f46465c | 16-16 f444459 | 17-17 f424257 | 18-18 f414155 | 19-19 f3f3f53 | 20-20 f3d3d51 | 21-21 f3b3b4f | 22-22 f3a3a4d | 23-23 f38384a | 24-24 f363648 | 25-25 f343446 | 26-26 f333344 | 27-27 f313142 | 28-28 f2f2f40 | 29-29 f2d2d3d | 30-30 f2c2c3b | 31-31 f2a2a39 | 32-32 f282837 | 33-33 f262635 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-42: 2-8 f6366f1 | 10-24 fa78bfa
-46: 2-8 f6366f1 | 10-24 fa78bfa
-49: 2-11 f6366f1 | 13-16 f6366f1
-51: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-54: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-56: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
-59: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-61: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
-65: 12-12 f4b4b62 | 13-13 f494960 | 14-14 f48485e | 15-15 f46465c | 16-16 f444459 | 17-17 f424257 | 18-18 f414155 | 19-19 f3f3f53 | 20-20 f3d3d51 | 21-21 f3b3b4f | 22-22 f3a3a4d | 23-23 f38384a | 24-24 f363648 | 25-25 f343446 | 26-26 f333344 | 27-27 f313142 | 28-28 f2f2f40 | 29-29 f2d2d3d | 30-30 f2c2c3b | 31-31 f2a2a39 | 32-32 f282837 | 33-33 f262635 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-66: 2-8 f6366f1 | 10-18 fa78bfa
-72: 12-12 f4b4b62 | 13-13 f494960 | 14-14 f48485e | 15-15 f46465c | 16-16 f444459 | 17-17 f424257 | 18-18 f414155 | 19-19 f3f3f53 | 20-20 f3d3d51 | 21-21 f3b3b4f | 22-22 f3a3a4d | 23-23 f38384a | 24-24 f363648 | 25-25 f343446 | 26-26 f333344 | 27-27 f313142 | 28-28 f2f2f40 | 29-29 f2d2d3d | 30-30 f2c2c3b | 31-31 f2a2a39 | 32-32 f282837 | 33-33 f262635 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-73: 2-4 f6366f1 | 6-11 fa78bfa
-76: 2-4 f6366f1 | 6-9 f6366f1
-80: 6-6 f4b4b62 | 7-7 f4a4a60 | 8-8 f48485e | 9-9 f47475d | 10-10 f45455b | 11-11 f444459 | 12-12 f424257 | 13-13 f414156 | 14-14 f404054 | 15-15 f3e3e52 | 16-16 f3d3d50 | 17-17 f3b3b4f | 18-18 f3a3a4d | 19-19 f38384b | 20-20 f373749 | 21-21 f363648 | 22-22 f343446 | 23-23 f333344 | 24-24 f313142 | 25-25 f303041 | 26-26 f2f2f3f | 27-27 f2d2d3d | 28-28 f2c2c3b | 29-29 f2a2a3a | 30-30 f292938 | 31-31 f272736 | 32-32 f262634 | 33-33 f252533 | 34-34 f232331 | 35-35 f22222f | 36-36 f20202d | 37-37 f1f1f2c | 38-38 f1d1d2a
-81: 2-7 f6366f1
-84: 2-7 f6366f1 | 9-12 f6366f1
-86: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
-88: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
-91: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-92: 2-2 fa78bfa
-93: 4-24 f8b8b98
-94: 2-2 fa78bfa
-95: 4-38 f8b8b98
-96: 4-15 f8b8b98
-97: 2-2 fa78bfa
-98: 4-26 f8b8b98
-99: 2-2 fa78bfa
-101: 4-32 f8b8b98
-102: 2-2 fa78bfa
-104: 4-34 f8b8b98
-106: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
-107: 2-7 f6366f1
-108: 4-35 f8b8b98
-109: 4-25 f8b8b98
-110: 2-10 f6366f1 | 12-16 f6366f1
+41: 29-29 f4b4b62 | 30-30 f46465c | 31-31 f424256 | 32-32 f3d3d51 | 33-33 f38384b | 34-34 f343445 | 35-35 f2f2f3f | 36-36 f2a2a39 | 37-37 f252534 | 38-38 f21212e
+42: 2-4 f6366f1 | 6-14 fa78bfa
+45: 2-3 f6366f1 | 5-13 fa78bfa
+48: 2-8 f6366f1
+51: 2-8 f6366f1 | 10-16 f6366f1
+54: 12-12 f4b4b62 | 13-13 f494960 | 14-14 f48485e | 15-15 f46465c | 16-16 f444459 | 17-17 f424257 | 18-18 f414155 | 19-19 f3f3f53 | 20-20 f3d3d51 | 21-21 f3b3b4f | 22-22 f3a3a4d | 23-23 f38384a | 24-24 f363648 | 25-25 f343446 | 26-26 f333344 | 27-27 f313142 | 28-28 f2f2f40 | 29-29 f2d2d3d | 30-30 f2c2c3b | 31-31 f2a2a39 | 32-32 f282837 | 33-33 f262635 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+55: 2-8 f6366f1 | 10-24 fa78bfa
+59: 2-8 f6366f1 | 10-24 fa78bfa
+62: 2-11 f6366f1 | 13-16 f6366f1
+64: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+67: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+69: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
+72: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+74: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
+78: 12-12 f4b4b62 | 13-13 f494960 | 14-14 f48485e | 15-15 f46465c | 16-16 f444459 | 17-17 f424257 | 18-18 f414155 | 19-19 f3f3f53 | 20-20 f3d3d51 | 21-21 f3b3b4f | 22-22 f3a3a4d | 23-23 f38384a | 24-24 f363648 | 25-25 f343446 | 26-26 f333344 | 27-27 f313142 | 28-28 f2f2f40 | 29-29 f2d2d3d | 30-30 f2c2c3b | 31-31 f2a2a39 | 32-32 f282837 | 33-33 f262635 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+79: 2-8 f6366f1 | 10-18 fa78bfa
+85: 12-12 f4b4b62 | 13-13 f494960 | 14-14 f48485e | 15-15 f46465c | 16-16 f444459 | 17-17 f424257 | 18-18 f414155 | 19-19 f3f3f53 | 20-20 f3d3d51 | 21-21 f3b3b4f | 22-22 f3a3a4d | 23-23 f38384a | 24-24 f363648 | 25-25 f343446 | 26-26 f333344 | 27-27 f313142 | 28-28 f2f2f40 | 29-29 f2d2d3d | 30-30 f2c2c3b | 31-31 f2a2a39 | 32-32 f282837 | 33-33 f262635 | 34-34 f252533 | 35-35 f232331 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+86: 2-4 f6366f1 | 6-11 fa78bfa
+89: 2-4 f6366f1 | 6-9 f6366f1
+93: 6-6 f4b4b62 | 7-7 f4a4a60 | 8-8 f48485e | 9-9 f47475d | 10-10 f45455b | 11-11 f444459 | 12-12 f424257 | 13-13 f414156 | 14-14 f404054 | 15-15 f3e3e52 | 16-16 f3d3d50 | 17-17 f3b3b4f | 18-18 f3a3a4d | 19-19 f38384b | 20-20 f373749 | 21-21 f363648 | 22-22 f343446 | 23-23 f333344 | 24-24 f313142 | 25-25 f303041 | 26-26 f2f2f3f | 27-27 f2d2d3d | 28-28 f2c2c3b | 29-29 f2a2a3a | 30-30 f292938 | 31-31 f272736 | 32-32 f262634 | 33-33 f252533 | 34-34 f232331 | 35-35 f22222f | 36-36 f20202d | 37-37 f1f1f2c | 38-38 f1d1d2a
+94: 2-7 f6366f1
+97: 2-7 f6366f1 | 9-12 f6366f1
+99: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
+101: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
+104: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+105: 2-2 fa78bfa
+106: 4-24 f8b8b98
+107: 2-2 fa78bfa
+108: 4-38 f8b8b98
+109: 4-15 f8b8b98
+110: 2-2 fa78bfa
 111: 4-26 f8b8b98
-112: 4-27 f8b8b98
-113: 2-7 f6366f1 | 9-21 f6366f1
-114: 4-23 f8b8b98
-115: 2-8 f6366f1
-116: 4-38 f8b8b98
-117: 4-26 f8b8b98
-118: 2-10 f6366f1
-119: 4-22 f8b8b98
-120: 2-4 f6366f1 | 6-11 f6366f1
-121: 4-18 f8b8b98
-122: 2-4 f6366f1 | 6-14 f6366f1
-123: 4-19 f8b8b98
-125: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
-126: 2-16 f6366f1
-127: 4-33 f8b8b98
-128: 4-14 f8b8b98
-129: 2-16 f6366f1
-130: 4-31 f8b8b98
-131: 4-13 f8b8b98
-132: 2-16 f6366f1
-133: 4-36 f8b8b98
-134: 4-38 f8b8b98
-135: 4-7 f8b8b98
-136: 2-19 f6366f1
-137: 4-28 f8b8b98
-138: 4-34 f8b8b98
-139: 4-9 f8b8b98
-140: 2-24 f6366f1
-141: 4-35 f8b8b98
-142: 4-35 f8b8b98
-143: 2-15 f6366f1
-144: 4-31 f8b8b98
-145: 4-36 f8b8b98
-146: 2-9 f6366f1
+112: 2-2 fa78bfa
+114: 4-32 f8b8b98
+115: 2-2 fa78bfa
+117: 4-34 f8b8b98
+119: 17-17 f4b4b62 | 18-18 f49495f | 19-19 f47475d | 20-20 f45455a | 21-21 f424257 | 22-22 f404055 | 23-23 f3e3e52 | 24-24 f3c3c50 | 25-25 f3a3a4d | 26-26 f38384a | 27-27 f363648 | 28-28 f343445 | 29-29 f313142 | 30-30 f2f2f40 | 31-31 f2d2d3d | 32-32 f2b2b3a | 33-33 f292938 | 34-34 f272735 | 35-35 f252533 | 36-36 f222230 | 37-37 f20202d | 38-38 f1e1e2b
+120: 2-7 f6366f1
+121: 4-35 f8b8b98
+122: 4-25 f8b8b98
+123: 2-10 f6366f1 | 12-16 f6366f1
+124: 4-26 f8b8b98
+125: 4-27 f8b8b98
+126: 2-7 f6366f1 | 9-21 f6366f1
+127: 4-23 f8b8b98
+128: 2-8 f6366f1
+129: 4-38 f8b8b98
+130: 4-26 f8b8b98
+131: 2-10 f6366f1
+132: 4-22 f8b8b98
+133: 2-4 f6366f1 | 6-11 f6366f1
+134: 4-18 f8b8b98
+135: 2-4 f6366f1 | 6-14 f6366f1
+136: 4-19 f8b8b98
+138: 11-11 f4b4b62 | 12-12 f494960 | 13-13 f48485e | 14-14 f46465c | 15-15 f44445a | 16-16 f434358 | 17-17 f414156 | 18-18 f3f3f54 | 19-19 f3e3e51 | 20-20 f3c3c4f | 21-21 f3a3a4d | 22-22 f39394b | 23-23 f373749 | 24-24 f353547 | 25-25 f343445 | 26-26 f323243 | 27-27 f303041 | 28-28 f2e2e3f | 29-29 f2d2d3d | 30-30 f2b2b3b | 31-31 f292939 | 32-32 f282837 | 33-33 f262634 | 34-34 f242432 | 35-35 f232330 | 36-36 f21212e | 37-37 f1f1f2c | 38-38 f1e1e2a
+139: 2-16 f6366f1
+140: 4-33 f8b8b98
+141: 4-14 f8b8b98
+142: 2-16 f6366f1
+143: 4-31 f8b8b98
+144: 4-13 f8b8b98
+145: 2-16 f6366f1
+146: 4-36 f8b8b98
 147: 4-38 f8b8b98
-148: 2-12 f6366f1
-149: 4-35 f8b8b98
-150: 4-34 f8b8b98
-151: 2-3 f6366f1
-152: 4-36 f8b8b98
-153: 4-14 f8b8b98
-155: 19-19 f4b4b62 | 20-20 f49495f | 21-21 f46465c | 22-22 f444459 | 23-23 f424256 | 24-24 f3f3f54 | 25-25 f3d3d51 | 26-26 f3b3b4e | 27-27 f38384b | 28-28 f363648 | 29-29 f343445 | 30-30 f313142 | 31-31 f2f2f3f | 32-32 f2c2c3c | 33-33 f2a2a39 | 34-34 f282837 | 35-35 f252534 | 36-36 f232331 | 37-37 f21212e | 38-38 f1e1e2b
-156: 4-4 f22c55e
-157: 2-4 fa78bfa
-158: 2-4 fa78bfa
-159: 2-4 fa78bfa
-160: 2-4 fa78bfa
-161: 2-4 fa78bfa
-162: 2-4 fa78bfa
-163: 2-4 fa78bfa
-164: 2-4 fa78bfa
-165: 4-4 ff43f5e
-166: 2-4 feab308
-167: 2-4 feab308
-168: 2-4 ff43f5e
-170: 2-34 fa78bfa
-171: 2-34 fa78bfa
-172: 2-31 fa78bfa
-174: 2-37 f8b8b98
-175: 2-25 f8b8b98
-176: 2-35 f8b8b98"
+148: 4-7 f8b8b98
+149: 2-19 f6366f1
+150: 4-28 f8b8b98
+151: 4-34 f8b8b98
+152: 4-9 f8b8b98
+153: 2-24 f6366f1
+154: 4-35 f8b8b98
+155: 4-35 f8b8b98
+156: 2-15 f6366f1
+157: 4-31 f8b8b98
+158: 4-36 f8b8b98
+159: 2-9 f6366f1
+160: 4-38 f8b8b98
+161: 2-12 f6366f1
+162: 4-35 f8b8b98
+163: 4-34 f8b8b98
+164: 2-3 f6366f1
+165: 4-36 f8b8b98
+166: 4-14 f8b8b98
+168: 19-19 f4b4b62 | 20-20 f49495f | 21-21 f46465c | 22-22 f444459 | 23-23 f424256 | 24-24 f3f3f54 | 25-25 f3d3d51 | 26-26 f3b3b4e | 27-27 f38384b | 28-28 f363648 | 29-29 f343445 | 30-30 f313142 | 31-31 f2f2f3f | 32-32 f2c2c3c | 33-33 f2a2a39 | 34-34 f282837 | 35-35 f252534 | 36-36 f232331 | 37-37 f21212e | 38-38 f1e1e2b
+169: 4-4 f22c55e
+170: 2-4 fa78bfa
+171: 2-4 fa78bfa
+172: 2-4 fa78bfa
+173: 2-4 fa78bfa
+174: 2-4 fa78bfa
+175: 2-4 fa78bfa
+176: 2-4 fa78bfa
+177: 2-4 fa78bfa
+178: 4-4 ff43f5e
+179: 2-4 feab308
+180: 2-4 feab308
+181: 2-4 ff43f5e
+183: 2-34 fa78bfa
+184: 2-34 fa78bfa
+185: 2-31 fa78bfa
+187: 2-37 f8b8b98
+188: 2-25 f8b8b98
+189: 2-35 f8b8b98"
 `;
 
 exports[`screen: 'help' > pt-BR 40 plain 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ──────────────────────────────────────
   Migre, gerencie e publique na BladeCP
   direto do terminal.
@@ -15926,6 +16082,19 @@ exports[`screen: 'help' > pt-BR 40 plain 1`] = `
   components <comando>
     Ver os componentes que um servidor
     pode rodar
+
+  GPU, modelos de IA e saldo ──────────
+  gpu <comando>
+    Máquinas de GPU sob demanda, pagas
+    pelo saldo
+  ai <comando>
+    A API de modelos de IA da BladeCP:
+    modelos, chaves, uso e orçamento
+  balance
+    Ver o saldo que paga GPU e modelos
+    de IA
+  balance entries
+    Listar o extrato do saldo
 
   Migrações ───────────────────────────
   analyze <backup.tar.gz>
@@ -16066,7 +16235,7 @@ exports[`screen: 'help' > pt-BR 40 plain 1`] = `
 `;
 
 exports[`screen: 'help' > pt-BR 80 color 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migre, gerencie e publique na BladeCP direto do terminal.
 
@@ -16090,6 +16259,13 @@ exports[`screen: 'help' > pt-BR 80 color 1`] = `
                               servidores
   wordpress <comando>         Manter em dia o WordPress de um servidor
   components <comando>        Ver os componentes que um servidor pode rodar
+
+  GPU, modelos de IA e saldo ─────────────────
+  gpu <comando>               Máquinas de GPU sob demanda, pagas pelo saldo
+  ai <comando>                A API de modelos de IA da BladeCP: modelos,
+                              chaves, uso e orçamento
+  balance                     Ver o saldo que paga GPU e modelos de IA
+  balance entries             Listar o extrato do saldo
 
   Migrações ──────────────────────────────────
   analyze <backup.tar.gz>     Ver o que um backup do cPanel tem e o que vem
@@ -16193,77 +16369,82 @@ exports[`screen: 'help' > pt-BR 80 color 1`] = `
 20: 2-5 f6366f1 | 7-15 fa78bfa
 22: 2-10 f6366f1 | 12-20 fa78bfa
 23: 2-11 f6366f1 | 13-21 fa78bfa
-25: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-26: 2-8 f6366f1 | 10-24 fa78bfa
-28: 2-8 f6366f1 | 10-24 fa78bfa
-30: 2-11 f6366f1 | 13-16 f6366f1
-31: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-33: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-34: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
-35: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-36: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
-38: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-39: 2-8 f6366f1 | 10-18 fa78bfa
-43: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-44: 2-4 f6366f1 | 6-11 fa78bfa
-46: 2-4 f6366f1 | 6-9 f6366f1
-49: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
-50: 2-7 f6366f1
-51: 2-7 f6366f1 | 9-12 f6366f1
-52: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
-53: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
-55: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-56: 2-2 fa78bfa
-57: 4-24 f8b8b98
-58: 2-2 fa78bfa
-59: 4-51 f8b8b98
-60: 2-2 fa78bfa
-61: 4-26 f8b8b98
-62: 2-2 fa78bfa
-63: 4-32 f8b8b98
-64: 2-2 fa78bfa
-65: 4-34 f8b8b98
-67: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-68: 2-7 f6366f1 | 25-68 f8b8b98
-69: 25-34 f8b8b98
-70: 2-10 f6366f1 | 12-16 f6366f1 | 25-72 f8b8b98
-71: 2-7 f6366f1 | 9-21 f6366f1 | 25-44 f8b8b98
-72: 2-8 f6366f1 | 25-74 f8b8b98
-73: 25-32 f8b8b98
-74: 2-10 f6366f1 | 25-43 f8b8b98
-75: 2-4 f6366f1 | 6-11 f6366f1 | 25-39 f8b8b98
-76: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
-78: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-79: 2-16 f6366f1 | 28-69 f8b8b98
-80: 2-16 f6366f1 | 28-66 f8b8b98
-81: 2-16 f6366f1 | 28-77 f8b8b98
-82: 28-50 f8b8b98
-83: 2-19 f6366f1 | 28-70 f8b8b98
-84: 28-47 f8b8b98
-85: 2-24 f6366f1 | 28-59 f8b8b98
-86: 28-59 f8b8b98
-87: 2-15 f6366f1 | 28-75 f8b8b98
-88: 28-40 f8b8b98
-89: 2-9 f6366f1 | 28-62 f8b8b98
-90: 2-12 f6366f1 | 28-76 f8b8b98
-91: 28-41 f8b8b98
-92: 2-3 f6366f1 | 28-72 f8b8b98
-94: 19-19 f4b4b62 | 20-20 f494960 | 21-21 f48485e | 22-22 f46465c | 23-23 f444459 | 24-24 f424257 | 25-25 f414155 | 26-26 f3f3f53 | 27-27 f3d3d51 | 28-28 f3b3b4f | 29-29 f3a3a4d | 30-30 f38384a | 31-31 f363648 | 32-32 f343446 | 33-33 f333344 | 34-34 f313142 | 35-35 f2f2f40 | 36-36 f2d2d3d | 37-37 f2c2c3b | 38-38 f2a2a39 | 39-39 f282837 | 40-40 f262635 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-95: 4-4 f22c55e | 41-43 fa78bfa
-96: 2-4 fa78bfa | 41-43 fa78bfa
-97: 2-4 fa78bfa | 43-43 ff43f5e
-98: 2-4 fa78bfa | 41-43 feab308
-99: 2-4 fa78bfa | 41-43 feab308
-100: 2-4 fa78bfa | 41-43 ff43f5e
-101: 2-4 fa78bfa
-103: 2-78 fa78bfa
-104: 2-21 fa78bfa
-106: 2-62 f8b8b98
-107: 2-35 f8b8b98"
+25: 29-29 f4b4b62 | 30-30 f48485f | 31-31 f45455b | 32-32 f434358 | 33-33 f404054 | 34-34 f3d3d51 | 35-35 f3a3a4e | 36-36 f38384a | 37-37 f353547 | 38-38 f323243 | 39-39 f2f2f40 | 40-40 f2d2d3c | 41-41 f2a2a39 | 42-42 f272736 | 43-43 f242432 | 44-44 f22222f | 45-45 f1f1f2b
+26: 2-4 f6366f1 | 6-14 fa78bfa
+27: 2-3 f6366f1 | 5-13 fa78bfa
+29: 2-8 f6366f1
+30: 2-8 f6366f1 | 10-16 f6366f1
+32: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+33: 2-8 f6366f1 | 10-24 fa78bfa
+35: 2-8 f6366f1 | 10-24 fa78bfa
+37: 2-11 f6366f1 | 13-16 f6366f1
+38: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+40: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+41: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
+42: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+43: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
+45: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+46: 2-8 f6366f1 | 10-18 fa78bfa
+50: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+51: 2-4 f6366f1 | 6-11 fa78bfa
+53: 2-4 f6366f1 | 6-9 f6366f1
+56: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
+57: 2-7 f6366f1
+58: 2-7 f6366f1 | 9-12 f6366f1
+59: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
+60: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
+62: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+63: 2-2 fa78bfa
+64: 4-24 f8b8b98
+65: 2-2 fa78bfa
+66: 4-51 f8b8b98
+67: 2-2 fa78bfa
+68: 4-26 f8b8b98
+69: 2-2 fa78bfa
+70: 4-32 f8b8b98
+71: 2-2 fa78bfa
+72: 4-34 f8b8b98
+74: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+75: 2-7 f6366f1 | 25-68 f8b8b98
+76: 25-34 f8b8b98
+77: 2-10 f6366f1 | 12-16 f6366f1 | 25-72 f8b8b98
+78: 2-7 f6366f1 | 9-21 f6366f1 | 25-44 f8b8b98
+79: 2-8 f6366f1 | 25-74 f8b8b98
+80: 25-32 f8b8b98
+81: 2-10 f6366f1 | 25-43 f8b8b98
+82: 2-4 f6366f1 | 6-11 f6366f1 | 25-39 f8b8b98
+83: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+85: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+86: 2-16 f6366f1 | 28-69 f8b8b98
+87: 2-16 f6366f1 | 28-66 f8b8b98
+88: 2-16 f6366f1 | 28-77 f8b8b98
+89: 28-50 f8b8b98
+90: 2-19 f6366f1 | 28-70 f8b8b98
+91: 28-47 f8b8b98
+92: 2-24 f6366f1 | 28-59 f8b8b98
+93: 28-59 f8b8b98
+94: 2-15 f6366f1 | 28-75 f8b8b98
+95: 28-40 f8b8b98
+96: 2-9 f6366f1 | 28-62 f8b8b98
+97: 2-12 f6366f1 | 28-76 f8b8b98
+98: 28-41 f8b8b98
+99: 2-3 f6366f1 | 28-72 f8b8b98
+101: 19-19 f4b4b62 | 20-20 f494960 | 21-21 f48485e | 22-22 f46465c | 23-23 f444459 | 24-24 f424257 | 25-25 f414155 | 26-26 f3f3f53 | 27-27 f3d3d51 | 28-28 f3b3b4f | 29-29 f3a3a4d | 30-30 f38384a | 31-31 f363648 | 32-32 f343446 | 33-33 f333344 | 34-34 f313142 | 35-35 f2f2f40 | 36-36 f2d2d3d | 37-37 f2c2c3b | 38-38 f2a2a39 | 39-39 f282837 | 40-40 f262635 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+102: 4-4 f22c55e | 41-43 fa78bfa
+103: 2-4 fa78bfa | 41-43 fa78bfa
+104: 2-4 fa78bfa | 43-43 ff43f5e
+105: 2-4 fa78bfa | 41-43 feab308
+106: 2-4 fa78bfa | 41-43 feab308
+107: 2-4 fa78bfa | 41-43 ff43f5e
+108: 2-4 fa78bfa
+110: 2-78 fa78bfa
+111: 2-21 fa78bfa
+113: 2-62 f8b8b98
+114: 2-35 f8b8b98"
 `;
 
 exports[`screen: 'help' > pt-BR 80 plain 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ──────────────────────────────────────────────────────────────────────────────
   Migre, gerencie e publique na BladeCP direto do terminal.
 
@@ -16287,6 +16468,13 @@ exports[`screen: 'help' > pt-BR 80 plain 1`] = `
                               servidores
   wordpress <comando>         Manter em dia o WordPress de um servidor
   components <comando>        Ver os componentes que um servidor pode rodar
+
+  GPU, modelos de IA e saldo ─────────────────
+  gpu <comando>               Máquinas de GPU sob demanda, pagas pelo saldo
+  ai <comando>                A API de modelos de IA da BladeCP: modelos,
+                              chaves, uso e orçamento
+  balance                     Ver o saldo que paga GPU e modelos de IA
+  balance entries             Listar o extrato do saldo
 
   Migrações ──────────────────────────────────
   analyze <backup.tar.gz>     Ver o que um backup do cPanel tem e o que vem
@@ -16374,7 +16562,7 @@ exports[`screen: 'help' > pt-BR 80 plain 1`] = `
 `;
 
 exports[`screen: 'help' > pt-BR 120 color 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migre, gerencie e publique na BladeCP direto do terminal.
 
@@ -16395,6 +16583,12 @@ exports[`screen: 'help' > pt-BR 120 color 1`] = `
   apps <comando>              Instalar apps como o WordPress nos seus servidores
   wordpress <comando>         Manter em dia o WordPress de um servidor
   components <comando>        Ver os componentes que um servidor pode rodar
+
+  GPU, modelos de IA e saldo ─────────────────
+  gpu <comando>               Máquinas de GPU sob demanda, pagas pelo saldo
+  ai <comando>                A API de modelos de IA da BladeCP: modelos, chaves, uso e orçamento
+  balance                     Ver o saldo que paga GPU e modelos de IA
+  balance entries             Listar o extrato do saldo
 
   Migrações ──────────────────────────────────
   analyze <backup.tar.gz>     Ver o que um backup do cPanel tem e o que vem para a BladeCP, neste
@@ -16486,70 +16680,75 @@ exports[`screen: 'help' > pt-BR 120 color 1`] = `
 18: 2-5 f6366f1 | 7-15 fa78bfa
 19: 2-10 f6366f1 | 12-20 fa78bfa
 20: 2-11 f6366f1 | 13-21 fa78bfa
-22: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-23: 2-8 f6366f1 | 10-24 fa78bfa
-25: 2-8 f6366f1 | 10-24 fa78bfa
-26: 2-11 f6366f1 | 13-16 f6366f1
-27: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-28: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-29: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
-30: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
-31: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
-33: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-34: 2-8 f6366f1 | 10-18 fa78bfa
-37: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-38: 2-4 f6366f1 | 6-11 fa78bfa
-39: 2-4 f6366f1 | 6-9 f6366f1
-41: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
-42: 2-7 f6366f1
-43: 2-7 f6366f1 | 9-12 f6366f1
-44: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
-45: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
-47: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-48: 2-2 fa78bfa
-49: 4-24 f8b8b98
-50: 2-2 fa78bfa
-51: 4-51 f8b8b98
-52: 2-2 fa78bfa
-53: 4-26 f8b8b98
+22: 29-29 f4b4b62 | 30-30 f48485f | 31-31 f45455b | 32-32 f434358 | 33-33 f404054 | 34-34 f3d3d51 | 35-35 f3a3a4e | 36-36 f38384a | 37-37 f353547 | 38-38 f323243 | 39-39 f2f2f40 | 40-40 f2d2d3c | 41-41 f2a2a39 | 42-42 f272736 | 43-43 f242432 | 44-44 f22222f | 45-45 f1f1f2b
+23: 2-4 f6366f1 | 6-14 fa78bfa
+24: 2-3 f6366f1 | 5-13 fa78bfa
+25: 2-8 f6366f1
+26: 2-8 f6366f1 | 10-16 f6366f1
+28: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+29: 2-8 f6366f1 | 10-24 fa78bfa
+31: 2-8 f6366f1 | 10-24 fa78bfa
+32: 2-11 f6366f1 | 13-16 f6366f1
+33: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+34: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+35: 2-11 f6366f1 | 13-19 f6366f1 | 21-26 fa78bfa
+36: 2-11 f6366f1 | 13-18 f6366f1 | 20-25 fa78bfa
+37: 2-11 f6366f1 | 13-17 f6366f1 | 19-24 fa78bfa
+39: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+40: 2-8 f6366f1 | 10-18 fa78bfa
+43: 12-12 f4b4b62 | 13-13 f4a4a60 | 14-14 f48485f | 15-15 f47475d | 16-16 f45455b | 17-17 f444459 | 18-18 f434358 | 19-19 f414156 | 20-20 f404054 | 21-21 f3f3f53 | 22-22 f3d3d51 | 23-23 f3c3c4f | 24-24 f3a3a4e | 25-25 f39394c | 26-26 f38384a | 27-27 f363648 | 28-28 f353547 | 29-29 f343445 | 30-30 f323243 | 31-31 f313142 | 32-32 f2f2f40 | 33-33 f2e2e3e | 34-34 f2d2d3c | 35-35 f2b2b3b | 36-36 f2a2a39 | 37-37 f282837 | 38-38 f272736 | 39-39 f262634 | 40-40 f242432 | 41-41 f232331 | 42-42 f22222f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+44: 2-4 f6366f1 | 6-11 fa78bfa
+45: 2-4 f6366f1 | 6-9 f6366f1
+47: 6-6 f4b4b62 | 7-7 f4a4a61 | 8-8 f49495f | 9-9 f47475e | 10-10 f46465c | 11-11 f45455b | 12-12 f444459 | 13-13 f434358 | 14-14 f424256 | 15-15 f404055 | 16-16 f3f3f54 | 17-17 f3e3e52 | 18-18 f3d3d51 | 19-19 f3c3c4f | 20-20 f3b3b4e | 21-21 f39394c | 22-22 f38384b | 23-23 f373749 | 24-24 f363648 | 25-25 f353546 | 26-26 f343445 | 27-27 f323244 | 28-28 f313142 | 29-29 f303041 | 30-30 f2f2f3f | 31-31 f2e2e3e | 32-32 f2c2c3c | 33-33 f2b2b3b | 34-34 f2a2a39 | 35-35 f292938 | 36-36 f282837 | 37-37 f272735 | 38-38 f252534 | 39-39 f242432 | 40-40 f232331 | 41-41 f22222f | 42-42 f21212e | 43-43 f20202c | 44-44 f1e1e2b | 45-45 f1d1d29
+48: 2-7 f6366f1
+49: 2-7 f6366f1 | 9-12 f6366f1
+50: 2-7 f6366f1 | 9-11 f6366f1 | 13-17 fa78bfa
+51: 2-7 f6366f1 | 9-11 f6366f1 | 13-25 fa78bfa
+53: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
 54: 2-2 fa78bfa
-55: 4-32 f8b8b98
+55: 4-24 f8b8b98
 56: 2-2 fa78bfa
-57: 4-34 f8b8b98
-59: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-60: 2-7 f6366f1 | 25-79 f8b8b98
-61: 2-10 f6366f1 | 12-16 f6366f1 | 25-72 f8b8b98
-62: 2-7 f6366f1 | 9-21 f6366f1 | 25-44 f8b8b98
-63: 2-8 f6366f1 | 25-83 f8b8b98
-64: 2-10 f6366f1 | 25-43 f8b8b98
-65: 2-4 f6366f1 | 6-11 f6366f1 | 25-39 f8b8b98
-66: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
-68: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
-69: 2-16 f6366f1 | 28-69 f8b8b98
-70: 2-16 f6366f1 | 28-66 f8b8b98
-71: 2-16 f6366f1 | 28-96 f8b8b98
-72: 28-31 f8b8b98
-73: 2-19 f6366f1 | 28-91 f8b8b98
-74: 2-24 f6366f1 | 28-92 f8b8b98
-75: 2-15 f6366f1 | 28-89 f8b8b98
-76: 2-9 f6366f1 | 28-62 f8b8b98
-77: 2-12 f6366f1 | 28-91 f8b8b98
-78: 2-3 f6366f1 | 28-72 f8b8b98
-80: 19-19 f4b4b62 | 20-20 f494960 | 21-21 f48485e | 22-22 f46465c | 23-23 f444459 | 24-24 f424257 | 25-25 f414155 | 26-26 f3f3f53 | 27-27 f3d3d51 | 28-28 f3b3b4f | 29-29 f3a3a4d | 30-30 f38384a | 31-31 f363648 | 32-32 f343446 | 33-33 f333344 | 34-34 f313142 | 35-35 f2f2f40 | 36-36 f2d2d3d | 37-37 f2c2c3b | 38-38 f2a2a39 | 39-39 f282837 | 40-40 f262635 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
-81: 4-4 f22c55e | 41-43 fa78bfa
-82: 2-4 fa78bfa | 41-43 fa78bfa
-83: 2-4 fa78bfa | 43-43 ff43f5e
-84: 2-4 fa78bfa | 41-43 feab308
-85: 2-4 fa78bfa | 41-43 feab308
-86: 2-4 fa78bfa | 41-43 ff43f5e
-87: 2-4 fa78bfa
-89: 2-88 fa78bfa
-90: 2-11 fa78bfa
-92: 2-97 f8b8b98"
+57: 4-51 f8b8b98
+58: 2-2 fa78bfa
+59: 4-26 f8b8b98
+60: 2-2 fa78bfa
+61: 4-32 f8b8b98
+62: 2-2 fa78bfa
+63: 4-34 f8b8b98
+65: 17-17 f4b4b62 | 18-18 f494960 | 19-19 f48485e | 20-20 f46465c | 21-21 f45455a | 22-22 f434358 | 23-23 f414156 | 24-24 f404054 | 25-25 f3e3e52 | 26-26 f3c3c50 | 27-27 f3b3b4e | 28-28 f39394c | 29-29 f38384a | 30-30 f363648 | 31-31 f343446 | 32-32 f333344 | 33-33 f313142 | 34-34 f2f2f40 | 35-35 f2e2e3e | 36-36 f2c2c3c | 37-37 f2b2b3a | 38-38 f292938 | 39-39 f272736 | 40-40 f262634 | 41-41 f242432 | 42-42 f222230 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+66: 2-7 f6366f1 | 25-79 f8b8b98
+67: 2-10 f6366f1 | 12-16 f6366f1 | 25-72 f8b8b98
+68: 2-7 f6366f1 | 9-21 f6366f1 | 25-44 f8b8b98
+69: 2-8 f6366f1 | 25-83 f8b8b98
+70: 2-10 f6366f1 | 25-43 f8b8b98
+71: 2-4 f6366f1 | 6-11 f6366f1 | 25-39 f8b8b98
+72: 2-4 f6366f1 | 6-14 f6366f1 | 25-40 f8b8b98
+74: 11-11 f4b4b62 | 12-12 f4a4a60 | 13-13 f48485f | 14-14 f47475d | 15-15 f46465b | 16-16 f44445a | 17-17 f434358 | 18-18 f424256 | 19-19 f404055 | 20-20 f3f3f53 | 21-21 f3e3e51 | 22-22 f3c3c50 | 23-23 f3b3b4e | 24-24 f3a3a4c | 25-25 f38384b | 26-26 f373749 | 27-27 f363647 | 28-28 f343446 | 29-29 f333344 | 30-30 f313143 | 31-31 f303041 | 32-32 f2f2f3f | 33-33 f2d2d3e | 34-34 f2c2c3c | 35-35 f2b2b3a | 36-36 f292939 | 37-37 f282837 | 38-38 f272735 | 39-39 f252534 | 40-40 f242432 | 41-41 f232330 | 42-42 f21212f | 43-43 f20202d | 44-44 f1f1f2b | 45-45 f1d1d2a
+75: 2-16 f6366f1 | 28-69 f8b8b98
+76: 2-16 f6366f1 | 28-66 f8b8b98
+77: 2-16 f6366f1 | 28-96 f8b8b98
+78: 28-31 f8b8b98
+79: 2-19 f6366f1 | 28-91 f8b8b98
+80: 2-24 f6366f1 | 28-92 f8b8b98
+81: 2-15 f6366f1 | 28-89 f8b8b98
+82: 2-9 f6366f1 | 28-62 f8b8b98
+83: 2-12 f6366f1 | 28-91 f8b8b98
+84: 2-3 f6366f1 | 28-72 f8b8b98
+86: 19-19 f4b4b62 | 20-20 f494960 | 21-21 f48485e | 22-22 f46465c | 23-23 f444459 | 24-24 f424257 | 25-25 f414155 | 26-26 f3f3f53 | 27-27 f3d3d51 | 28-28 f3b3b4f | 29-29 f3a3a4d | 30-30 f38384a | 31-31 f363648 | 32-32 f343446 | 33-33 f333344 | 34-34 f313142 | 35-35 f2f2f40 | 36-36 f2d2d3d | 37-37 f2c2c3b | 38-38 f2a2a39 | 39-39 f282837 | 40-40 f262635 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212e | 44-44 f1f1f2c | 45-45 f1e1e2a
+87: 4-4 f22c55e | 41-43 fa78bfa
+88: 2-4 fa78bfa | 41-43 fa78bfa
+89: 2-4 fa78bfa | 43-43 ff43f5e
+90: 2-4 fa78bfa | 41-43 feab308
+91: 2-4 fa78bfa | 41-43 feab308
+92: 2-4 fa78bfa | 41-43 ff43f5e
+93: 2-4 fa78bfa
+95: 2-88 fa78bfa
+96: 2-11 fa78bfa
+98: 2-97 f8b8b98"
 `;
 
 exports[`screen: 'help' > pt-BR 120 plain 1`] = `
-"  B L A D E C P   CLI  v0.4.3
+"  B L A D E C P   CLI  v0.5.0
  ──────────────────────────────────────────────────────────────────────────────
   Migre, gerencie e publique na BladeCP direto do terminal.
 
@@ -16570,6 +16769,12 @@ exports[`screen: 'help' > pt-BR 120 plain 1`] = `
   apps <comando>              Instalar apps como o WordPress nos seus servidores
   wordpress <comando>         Manter em dia o WordPress de um servidor
   components <comando>        Ver os componentes que um servidor pode rodar
+
+  GPU, modelos de IA e saldo ─────────────────
+  gpu <comando>               Máquinas de GPU sob demanda, pagas pelo saldo
+  ai <comando>                A API de modelos de IA da BladeCP: modelos, chaves, uso e orçamento
+  balance                     Ver o saldo que paga GPU e modelos de IA
+  balance entries             Listar o extrato do saldo
 
   Migrações ──────────────────────────────────
   analyze <backup.tar.gz>     Ver o que um backup do cPanel tem e o que vem para a BladeCP, neste
@@ -16646,7 +16851,7 @@ exports[`screen: 'help' > pt-BR 120 plain 1`] = `
 
 exports[`screen: 'home partner' > en 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -16716,7 +16921,7 @@ exports[`screen: 'home partner' > en 40 color 1`] = `
 
 exports[`screen: 'home partner' > en 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -16756,7 +16961,7 @@ exports[`screen: 'home partner' > en 40 plain 1`] = `
 
 exports[`screen: 'home partner' > en 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -16806,7 +17011,7 @@ exports[`screen: 'home partner' > en 80 color 1`] = `
 
 exports[`screen: 'home partner' > en 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -16835,7 +17040,7 @@ exports[`screen: 'home partner' > en 80 plain 1`] = `
 
 exports[`screen: 'home partner' > en 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -16885,7 +17090,7 @@ exports[`screen: 'home partner' > en 120 color 1`] = `
 
 exports[`screen: 'home partner' > en 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -16914,7 +17119,7 @@ exports[`screen: 'home partner' > en 120 plain 1`] = `
 
 exports[`screen: 'home partner' > es 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -16985,7 +17190,7 @@ exports[`screen: 'home partner' > es 40 color 1`] = `
 
 exports[`screen: 'home partner' > es 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -17026,7 +17231,7 @@ exports[`screen: 'home partner' > es 40 plain 1`] = `
 
 exports[`screen: 'home partner' > es 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17076,7 +17281,7 @@ exports[`screen: 'home partner' > es 80 color 1`] = `
 
 exports[`screen: 'home partner' > es 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17105,7 +17310,7 @@ exports[`screen: 'home partner' > es 80 plain 1`] = `
 
 exports[`screen: 'home partner' > es 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17155,7 +17360,7 @@ exports[`screen: 'home partner' > es 120 color 1`] = `
 
 exports[`screen: 'home partner' > es 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17184,7 +17389,7 @@ exports[`screen: 'home partner' > es 120 plain 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -17254,7 +17459,7 @@ exports[`screen: 'home partner' > pt-BR 40 color 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -17294,7 +17499,7 @@ exports[`screen: 'home partner' > pt-BR 40 plain 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17344,7 +17549,7 @@ exports[`screen: 'home partner' > pt-BR 80 color 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17373,7 +17578,7 @@ exports[`screen: 'home partner' > pt-BR 80 plain 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17423,7 +17628,7 @@ exports[`screen: 'home partner' > pt-BR 120 color 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17452,7 +17657,7 @@ exports[`screen: 'home partner' > pt-BR 120 plain 1`] = `
 
 exports[`screen: 'home signed out' > en 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Not signed in.
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -17500,7 +17705,7 @@ exports[`screen: 'home signed out' > en 40 color 1`] = `
 
 exports[`screen: 'home signed out' > en 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Not signed in.
  ──────────────────────────────────────
 
@@ -17528,7 +17733,7 @@ exports[`screen: 'home signed out' > en 40 plain 1`] = `
 
 exports[`screen: 'home signed out' > en 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Not signed in.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17565,7 +17770,7 @@ exports[`screen: 'home signed out' > en 80 color 1`] = `
 
 exports[`screen: 'home signed out' > en 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Not signed in.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17587,7 +17792,7 @@ exports[`screen: 'home signed out' > en 80 plain 1`] = `
 
 exports[`screen: 'home signed out' > en 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Not signed in.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17624,7 +17829,7 @@ exports[`screen: 'home signed out' > en 120 color 1`] = `
 
 exports[`screen: 'home signed out' > en 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Not signed in.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17646,7 +17851,7 @@ exports[`screen: 'home signed out' > en 120 plain 1`] = `
 
 exports[`screen: 'home signed out' > es 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   No iniciaste sesión.
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -17694,7 +17899,7 @@ exports[`screen: 'home signed out' > es 40 color 1`] = `
 
 exports[`screen: 'home signed out' > es 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   No iniciaste sesión.
  ──────────────────────────────────────
 
@@ -17722,7 +17927,7 @@ exports[`screen: 'home signed out' > es 40 plain 1`] = `
 
 exports[`screen: 'home signed out' > es 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   No iniciaste sesión.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17759,7 +17964,7 @@ exports[`screen: 'home signed out' > es 80 color 1`] = `
 
 exports[`screen: 'home signed out' > es 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   No iniciaste sesión.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17781,7 +17986,7 @@ exports[`screen: 'home signed out' > es 80 plain 1`] = `
 
 exports[`screen: 'home signed out' > es 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   No iniciaste sesión.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17818,7 +18023,7 @@ exports[`screen: 'home signed out' > es 120 color 1`] = `
 
 exports[`screen: 'home signed out' > es 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   No iniciaste sesión.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17840,7 +18045,7 @@ exports[`screen: 'home signed out' > es 120 plain 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Você não está conectado.
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -17888,7 +18093,7 @@ exports[`screen: 'home signed out' > pt-BR 40 color 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Você não está conectado.
  ──────────────────────────────────────
 
@@ -17916,7 +18121,7 @@ exports[`screen: 'home signed out' > pt-BR 40 plain 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Você não está conectado.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17953,7 +18158,7 @@ exports[`screen: 'home signed out' > pt-BR 80 color 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Você não está conectado.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17975,7 +18180,7 @@ exports[`screen: 'home signed out' > pt-BR 80 plain 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Você não está conectado.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18012,7 +18217,7 @@ exports[`screen: 'home signed out' > pt-BR 120 color 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   Você não está conectado.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18034,7 +18239,7 @@ exports[`screen: 'home signed out' > pt-BR 120 plain 1`] = `
 
 exports[`screen: 'home' > en 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -18085,7 +18290,7 @@ exports[`screen: 'home' > en 40 color 1`] = `
 
 exports[`screen: 'home' > en 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -18115,7 +18320,7 @@ exports[`screen: 'home' > en 40 plain 1`] = `
 
 exports[`screen: 'home' > en 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18154,7 +18359,7 @@ exports[`screen: 'home' > en 80 color 1`] = `
 
 exports[`screen: 'home' > en 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18177,7 +18382,7 @@ exports[`screen: 'home' > en 80 plain 1`] = `
 
 exports[`screen: 'home' > en 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18216,7 +18421,7 @@ exports[`screen: 'home' > en 120 color 1`] = `
 
 exports[`screen: 'home' > en 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18239,7 +18444,7 @@ exports[`screen: 'home' > en 120 plain 1`] = `
 
 exports[`screen: 'home' > es 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -18291,7 +18496,7 @@ exports[`screen: 'home' > es 40 color 1`] = `
 
 exports[`screen: 'home' > es 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -18322,7 +18527,7 @@ exports[`screen: 'home' > es 40 plain 1`] = `
 
 exports[`screen: 'home' > es 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18361,7 +18566,7 @@ exports[`screen: 'home' > es 80 color 1`] = `
 
 exports[`screen: 'home' > es 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18384,7 +18589,7 @@ exports[`screen: 'home' > es 80 plain 1`] = `
 
 exports[`screen: 'home' > es 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18423,7 +18628,7 @@ exports[`screen: 'home' > es 120 color 1`] = `
 
 exports[`screen: 'home' > es 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18446,7 +18651,7 @@ exports[`screen: 'home' > es 120 plain 1`] = `
 
 exports[`screen: 'home' > pt-BR 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -18497,7 +18702,7 @@ exports[`screen: 'home' > pt-BR 40 color 1`] = `
 
 exports[`screen: 'home' > pt-BR 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -18527,7 +18732,7 @@ exports[`screen: 'home' > pt-BR 40 plain 1`] = `
 
 exports[`screen: 'home' > pt-BR 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18566,7 +18771,7 @@ exports[`screen: 'home' > pt-BR 80 color 1`] = `
 
 exports[`screen: 'home' > pt-BR 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18589,7 +18794,7 @@ exports[`screen: 'home' > pt-BR 80 plain 1`] = `
 
 exports[`screen: 'home' > pt-BR 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18628,7 +18833,7 @@ exports[`screen: 'home' > pt-BR 120 color 1`] = `
 
 exports[`screen: 'home' > pt-BR 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.4.3
+  B L A D E C P   CLI  v0.5.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18661,7 +18866,7 @@ exports[`screen: 'login token' > en 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migrate, manage and ship on BladeCP f…
 
   ┌  Connect this CLI to your account
@@ -18729,7 +18934,7 @@ exports[`screen: 'login token' > en 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migrate, manage and ship on BladeCP f…
 
   ┌  Connect this CLI to your account
@@ -18781,7 +18986,7 @@ exports[`screen: 'login token' > en 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
             Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -18865,7 +19070,7 @@ exports[`screen: 'login token' > en 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
             Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -18914,7 +19119,7 @@ exports[`screen: 'login token' > en 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.4.3
+                                           B L A D E C P   CLI  v0.5.0
                              Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -19005,7 +19210,7 @@ exports[`screen: 'login token' > en 120 plain 1`] = `
 
                             ⠂
  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                              B L A D E C P   CLI  v0.4.3
+                                              B L A D E C P   CLI  v0.5.0
                                 Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -19038,7 +19243,7 @@ exports[`screen: 'login token' > es 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migra, gestiona y publica en BladeCP …
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19104,7 +19309,7 @@ exports[`screen: 'login token' > es 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migra, gestiona y publica en BladeCP …
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19155,7 +19360,7 @@ exports[`screen: 'login token' > es 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
             Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19239,7 +19444,7 @@ exports[`screen: 'login token' > es 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
             Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19288,7 +19493,7 @@ exports[`screen: 'login token' > es 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.4.3
+                                           B L A D E C P   CLI  v0.5.0
                              Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19379,7 +19584,7 @@ exports[`screen: 'login token' > es 120 plain 1`] = `
 
                             ⠂
  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                              B L A D E C P   CLI  v0.4.3
+                                              B L A D E C P   CLI  v0.5.0
                                 Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19412,7 +19617,7 @@ exports[`screen: 'login token' > pt-BR 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migre, gerencie e publique na BladeCP…
 
   ┌  Conectar esta CLI à sua conta
@@ -19478,7 +19683,7 @@ exports[`screen: 'login token' > pt-BR 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migre, gerencie e publique na BladeCP…
 
   ┌  Conectar esta CLI à sua conta
@@ -19529,7 +19734,7 @@ exports[`screen: 'login token' > pt-BR 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
            Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -19613,7 +19818,7 @@ exports[`screen: 'login token' > pt-BR 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
            Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -19662,7 +19867,7 @@ exports[`screen: 'login token' > pt-BR 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.4.3
+                                           B L A D E C P   CLI  v0.5.0
                             Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -19753,7 +19958,7 @@ exports[`screen: 'login token' > pt-BR 120 plain 1`] = `
 
                             ⠂
  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                              B L A D E C P   CLI  v0.4.3
+                                              B L A D E C P   CLI  v0.5.0
                                Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -19786,7 +19991,7 @@ exports[`screen: 'login' > en 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migrate, manage and ship on BladeCP f…
 
   ┌  Connect this CLI to your account
@@ -19873,7 +20078,7 @@ exports[`screen: 'login' > en 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migrate, manage and ship on BladeCP f…
 
   ┌  Connect this CLI to your account
@@ -19940,7 +20145,7 @@ exports[`screen: 'login' > en 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
             Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -20038,7 +20243,7 @@ exports[`screen: 'login' > en 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
             Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -20097,7 +20302,7 @@ exports[`screen: 'login' > en 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.4.3
+                                           B L A D E C P   CLI  v0.5.0
                              Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -20199,7 +20404,7 @@ exports[`screen: 'login' > en 120 plain 1`] = `
 
 
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.4.3
+                                           B L A D E C P   CLI  v0.5.0
                              Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -20241,7 +20446,7 @@ exports[`screen: 'login' > es 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migra, gestiona y publica en BladeCP …
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20328,7 +20533,7 @@ exports[`screen: 'login' > es 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migra, gestiona y publica en BladeCP …
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20395,7 +20600,7 @@ exports[`screen: 'login' > es 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
             Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20493,7 +20698,7 @@ exports[`screen: 'login' > es 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
             Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20552,7 +20757,7 @@ exports[`screen: 'login' > es 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.4.3
+                                           B L A D E C P   CLI  v0.5.0
                              Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20654,7 +20859,7 @@ exports[`screen: 'login' > es 120 plain 1`] = `
 
 
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.4.3
+                                           B L A D E C P   CLI  v0.5.0
                              Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20696,7 +20901,7 @@ exports[`screen: 'login' > pt-BR 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migre, gerencie e publique na BladeCP…
 
   ┌  Conectar esta CLI à sua conta
@@ -20782,7 +20987,7 @@ exports[`screen: 'login' > pt-BR 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.4.3
+      B L A D E C P   CLI  v0.5.0
  Migre, gerencie e publique na BladeCP…
 
   ┌  Conectar esta CLI à sua conta
@@ -20849,7 +21054,7 @@ exports[`screen: 'login' > pt-BR 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
            Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -20947,7 +21152,7 @@ exports[`screen: 'login' > pt-BR 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.4.3
+                          B L A D E C P   CLI  v0.5.0
            Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -21006,7 +21211,7 @@ exports[`screen: 'login' > pt-BR 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.4.3
+                                           B L A D E C P   CLI  v0.5.0
                             Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -21108,7 +21313,7 @@ exports[`screen: 'login' > pt-BR 120 plain 1`] = `
 
 
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.4.3
+                                           B L A D E C P   CLI  v0.5.0
                             Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -26939,8 +27144,8 @@ exports[`screen: 'update check' > en 40 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   └  Update with:
   › bladecp update
@@ -26959,8 +27164,8 @@ exports[`screen: 'update check' > en 40 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   └  Update with:
   › bladecp update"
@@ -26970,8 +27175,8 @@ exports[`screen: 'update check' > en 80 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   └  Update with:
   › bladecp update
@@ -26990,8 +27195,8 @@ exports[`screen: 'update check' > en 80 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   └  Update with:
   › bladecp update"
@@ -27001,8 +27206,8 @@ exports[`screen: 'update check' > en 120 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   └  Update with:
   › bladecp update
@@ -27021,8 +27226,8 @@ exports[`screen: 'update check' > en 120 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   └  Update with:
   › bladecp update"
@@ -27032,8 +27237,8 @@ exports[`screen: 'update check' > es 40 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   └  Actualiza con:
   › bladecp update
@@ -27052,8 +27257,8 @@ exports[`screen: 'update check' > es 40 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   └  Actualiza con:
   › bladecp update"
@@ -27063,8 +27268,8 @@ exports[`screen: 'update check' > es 80 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   └  Actualiza con:
   › bladecp update
@@ -27083,8 +27288,8 @@ exports[`screen: 'update check' > es 80 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   └  Actualiza con:
   › bladecp update"
@@ -27094,8 +27299,8 @@ exports[`screen: 'update check' > es 120 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   └  Actualiza con:
   › bladecp update
@@ -27114,8 +27319,8 @@ exports[`screen: 'update check' > es 120 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   └  Actualiza con:
   › bladecp update"
@@ -27125,8 +27330,8 @@ exports[`screen: 'update check' > pt-BR 40 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   └  Atualize com:
   › bladecp update
@@ -27145,8 +27350,8 @@ exports[`screen: 'update check' > pt-BR 40 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   └  Atualize com:
   › bladecp update"
@@ -27156,8 +27361,8 @@ exports[`screen: 'update check' > pt-BR 80 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   └  Atualize com:
   › bladecp update
@@ -27176,8 +27381,8 @@ exports[`screen: 'update check' > pt-BR 80 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   └  Atualize com:
   › bladecp update"
@@ -27187,8 +27392,8 @@ exports[`screen: 'update check' > pt-BR 120 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   └  Atualize com:
   › bladecp update
@@ -27207,8 +27412,8 @@ exports[`screen: 'update check' > pt-BR 120 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   └  Atualize com:
   › bladecp update"
@@ -27234,8 +27439,8 @@ exports[`screen: 'update notice' > en 40 color 1`] = `
   Valid until  no date
   API          https://api.bladecp.com
 
-  ◆  New version 0.5.0 available (you
-     have 0.4.3) · run bladecp update
+  ◆  New version 0.6.0 available (you
+     have 0.5.0) · run bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 17-33 B
@@ -27289,7 +27494,7 @@ exports[`screen: 'update notice' > en 80 color 1`] = `
   Valid until  no date
   API          https://api.bladecp.com
 
-  ◆  New version 0.5.0 available (you have 0.4.3) · run bladecp update
+  ◆  New version 0.6.0 available (you have 0.5.0) · run bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 17-33 B
@@ -27336,7 +27541,7 @@ exports[`screen: 'update notice' > en 120 color 1`] = `
   Valid until  no date
   API          https://api.bladecp.com
 
-  ◆  New version 0.5.0 available (you have 0.4.3) · run bladecp update
+  ◆  New version 0.6.0 available (you have 0.5.0) · run bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 17-33 B
@@ -27392,8 +27597,8 @@ exports[`screen: 'update notice' > es 40 color 1`] = `
   API
     https://api.bladecp.com
 
-  ◆  Nueva versión 0.5.0 disponible
-     (tienes la 0.4.3) · ejecuta bladecp
+  ◆  Nueva versión 0.6.0 disponible
+     (tienes la 0.5.0) · ejecuta bladecp
      update
 
 --- styles ---
@@ -27454,7 +27659,7 @@ exports[`screen: 'update notice' > es 80 color 1`] = `
   Válida hasta           sin fecha
   API                    https://api.bladecp.com
 
-  ◆  Nueva versión 0.5.0 disponible (tienes la 0.4.3) · ejecuta bladecp update
+  ◆  Nueva versión 0.6.0 disponible (tienes la 0.5.0) · ejecuta bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 25-41 B
@@ -27501,7 +27706,7 @@ exports[`screen: 'update notice' > es 120 color 1`] = `
   Válida hasta           sin fecha
   API                    https://api.bladecp.com
 
-  ◆  Nueva versión 0.5.0 disponible (tienes la 0.4.3) · ejecuta bladecp update
+  ◆  Nueva versión 0.6.0 disponible (tienes la 0.5.0) · ejecuta bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 25-41 B
@@ -27556,8 +27761,8 @@ exports[`screen: 'update notice' > pt-BR 40 color 1`] = `
   API
     https://api.bladecp.com
 
-  ◆  Nova versão 0.5.0 disponível (você
-     está na 0.4.3) · rode bladecp
+  ◆  Nova versão 0.6.0 disponível (você
+     está na 0.5.0) · rode bladecp
      update
 
 --- styles ---
@@ -27616,7 +27821,7 @@ exports[`screen: 'update notice' > pt-BR 80 color 1`] = `
   Validade               sem data
   API                    https://api.bladecp.com
 
-  ◆  Nova versão 0.5.0 disponível (você está na 0.4.3) · rode bladecp update
+  ◆  Nova versão 0.6.0 disponível (você está na 0.5.0) · rode bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 19-35 B
@@ -27663,7 +27868,7 @@ exports[`screen: 'update notice' > pt-BR 120 color 1`] = `
   Validade               sem data
   API                    https://api.bladecp.com
 
-  ◆  Nova versão 0.5.0 disponível (você está na 0.4.3) · rode bladecp update
+  ◆  Nova versão 0.6.0 disponível (você está na 0.5.0) · rode bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 19-35 B
@@ -27699,8 +27904,8 @@ exports[`screen: 'update permission' > en 40 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk
@@ -27708,7 +27913,7 @@ exports[`screen: 'update permission' > en 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Full notes:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -27769,8 +27974,8 @@ exports[`screen: 'update permission' > en 40 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk
@@ -27778,7 +27983,7 @@ exports[`screen: 'update permission' > en 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Full notes:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -27812,13 +28017,13 @@ exports[`screen: 'update permission' > en 80 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -27861,13 +28066,13 @@ exports[`screen: 'update permission' > en 80 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -27889,13 +28094,13 @@ exports[`screen: 'update permission' > en 120 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -27938,13 +28143,13 @@ exports[`screen: 'update permission' > en 120 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -27966,8 +28171,8 @@ exports[`screen: 'update permission' > es 40 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk
@@ -27975,7 +28180,7 @@ exports[`screen: 'update permission' > es 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -28035,8 +28240,8 @@ exports[`screen: 'update permission' > es 40 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk
@@ -28044,7 +28249,7 @@ exports[`screen: 'update permission' > es 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -28077,13 +28282,13 @@ exports[`screen: 'update permission' > es 80 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28126,13 +28331,13 @@ exports[`screen: 'update permission' > es 80 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28154,13 +28359,13 @@ exports[`screen: 'update permission' > es 120 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28203,13 +28408,13 @@ exports[`screen: 'update permission' > es 120 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28231,8 +28436,8 @@ exports[`screen: 'update permission' > pt-BR 40 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk
@@ -28240,7 +28445,7 @@ exports[`screen: 'update permission' > pt-BR 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -28302,8 +28507,8 @@ exports[`screen: 'update permission' > pt-BR 40 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk
@@ -28311,7 +28516,7 @@ exports[`screen: 'update permission' > pt-BR 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -28346,13 +28551,13 @@ exports[`screen: 'update permission' > pt-BR 80 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28395,13 +28600,13 @@ exports[`screen: 'update permission' > pt-BR 80 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28423,13 +28628,13 @@ exports[`screen: 'update permission' > pt-BR 120 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28472,13 +28677,13 @@ exports[`screen: 'update permission' > pt-BR 120 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28500,8 +28705,8 @@ exports[`screen: 'update' > en 40 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk
@@ -28509,14 +28714,14 @@ exports[`screen: 'update' > en 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Full notes:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
-  ◇  Update to 0.5.0? yes
+  ◇  Update to 0.6.0? yes
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.5.0.
+  └  Updated to 0.6.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-11 B | 13-15 B | 17-22 B
@@ -28543,8 +28748,8 @@ exports[`screen: 'update' > en 40 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk
@@ -28552,33 +28757,33 @@ exports[`screen: 'update' > en 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Full notes:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
-  ◇  Update to 0.5.0? yes
+  ◇  Update to 0.6.0? yes
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.5.0."
+  └  Updated to 0.6.0."
 `;
 
 exports[`screen: 'update' > en 80 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  Update to 0.5.0? yes
+  ◇  Update to 0.6.0? yes
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.5.0.
+  └  Updated to 0.6.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-11 B | 13-15 B | 17-22 B
@@ -28602,38 +28807,38 @@ exports[`screen: 'update' > en 80 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  Update to 0.5.0? yes
+  ◇  Update to 0.6.0? yes
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.5.0."
+  └  Updated to 0.6.0."
 `;
 
 exports[`screen: 'update' > en 120 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  Update to 0.5.0? yes
+  ◇  Update to 0.6.0? yes
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.5.0.
+  └  Updated to 0.6.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-11 B | 13-15 B | 17-22 B
@@ -28657,27 +28862,27 @@ exports[`screen: 'update' > en 120 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.4.3 · npm, global
-  ◆  Latest: 0.5.0
+  ◇  Installed: 0.5.0 · npm, global
+  ◆  Latest: 0.6.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  Update to 0.5.0? yes
+  ◇  Update to 0.6.0? yes
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.5.0."
+  └  Updated to 0.6.0."
 `;
 
 exports[`screen: 'update' > es 40 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk
@@ -28685,14 +28890,14 @@ exports[`screen: 'update' > es 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
-  ◇  ¿Actualizar a la 0.5.0? sí
+  ◇  ¿Actualizar a la 0.6.0? sí
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.5.0.
+  └  Actualizada a la 0.6.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-17 B | 19-20 B | 22-23 B | 25-31 B | 33-35 B
@@ -28719,8 +28924,8 @@ exports[`screen: 'update' > es 40 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk
@@ -28728,33 +28933,33 @@ exports[`screen: 'update' > es 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
-  ◇  ¿Actualizar a la 0.5.0? sí
+  ◇  ¿Actualizar a la 0.6.0? sí
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.5.0."
+  └  Actualizada a la 0.6.0."
 `;
 
 exports[`screen: 'update' > es 80 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  ¿Actualizar a la 0.5.0? sí
+  ◇  ¿Actualizar a la 0.6.0? sí
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.5.0.
+  └  Actualizada a la 0.6.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-17 B | 19-20 B | 22-23 B | 25-31 B | 33-35 B
@@ -28778,38 +28983,38 @@ exports[`screen: 'update' > es 80 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  ¿Actualizar a la 0.5.0? sí
+  ◇  ¿Actualizar a la 0.6.0? sí
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.5.0."
+  └  Actualizada a la 0.6.0."
 `;
 
 exports[`screen: 'update' > es 120 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  ¿Actualizar a la 0.5.0? sí
+  ◇  ¿Actualizar a la 0.6.0? sí
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.5.0.
+  └  Actualizada a la 0.6.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-17 B | 19-20 B | 22-23 B | 25-31 B | 33-35 B
@@ -28833,27 +29038,27 @@ exports[`screen: 'update' > es 120 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Más reciente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Más reciente: 0.6.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  ¿Actualizar a la 0.5.0? sí
+  ◇  ¿Actualizar a la 0.6.0? sí
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.5.0."
+  └  Actualizada a la 0.6.0."
 `;
 
 exports[`screen: 'update' > pt-BR 40 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk
@@ -28861,14 +29066,14 @@ exports[`screen: 'update' > pt-BR 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
-  ◇  Atualizar para a 0.5.0? sim
+  ◇  Atualizar para a 0.6.0? sim
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.5.0.
+  └  Atualizada para a 0.6.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-15 B | 17-18 B | 20-26 B | 28-30 B
@@ -28895,8 +29100,8 @@ exports[`screen: 'update' > pt-BR 40 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk
@@ -28904,33 +29109,33 @@ exports[`screen: 'update' > pt-BR 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.5.0
+cli/releases/tag/v0.6.0
   │
-  ◇  Atualizar para a 0.5.0? sim
+  ◇  Atualizar para a 0.6.0? sim
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.5.0."
+  └  Atualizada para a 0.6.0."
 `;
 
 exports[`screen: 'update' > pt-BR 80 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  Atualizar para a 0.5.0? sim
+  ◇  Atualizar para a 0.6.0? sim
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.5.0.
+  └  Atualizada para a 0.6.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-15 B | 17-18 B | 20-26 B | 28-30 B
@@ -28954,38 +29159,38 @@ exports[`screen: 'update' > pt-BR 80 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  Atualizar para a 0.5.0? sim
+  ◇  Atualizar para a 0.6.0? sim
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.5.0."
+  └  Atualizada para a 0.6.0."
 `;
 
 exports[`screen: 'update' > pt-BR 120 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  Atualizar para a 0.5.0? sim
+  ◇  Atualizar para a 0.6.0? sim
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.5.0.
+  └  Atualizada para a 0.6.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-15 B | 17-18 B | 20-26 B | 28-30 B
@@ -29009,19 +29214,19 @@ exports[`screen: 'update' > pt-BR 120 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.4.3 · npm, global
-  ◆  Mais recente: 0.5.0
+  ◇  Instalada: 0.5.0 · npm, global
+  ◆  Mais recente: 0.6.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.5.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
   │
-  ◇  Atualizar para a 0.5.0? sim
+  ◇  Atualizar para a 0.6.0? sim
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.5.0."
+  └  Atualizada para a 0.6.0."
 `;
 
 exports[`screen: 'watch' > en 40 color 1`] = `

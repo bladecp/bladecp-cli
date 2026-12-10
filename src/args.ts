@@ -109,6 +109,7 @@ export type HelpGroup =
   | 'account'
   | 'servers'
   | 'sites'
+  | 'usage'
   | 'migrations'
   | 'partner'
   | 'automation'
@@ -119,6 +120,7 @@ export const HELP_GROUPS: readonly HelpGroup[] = [
   'account',
   'servers',
   'sites',
+  'usage',
   'migrations',
   'partner',
   'automation',

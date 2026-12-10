@@ -120,6 +120,34 @@ ela nunca pergunta e responde em JSON.
 | `bladecp wordpress task <server> <task> [--external-id <id>] [--wait]` | Ver como foi uma tarefa do WordPress |
 | `bladecp components list` | Listar os componentes do catálogo da BladeCP |
 
+#### GPU, modelos de IA e saldo
+
+| Comando | O que faz |
+| --- | --- |
+| `bladecp gpu catalog [--currency <code>]` | Listar as placas de GPU com preço ao vivo e estoque |
+| `bladecp gpu list [--all]` | Listar suas máquinas de GPU |
+| `bladecp gpu show <machine>` | Ver uma máquina, o comando SSH, o gasto e as sessões |
+| `bladecp gpu create [--flavor <id\|card>] [--name <name>] [--recipe none\|jupyter] [--ssh-key <key>]... [--yes]` | Criar uma máquina depois de ver o preço e a reserva |
+| `bladecp gpu hibernate <machine>` | Parar a placa e guardar o disco |
+| `bladecp gpu restore <machine>` | Ligar de novo uma máquina hibernada |
+| `bladecp gpu reboot <machine> [--yes]` | Reiniciar uma máquina |
+| `bladecp gpu delete <machine> [--yes]` | Apagar uma máquina e o disco dela |
+| `bladecp gpu ssh-keys list` | Listar as chaves SSH das máquinas |
+| `bladecp gpu ssh-keys add <file> [--name <name>]` | Adicionar uma chave SSH pública (chave privada é recusada) |
+| `bladecp gpu ssh-keys remove <key> [--yes]` | Remover uma chave SSH |
+| `bladecp ai models [--currency <code>]` | Listar os modelos de IA com o preço por milhão de tokens |
+| `bladecp ai keys list` | Listar suas chaves de modelo, gasto e tetos |
+| `bladecp ai keys create --name <name> [--spend-cap <amount>] [--model <id>]... [--expires-in <days>]` | Criar uma chave de modelo (o texto aparece uma vez) |
+| `bladecp ai keys update <key> [--name <name>] [--spend-cap <amount\|none>] [--model <id>]... [--all-models] [--yes]` | Mudar o nome, o teto ou os modelos de uma chave |
+| `bladecp ai keys revoke <key> [--yes]` | Revogar uma chave de modelo |
+| `bladecp ai usage [--days <n>]` | Ver requisições, tokens e gasto por modelo e por chave |
+| `bladecp ai limits` | Ver os limites, o orçamento e o teto |
+| `bladecp ai limits set [--daily <amount\|none>] [--monthly <amount\|none>] [--yes]` | Definir o orçamento diário e mensal |
+| `bladecp balance` | Ver o saldo, o que está reservado e gasto, e a página de recarga |
+| `bladecp balance entries [--filter topups\|gpu\|models] [--page <n>] [--limit <n>]` | Listar o extrato do saldo |
+
+Ler exige uma chave com `gpu:read`, `ai:read` ou `wallet:read`. Mudar exige `gpu:write` ou `ai:write`, que a chave só recebe com as ações que gastam dinheiro ligadas no BladeCP Hub, em Chaves de API; sem isso, para com `spend_actions_disabled` (saída 4). Saldo curto para com `insufficient_balance` (saída 6), dizendo quanto falta e a página de recarga. A recarga é feita no Hub; o `--json` mantém os valores em micros (1 centavo = 10.000 micros).
+
 #### Parceiros (chaves de parceiro)
 
 | Comando | O que faz |
@@ -146,6 +174,21 @@ ela nunca pergunta e responde em JSON.
 | `bladecp partner vibe resume <account> [--yes]` | Colocar uma conta Vibe no ar de novo após inatividade |
 | `bladecp partner vibe terminate <account> [--yes]` | Encerrar uma conta Vibe de vez |
 | `bladecp partner vibe open <account> [--no-browser]` | Entrar no Vibe como dono da conta, com um link de uso único |
+| `bladecp partner usage list [--status <status>] [--capability <gpu|ai>] [--page <n>] [--limit <n>]` | Listar as contas de uso dos seus clientes |
+| `bladecp partner usage show <account>` | Mostrar uma conta de uso: produtos, crédito, limites e consumo |
+| `bladecp partner usage find <external-id>` | Achar a conta de uso de um serviço seu |
+| `bladecp partner usage limits <account> [--daily <amount|none>] [--monthly <amount|none>] [--max-machines <n|none>] [--card <id>]... [--all-cards] [--model <id>]... [--all-models] [--yes]` | Alterar os seus limites de uma conta de uso |
+| `bladecp partner usage suspend <account> [--capability <gpu|ai>] [--reason <reason>] [--yes]` | Suspender uma conta de uso ou um dos produtos dela |
+| `bladecp partner usage reactivate <account> [--capability <gpu|ai>] [--yes]` | Reativar uma conta de uso suspensa ou em encerramento |
+| `bladecp partner usage open <account> [--capability <gpu|ai>] [--no-browser]` | Abrir o Panel do cliente com um link de uso único |
+| `bladecp partner usage spend <account> [--from <YYYY-MM-DD>] [--to <YYYY-MM-DD>] [--by <hour|day>]` | Mostrar o consumo de uma conta de uso por hora ou por dia |
+| `bladecp partner usage machines <account>` | Listar as máquinas de GPU de uma conta de uso |
+| `bladecp partner usage hibernate-all <account> [--yes]` | Hibernar todas as máquinas de GPU de uma conta de uso |
+| `bladecp partner usage keys <account>` | Listar as chaves de modelo de uma conta de uso |
+| `bladecp partner usage settlements [--status <pending|applied|partial>] [--account <id>] [--limit <n>]` | Listar as horas fechadas a descontar do crédito dos seus clientes |
+| `bladecp partner usage catalog [--currency <code>]` | Mostrar as placas e os modelos que você vende, com atacado e preço de venda |
+| `bladecp partner usage balance` | Mostrar o seu saldo de partner |
+| `bladecp partner usage balance entries [--filter <topups|gpu|models>] [--page <n>] [--limit <n>]` | Mostrar o extrato do seu saldo de partner |
 | `bladecp partner marketplace summary` | Mostrar os ganhos por moeda e quanto do servidor-base eles já cobrem |
 | `bladecp partner marketplace orders [--status <status>] [--page <n>] [--limit <n>]` | Listar as vendas que a BladeCP fez dos seus planos |
 | `bladecp partner marketplace commissions [--status <status>] [--page <n>] [--limit <n>]` | Listar cada fatura paga: a venda, a comissão da BladeCP e o que você recebe |

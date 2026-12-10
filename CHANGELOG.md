@@ -4,6 +4,79 @@ All notable changes to the BladeCP CLI are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.5.0] - 2026-12-10
+
+### Added
+
+- `bladecp gpu`: GPU machines on demand, paid from the balance.
+  `gpu catalog` lists the cards with the price per hour on and hibernated,
+  what starting a machine reserves and the stock. `gpu list` and
+  `gpu show <machine>` show the machines, the SSH command (and the Jupyter
+  tunnel), the session, the spend of 7 days and of the month, and the latest
+  sessions. `gpu create` shows the price and the reservation and asks before
+  spending; `gpu hibernate`, `restore`, `reboot` and `delete` change a
+  machine (reboot and delete ask first). `gpu ssh-keys list|add|remove`
+  manages the SSH keys; a private key is refused and never sent.
+- `bladecp ai`: the AI models API. `ai models` lists the models with the
+  price per million tokens and the address apps call. `ai keys list|create|
+  update|revoke` manages the model keys; the text of a new key shows once,
+  is never written to a file or a log, and after a network failure the CLI
+  checks the list before sending again. `ai usage [--days]` and `ai limits`
+  show the usage and the limits; `ai limits set` sets the daily and monthly
+  budget.
+- `bladecp balance` shows the balance, what is reserved, the spend of today,
+  7 days and the month, how long it lasts and the automatic top-up (read
+  only). `bladecp balance entries [--filter] [--page] [--limit]` lists the
+  statement. Topping up is done in the BladeCP Hub: the commands show the
+  address.
+- Amounts are shown in the currency of the balance; `--json` keeps the API
+  values in micros (1 cent = 10,000 micros).
+- New error codes: `insufficient_balance` and `wallet_required` (exit 6,
+  with how much is missing and the top-up page), `spend_actions_disabled`
+  (exit 4, says where to turn actions that spend money on in the Hub),
+  `usage_access_blocked`, `oauth_not_allowed`, the GPU and model refusals
+  (`out_of_stock`, `invalid_state`, `model_key_name_in_use` and others) and
+  `model_key_lost` / `model_key_unconfirmed` (exit 8).
+- `bladecp partner usage`: GPU and AI models sold by a partner to its
+  customers (keys with the `usage:*` scopes). `partner usage list`, `show
+  <account>` and `find <external-id>` read the usage accounts (products,
+  service IDs, the credit the WHMCS module reported and what the customer can
+  still spend, the limits in force, the spend of today and the month).
+  `limits` changes the partner limits (spend per day and month, machines at
+  once, allowed cards and models; `none` and `--all-*` clear them) with the
+  version it read. `suspend` (with `--capability` and `--reason`) and
+  `reactivate` ask first on a terminal. `open` creates the one-time link to
+  the customer's Panel and opens the browser. `spend` shows the sale by day or
+  hour with the wholesale and what was debited; `machines` and `keys` list the
+  GPU machines and model keys without any address, SSH command or part of a
+  key; `hibernate-all` hibernates every machine of an account. `settlements`
+  lists the closed hours to debit from the credit of the customers (read only),
+  `catalog` the cards and models with wholesale, direct and sale prices and the
+  margin, and `balance` / `balance entries` the partner balance and its
+  statement. There is no command to end a usage account: it ends when the
+  WHMCS service is terminated.
+- New error codes for partner usage accounts: `usage_not_enrolled` and
+  `usage_enrollment_inactive` (exit 4), `stale_resource_version`,
+  `usage_account_terminated`, `suspended_by_bladecp`,
+  `usage_account_not_eligible`, `unknown_flavor` and `currency_not_allowed`
+  (exit 6). `fx_rate_missing` also comes as a 503 (exit 8).
+
+### Changed
+
+- `bladecp gpu create` and `bladecp gpu delete` need `--yes` without a
+  terminal, because they spend money or erase a disk.
+- An `insufficient_scope` refusal names the permission the key lacks; for
+  `gpu:write` and `ai:write` it says how to get a key that has it.
+- Text shaped like a key of the AI models API (`bcp_ai_...`) is redacted
+  from every output, error and `--debug` line, like API keys. The only
+  exception is the text of a new model key, shown once by
+  `bladecp ai keys create` (and in its `--json`).
+- `bladecp whoami` names the new permissions (`gpu:read`, `gpu:write`,
+  `ai:read`, `ai:write`, `wallet:read`, and for partners `usage:read`,
+  `usage:write`, `usage:lifecycle`, `usage:sso`).
+- A partner command run with a customer key also stops with `partner_only`
+  when the API answers 404 `not_a_partner` (the usage routes).
+
 ## [0.4.3] - 2026-10-20
 
 ### Changed
