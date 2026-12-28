@@ -53,7 +53,8 @@ Failure:
 | `error.hint` | A suggested next step, when there is one. |
 
 Some errors add fields of their own, for example `phase` on `phase_conflict`,
-`matches` on `ambiguous_id`, `retryReason` on `retry_unavailable` and
+`matches` on `ambiguous_id`, `retryReason` on `retry_unavailable`,
+`availableFrom` on `domain_unavailable` (only when the date is known) and
 `migrationUuid`, `partnerPlanId` and `locationId` on `migration_in_progress`.
 An answer from the API that does not follow its contract (an HTML page with
 status 200, a missing field) is `invalid_response` with exit code `1`.

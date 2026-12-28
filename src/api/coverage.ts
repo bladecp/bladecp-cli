@@ -52,6 +52,30 @@ export const COVERAGE: Record<OperationId, Coverage> = {
   postProvisionsByUuidWordpressThemesBySlugUpdate: { command: 'wordpress.update.theme' },
   getProvisionsByUuidWordpressCommandsById: { command: 'wordpress.task' },
 
+  // Backups (opt-in key scopes; no command yet, `bladecp api` reaches them)
+  getProvisionsByUuidBackups: { api: 'advanced' },
+  getProvisionsByUuidBackupsByRunIdComplete: { api: 'advanced' },
+  'getProvisionsByUuidBackupsByRunIdDatabase-users': { api: 'advanced' },
+  'getProvisionsByUuidBackupsByRunIdDatabase-usersByAccountIdCurrent': { api: 'advanced' },
+  getProvisionsByUuidBackupsByRunIdDatabases: { api: 'advanced' },
+  getProvisionsByUuidBackupsByRunIdFiles: { api: 'advanced' },
+  getProvisionsByUuidBackupsByRunIdMailboxes: { api: 'advanced' },
+  'getProvisionsByUuidBackupsDatabase-users': { api: 'advanced' },
+  getProvisionsByUuidBackupsDatabases: { api: 'advanced' },
+  getProvisionsByUuidBackupsDatabasesCurrent: { api: 'advanced' },
+  getProvisionsByUuidBackupsDownloads: { api: 'advanced' },
+  getProvisionsByUuidBackupsMailboxes: { api: 'advanced' },
+  getProvisionsByUuidBackupsOperations: { api: 'advanced' },
+  getProvisionsByUuidBackupsOperationsByOperationId: { api: 'advanced' },
+  postProvisionsByUuidBackups: { api: 'advanced' },
+  postProvisionsByUuidBackupsCompleteRestores: { api: 'advanced' },
+  postProvisionsByUuidBackupsDownloads: { api: 'advanced' },
+  postProvisionsByUuidBackupsDownloadsByOperationIdLink: { api: 'advanced' },
+  postProvisionsByUuidBackupsMailboxesRestores: { api: 'advanced' },
+  postProvisionsByUuidBackupsOperationsByOperationIdUndo: { api: 'advanced' },
+  postProvisionsByUuidBackupsRestores: { api: 'advanced' },
+  postProvisionsByUuidBackupsRestoresPreview: { api: 'advanced' },
+
   // Components
   getComponentsCatalog: { command: 'components.list' },
 
@@ -64,7 +88,6 @@ export const COVERAGE: Record<OperationId, Coverage> = {
 
   // Partner: customers' servers
   postProvisionsSimple: { command: 'partner.servers.create' },
-  postProvisions: { api: 'advanced' },
   patchProvisionsByUuid: { command: 'partner.servers.plan' },
   patchProvisionsByUuidOptions: { command: 'partner.servers.options' },
   deleteProvisionsByUuid: { command: 'partner.servers.delete' },
@@ -72,6 +95,8 @@ export const COVERAGE: Record<OperationId, Coverage> = {
   postProvisionsByUuidSuspend: { command: 'partner.servers.suspend' },
   postProvisionsByUuidUnsuspend: { command: 'partner.servers.unsuspend' },
   'postProvisionsByUuidSso-link': { command: 'partner.servers.open' },
+  // Signed by the WHMCS installation: only the module opens the Panel this way.
+  'postProvisionsByUuidPanel-access': MACHINE,
 
   // Partner: Vibe accounts
   'getVibeAccountsBy-external-serviceByExternalServiceId': { command: 'partner.vibe.find' },

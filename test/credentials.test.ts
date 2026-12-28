@@ -111,8 +111,8 @@ describe('key precedence', () => {
 
   it('knows the nameservers only for the official API', () => {
     expect(nameserversFor('https://api.bladecp.com')).toEqual([
-      'kant.ns.bladecp.com',
-      'hegel.ns.bladecp.com',
+      'roy.ns.bladecp.com',
+      'pris.ns.bladecp.com',
     ]);
     expect(nameserversFor('https://gateway.example.com')).toEqual([]);
     expect(nameserversFor('http://127.0.0.1:8787')).toEqual([]);

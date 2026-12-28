@@ -29,7 +29,8 @@ export type Coverage =
       /**
        * `machine`: a step of an integration between systems (the WHMCS module,
        * federation, sign-in exchanges), not something a person runs.
-       * `advanced`: a low-level form of something a command already does.
+       * `advanced`: a low-level form of something a command already does, or a
+       * route that has no command yet.
        * `probe`: a connectivity check.
        */
       api: 'machine' | 'advanced' | 'probe';

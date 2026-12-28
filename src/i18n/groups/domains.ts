@@ -47,8 +47,9 @@ export const en = {
   'domains.unavailable': '{host} cannot be used.',
   'domains.reason.hostTaken':
     'It is already on a BladeCP server. If the server is yours, you see it with:',
+  'domains.reason.availableFrom': 'It will be available from {date}.',
   'domains.reason.zoneOther':
-    'It belongs to another BladeCP account. If the domain is yours, talk to support:',
+    'It is not available right now. If the domain is yours, talk to support:',
   'domains.reason.unknown': 'BladeCP did not say why.',
   'domains.error.host': '"{host}" is not a domain. Write it like blog.example.com.',
   'domains.error.primary': '{host} is the main domain of this server and always stays with it.',
@@ -56,7 +57,7 @@ export const en = {
   'domains.hint.inUse':
     'The domain is already on this server or on another one. See why with bladecp domains check {host}.',
   'domains.hint.zone':
-    'The domain belongs to another BladeCP account. If it is yours, talk to support: {support}',
+    'The domain is not available right now. If it is yours, talk to support: {support}',
   'domains.hint.limit':
     'The server has reached its limit of additional domains. Remove one first, or move to a larger plan.',
 };
@@ -106,8 +107,9 @@ export const ptBR: Record<keyof typeof en, string> = {
   'domains.unavailable': '{host} não pode ser usado.',
   'domains.reason.hostTaken':
     'Ele já está em um servidor da BladeCP. Se o servidor é seu, você o vê com:',
+  'domains.reason.availableFrom': 'Ele fica disponível a partir de {date}.',
   'domains.reason.zoneOther':
-    'Ele pertence a outra conta da BladeCP. Se o domínio é seu, fale com o suporte:',
+    'Ele não está disponível no momento. Se o domínio é seu, fale com o suporte:',
   'domains.reason.unknown': 'A BladeCP não disse o motivo.',
   'domains.error.host': '"{host}" não é um domínio. Escreva como blog.example.com.',
   'domains.error.primary': '{host} é o domínio principal deste servidor e sempre fica com ele.',
@@ -115,7 +117,7 @@ export const ptBR: Record<keyof typeof en, string> = {
   'domains.hint.inUse':
     'O domínio já está neste servidor ou em outro. Veja o motivo com bladecp domains check {host}.',
   'domains.hint.zone':
-    'O domínio pertence a outra conta da BladeCP. Se ele é seu, fale com o suporte: {support}',
+    'O domínio não está disponível no momento. Se ele é seu, fale com o suporte: {support}',
   'domains.hint.limit':
     'O servidor chegou ao limite de domínios adicionais. Remova um antes, ou passe para um plano maior.',
 };
@@ -165,8 +167,9 @@ export const es: Record<keyof typeof en, string> = {
   'domains.unavailable': '{host} no se puede usar.',
   'domains.reason.hostTaken':
     'Ya está en un servidor de BladeCP. Si el servidor es tuyo, lo ves con:',
+  'domains.reason.availableFrom': 'Estará disponible a partir del {date}.',
   'domains.reason.zoneOther':
-    'Pertenece a otra cuenta de BladeCP. Si el dominio es tuyo, habla con soporte:',
+    'No está disponible en este momento. Si el dominio es tuyo, habla con soporte:',
   'domains.reason.unknown': 'BladeCP no dijo por qué.',
   'domains.error.host': '"{host}" no es un dominio. Escríbelo como blog.example.com.',
   'domains.error.primary':
@@ -175,7 +178,7 @@ export const es: Record<keyof typeof en, string> = {
   'domains.hint.inUse':
     'El dominio ya está en este servidor o en otro. Ve por qué con bladecp domains check {host}.',
   'domains.hint.zone':
-    'El dominio pertenece a otra cuenta de BladeCP. Si es tuyo, habla con soporte: {support}',
+    'El dominio no está disponible en este momento. Si es tuyo, habla con soporte: {support}',
   'domains.hint.limit':
     'El servidor llegó al límite de dominios adicionales. Quita uno antes, o pasa a un plan más grande.',
 };

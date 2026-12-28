@@ -82,7 +82,7 @@ export function resolveHubUrl(apiUrl: string, env: Record<string, string | undef
 }
 
 /** Nameservers of the BladeCP DNS, the ones the Hub shows for the official API. */
-export const OFFICIAL_NAMESERVERS = ['kant.ns.bladecp.com', 'hegel.ns.bladecp.com'] as const;
+export const OFFICIAL_NAMESERVERS = ['roy.ns.bladecp.com', 'pris.ns.bladecp.com'] as const;
 
 /**
  * Nameservers a migrated domain can point to. Only the official API has

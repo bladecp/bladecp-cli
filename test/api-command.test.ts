@@ -152,7 +152,14 @@ describe('bladecp api list', () => {
       command: string | null;
       apiOnly?: string;
     }[];
-    expect(routes.length).toBe(150);
+    expect(routes.length).toBe(172);
+    // The API retired the full form: a server is created only through /simple.
+    const creation = routes.filter(
+      (r) => r.method === 'POST' && /^\/customer\/provisions(\/simple)?$/.test(r.path),
+    );
+    expect(creation.map((r) => [r.path, r.command])).toEqual([
+      ['/customer/provisions/simple', 'bladecp partner servers create'],
+    ]);
     expect(routes.find((r) => r.path === '/customer/me')?.command).toBe('bladecp whoami');
     expect(routes.find((r) => r.path === '/customer/me/wallet')?.command).toBe('bladecp balance');
     expect(routes.find((r) => r.path === '/customer/me/gpu/instances/{uuid}/usage')).toMatchObject({

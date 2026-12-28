@@ -314,7 +314,7 @@ describe('migration actions', () => {
     });
     expect(result.code).toBe(0);
     expect(result.stdout).toContain(
-      'At the provider where you registered the domain, use these nameservers:\n  kant.ns.bladecp.com\n  hegel.ns.bladecp.com\n',
+      'At the provider where you registered the domain, use these nameservers:\n  roy.ns.bladecp.com\n  pris.ns.bladecp.com\n',
     );
     expect(result.stdout).toContain('Or point the A record of the domain to 203.0.113.10.');
 
@@ -326,7 +326,7 @@ describe('migration actions', () => {
       phase: 'cutover_pending',
       domainPointing: {
         optional: true,
-        nameservers: ['kant.ns.bladecp.com', 'hegel.ns.bladecp.com'],
+        nameservers: ['roy.ns.bladecp.com', 'pris.ns.bladecp.com'],
         aRecord: '203.0.113.10',
       },
     });
@@ -346,7 +346,7 @@ describe('migration actions', () => {
     });
     expect(result.code).toBe(0);
     expect(result.stdout).toContain('Migração concluída, apontar o domínio é opcional');
-    expect(result.stdout).toContain('kant.ns.bladecp.com');
+    expect(result.stdout).toContain('roy.ns.bladecp.com');
     expect(result.stdout).not.toContain('registro A');
   });
 
@@ -536,6 +536,18 @@ describe('error mapping', () => {
       code: 'domain_unavailable',
       exitCode: 6,
     });
+    // The date only counts when it is one.
+    for (const [availableFrom, details] of [
+      ['2026-12-29T12:00:00.000Z', { availableFrom: '2026-12-29T12:00:00.000Z' }],
+      ['soon', undefined],
+      [undefined, undefined],
+    ] as const) {
+      const described = describeApiError(
+        new ApiError(409, 'DOMAIN_UNAVAILABLE', undefined, undefined, { availableFrom }),
+      );
+      expect(described.code).toBe('domain_unavailable');
+      expect(described.details).toEqual(details);
+    }
     expect(describeApiError(new ApiError(403, 'KEY_BOUND_TO_MIGRATION', undefined))).toMatchObject({
       code: 'key_bound_to_migration',
       exitCode: 4,

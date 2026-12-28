@@ -6602,8 +6602,8 @@ exports[`screen: 'partner migrations show complete' > en 40 color 1`] = `
 
   Domain (optional) ────────────────────
   Domain       shop.example.org
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   A record     203.0.113.10
   Pointing the domain is optional: the
   old site stays online until the
@@ -6629,7 +6629,7 @@ exports[`screen: 'partner migrations show complete' > en 40 color 1`] = `
 24: 2-4 f8b8b98
 27: 9-18 f8b8b98 | 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f424256 | 25-25 f3f3f54 | 26-26 f3d3d51 | 27-27 f3b3b4e | 28-28 f38384b | 29-29 f363648 | 30-30 f343445 | 31-31 f313142 | 32-32 f2f2f3f | 33-33 f2c2c3c | 34-34 f2a2a39 | 35-35 f282837 | 36-36 f252534 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
 28: 2-7 f8b8b98
-29: 2-12 f8b8b98 | 34-35 f8b8b98
+29: 2-12 f8b8b98 | 33-34 f8b8b98
 30: 0-14 f8b8b98
 31: 2-9 f8b8b98
 32: 0-37 f8b8b98
@@ -6667,8 +6667,8 @@ exports[`screen: 'partner migrations show complete' > en 40 plain 1`] = `
 
   Domain (optional) ────────────────────
   Domain       shop.example.org
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   A record     203.0.113.10
   Pointing the domain is optional: the
   old site stays online until the
@@ -6698,7 +6698,7 @@ exports[`screen: 'partner migrations show complete' > en 80 color 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Pointing the domain is optional: the old site stays online until the client
   points it.
@@ -6722,7 +6722,7 @@ exports[`screen: 'partner migrations show complete' > en 80 color 1`] = `
 18: 2-4 f8b8b98
 20: 9-18 f8b8b98 | 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
 21: 2-7 f8b8b98
-22: 2-12 f8b8b98 | 34-36 f8b8b98
+22: 2-12 f8b8b98 | 33-35 f8b8b98
 23: 2-9 f8b8b98
 24: 0-76 f8b8b98
 25: 0-11 f8b8b98"
@@ -6751,7 +6751,7 @@ exports[`screen: 'partner migrations show complete' > en 80 plain 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Pointing the domain is optional: the old site stays online until the client
   points it."
@@ -6780,7 +6780,7 @@ exports[`screen: 'partner migrations show complete' > en 120 color 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Pointing the domain is optional: the old site stays online until the client
   points it.
@@ -6804,7 +6804,7 @@ exports[`screen: 'partner migrations show complete' > en 120 color 1`] = `
 18: 2-4 f8b8b98
 20: 9-18 f8b8b98 | 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
 21: 2-7 f8b8b98
-22: 2-12 f8b8b98 | 34-36 f8b8b98
+22: 2-12 f8b8b98 | 33-35 f8b8b98
 23: 2-9 f8b8b98
 24: 0-76 f8b8b98
 25: 0-11 f8b8b98"
@@ -6833,7 +6833,7 @@ exports[`screen: 'partner migrations show complete' > en 120 plain 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Pointing the domain is optional: the old site stays online until the client
   points it."
@@ -6871,8 +6871,8 @@ exports[`screen: 'partner migrations show complete' > es 40 color 1`] = `
 
   Dominio (opcional) ───────────────────
   Dominio      shop.example.org
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apuntar el dominio es opcional: el
   sitio antiguo sigue en línea hasta
@@ -6898,7 +6898,7 @@ exports[`screen: 'partner migrations show complete' > es 40 color 1`] = `
 26: 2-12 f8b8b98
 29: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f49495f | 23-23 f46465c | 24-24 f444459 | 25-25 f414156 | 26-26 f3f3f53 | 27-27 f3c3c50 | 28-28 f3a3a4d | 29-29 f37374a | 30-30 f353547 | 31-31 f323243 | 32-32 f303040 | 33-33 f2d2d3d | 34-34 f2b2b3a | 35-35 f282837 | 36-36 f262634 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
 30: 2-8 f8b8b98
-31: 2-12 f8b8b98 | 34-35 f8b8b98
+31: 2-12 f8b8b98 | 33-34 f8b8b98
 32: 0-14 f8b8b98
 33: 2-11 f8b8b98
 34: 0-35 f8b8b98
@@ -6938,8 +6938,8 @@ exports[`screen: 'partner migrations show complete' > es 40 plain 1`] = `
 
   Dominio (opcional) ───────────────────
   Dominio      shop.example.org
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apuntar el dominio es opcional: el
   sitio antiguo sigue en línea hasta
@@ -6969,7 +6969,7 @@ exports[`screen: 'partner migrations show complete' > es 80 color 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apuntar el dominio es opcional: el sitio antiguo sigue en línea hasta que el
   cliente lo apunte.
@@ -6993,7 +6993,7 @@ exports[`screen: 'partner migrations show complete' > es 80 color 1`] = `
 18: 2-12 f8b8b98
 20: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 21: 2-8 f8b8b98
-22: 2-12 f8b8b98 | 34-36 f8b8b98
+22: 2-12 f8b8b98 | 33-35 f8b8b98
 23: 2-11 f8b8b98
 24: 0-77 f8b8b98
 25: 0-19 f8b8b98"
@@ -7022,7 +7022,7 @@ exports[`screen: 'partner migrations show complete' > es 80 plain 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apuntar el dominio es opcional: el sitio antiguo sigue en línea hasta que el
   cliente lo apunte."
@@ -7051,7 +7051,7 @@ exports[`screen: 'partner migrations show complete' > es 120 color 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apuntar el dominio es opcional: el sitio antiguo sigue en línea hasta que el
   cliente lo apunte.
@@ -7075,7 +7075,7 @@ exports[`screen: 'partner migrations show complete' > es 120 color 1`] = `
 18: 2-12 f8b8b98
 20: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 21: 2-8 f8b8b98
-22: 2-12 f8b8b98 | 34-36 f8b8b98
+22: 2-12 f8b8b98 | 33-35 f8b8b98
 23: 2-11 f8b8b98
 24: 0-77 f8b8b98
 25: 0-19 f8b8b98"
@@ -7104,7 +7104,7 @@ exports[`screen: 'partner migrations show complete' > es 120 plain 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apuntar el dominio es opcional: el sitio antiguo sigue en línea hasta que el
   cliente lo apunte."
@@ -7143,8 +7143,8 @@ exports[`screen: 'partner migrations show complete' > pt-BR 40 color 1`] = `
 
   Domínio (opcional) ───────────────────
   Domínio      shop.example.org
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apontar o domínio é opcional: o site
   antigo continua no ar até o cliente
@@ -7170,7 +7170,7 @@ exports[`screen: 'partner migrations show complete' > pt-BR 40 color 1`] = `
 27: 2-11 f8b8b98
 30: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f49495f | 23-23 f46465c | 24-24 f444459 | 25-25 f414156 | 26-26 f3f3f53 | 27-27 f3c3c50 | 28-28 f3a3a4d | 29-29 f37374a | 30-30 f353547 | 31-31 f323243 | 32-32 f303040 | 33-33 f2d2d3d | 34-34 f2b2b3a | 35-35 f282837 | 36-36 f262634 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
 31: 2-8 f8b8b98
-32: 2-12 f8b8b98 | 34-35 f8b8b98
+32: 2-12 f8b8b98 | 33-34 f8b8b98
 33: 0-14 f8b8b98
 34: 2-11 f8b8b98
 35: 0-37 f8b8b98
@@ -7211,8 +7211,8 @@ exports[`screen: 'partner migrations show complete' > pt-BR 40 plain 1`] = `
 
   Domínio (opcional) ───────────────────
   Domínio      shop.example.org
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apontar o domínio é opcional: o site
   antigo continua no ar até o cliente
@@ -7242,7 +7242,7 @@ exports[`screen: 'partner migrations show complete' > pt-BR 80 color 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apontar o domínio é opcional: o site antigo continua no ar até o cliente
   apontar.
@@ -7266,7 +7266,7 @@ exports[`screen: 'partner migrations show complete' > pt-BR 80 color 1`] = `
 18: 2-11 f8b8b98
 20: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 21: 2-8 f8b8b98
-22: 2-12 f8b8b98 | 34-36 f8b8b98
+22: 2-12 f8b8b98 | 33-35 f8b8b98
 23: 2-11 f8b8b98
 24: 0-73 f8b8b98
 25: 0-9 f8b8b98"
@@ -7295,7 +7295,7 @@ exports[`screen: 'partner migrations show complete' > pt-BR 80 plain 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apontar o domínio é opcional: o site antigo continua no ar até o cliente
   apontar."
@@ -7324,7 +7324,7 @@ exports[`screen: 'partner migrations show complete' > pt-BR 120 color 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apontar o domínio é opcional: o site antigo continua no ar até o cliente
   apontar.
@@ -7348,7 +7348,7 @@ exports[`screen: 'partner migrations show complete' > pt-BR 120 color 1`] = `
 18: 2-11 f8b8b98
 20: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 21: 2-8 f8b8b98
-22: 2-12 f8b8b98 | 34-36 f8b8b98
+22: 2-12 f8b8b98 | 33-35 f8b8b98
 23: 2-11 f8b8b98
 24: 0-73 f8b8b98
 25: 0-9 f8b8b98"
@@ -7377,7 +7377,7 @@ exports[`screen: 'partner migrations show complete' > pt-BR 120 plain 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      shop.example.org
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Apontar o domínio é opcional: o site antigo continua no ar até o cliente
   apontar."

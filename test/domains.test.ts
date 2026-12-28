@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 
 import { normalizeHost } from '../src/commands/domains.js';
+import { formatDate } from '../src/format.js';
 import { domainsState, seedDomains } from './helpers/mock/domains.js';
 import { LIVE_KEY, type MockApi, startMockApi } from './helpers/mock-api.js';
 import { parseJson, type RunOptions, runCli, tempDir } from './helpers/run.js';
@@ -139,13 +140,38 @@ describe('bladecp domains add', () => {
     });
   });
 
-  it('a domain of another account points to support', async () => {
+  it('a domain that waits for a deleted server says from when it is free', async () => {
+    const availableFrom = '2026-12-29T12:00:00.000Z';
+    domainsState(api).held.set('blog.example.com', availableFrom);
+    const add = ['domains', 'add', SERVER, 'blog.example.com'];
+    const json = await cli([...add, '--json']);
+    expect(json.code).toBe(6);
+    const error = parseJson(json.stdout).error!;
+    expect(error).toMatchObject({
+      code: 'domain_unavailable',
+      apiCode: 'DOMAIN_UNAVAILABLE',
+      availableFrom,
+    });
+    // Nothing says it is on a server, which would be wrong here.
+    expect(error).not.toHaveProperty('hint');
+    for (const [lang, text] of [
+      ['en', 'That domain will be available from '],
+      ['pt-BR', 'Esse domínio fica disponível a partir de '],
+      ['es', 'Ese dominio estará disponible a partir del '],
+    ] as const) {
+      const human = await cli([...add, '--lang', lang]);
+      expect(human.stderr).toContain(text + formatDate(availableFrom, lang));
+      expect(human.stderr).not.toContain('bladecp domains check');
+    }
+  });
+
+  it('a domain the account may not use points to support, and names no owner', async () => {
     domainsState(api).otherZones.add('example.org');
     const result = await cli(['domains', 'add', SERVER, 'blog.example.org', '--json']);
     expect(result.code).toBe(6);
     expect(parseJson(result.stdout).error).toMatchObject({
       apiCode: 'zone_owned_by_other',
-      hint: expect.stringContaining('/support'),
+      hint: expect.stringMatching(/^The domain is not available right now\..*\/support$/),
     });
   });
 
@@ -259,7 +285,19 @@ describe('bladecp domains check', () => {
       reason: 'zone_owned_by_other',
     });
     const human = await cli(['domains', 'check', 'www.example.info']);
-    expect(human.stdout).toContain('belongs to another BladeCP account');
+    expect(human.stdout).toContain('It is not available right now.');
+    expect(human.stdout).toContain('/support');
+    expect(human.stdout).not.toContain('account');
+  });
+
+  it('says from when a domain that waits for a deleted server is free', async () => {
+    const availableFrom = '2026-12-29T12:00:00.000Z';
+    domainsState(api).held.set('blog.example.com', availableFrom);
+    const human = await cli(['domains', 'check', 'blog.example.com']);
+    expect(human.stdout).toContain(`It will be available from ${formatDate(availableFrom, 'en')}.`);
+    expect(human.stdout).not.toContain('already on a BladeCP server');
+    const json = await cli(['domains', 'check', 'blog.example.com', '--json']);
+    expect(parseJson(json.stdout).data).toMatchObject({ available: false, availableFrom });
   });
 
   it('something that is not a domain is a usage error, before any request', async () => {

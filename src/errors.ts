@@ -154,6 +154,12 @@ export const SPEND_SCOPES = ['gpu:write', 'ai:write'] as const;
 const str = (value: unknown): string | undefined =>
   typeof value === 'string' && value !== '' ? value : undefined;
 
+/** A date the API sent, or undefined when it is missing or not a date. */
+export const isoDate = (value: unknown): string | undefined => {
+  const text = str(value);
+  return text && !Number.isNaN(Date.parse(text)) ? text : undefined;
+};
+
 /** `required_scopes` of an `insufficient_scope` answer, as a list of scope names. */
 function requiredScopes(fields: Record<string, unknown>): string[] {
   const list = fields.required_scopes ?? fields.requiredScopes;
@@ -394,8 +400,16 @@ export function describeApiError(error: ApiError): DescribedError {
           ...rejected('error.destinationUnavailable', 'destination_unavailable'),
           hint: { key: 'hint.destinations' },
         };
-      case 'MIGRATION_DOMAIN_UNAVAILABLE':
-        return rejected('error.domainUnavailable', 'domain_unavailable');
+      case 'DOMAIN_UNAVAILABLE':
+      case 'MIGRATION_DOMAIN_UNAVAILABLE': {
+        // Only sent when the domain waits for a deleted server to be erased;
+        // the reporter then says from when it is free.
+        const availableFrom = isoDate(error.fields.availableFrom);
+        return {
+          ...rejected('error.domainUnavailable', 'domain_unavailable'),
+          ...(availableFrom ? { details: { availableFrom } } : {}),
+        };
+      }
       case 'MIGRATION_UPLOAD_NOT_ALLOWED':
         return rejected('error.uploadNotAllowed', 'upload_not_allowed');
       case 'MIGRATION_DISCOVERY_REVIEW_UNAVAILABLE':

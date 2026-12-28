@@ -5,9 +5,11 @@ import { type MockAnswer, type MockApi, notFound } from '../mock-api.js';
 export interface DomainsState {
   /** Additional domains per server UUID (the main one is the server's own). */
   additional: Map<string, string[]>;
-  /** Hosts in use on servers of other accounts. */
+  /** Hosts in use on servers the account does not see. */
   taken: Set<string>;
-  /** DNS zones (example.org) that belong to another account. */
+  /** Hosts that wait for a deleted server to be erased, and until when. */
+  held: Map<string, string>;
+  /** DNS zones (example.org) the account may not use. */
   otherZones: Set<string>;
   /** Most additional domains a server may have. */
   limit: number;
@@ -17,6 +19,7 @@ export function domainsState(api: MockApi): DomainsState {
   return api.state<DomainsState>('domains', () => ({
     additional: new Map(),
     taken: new Set(),
+    held: new Map(),
     otherZones: new Set(),
     limit: 10,
   }));
@@ -68,6 +71,23 @@ const error = (status: number, message: string, code?: string): MockAnswer => ({
   body: { error: true, message, ...(code ? { code } : {}) },
 });
 
+/** The refusal of a host that waits for a deleted server, or undefined when it does not. */
+export function heldAnswer(api: MockApi, host: string): MockAnswer | undefined {
+  const availableFrom = domainsState(api).held.get(host);
+  if (!availableFrom) return undefined;
+  return {
+    status: 409,
+    body: {
+      error: true,
+      code: 'DOMAIN_UNAVAILABLE',
+      message: `This domain will be available from ${availableFrom}.`,
+      availableFrom,
+      retryable: true,
+      action: 'retry_later',
+    },
+  };
+}
+
 function inUseElsewhere(api: MockApi, uuid: string, host: string): boolean {
   if (domainsState(api).taken.has(host)) return true;
   return api.provisions.some((p) => p.uuid !== uuid && (hostsOf(api, p.uuid) ?? []).includes(host));
@@ -86,6 +106,8 @@ export function install(api: MockApi): void {
         return ok({ host, available: false, reason: 'host_taken' });
       if (state.otherZones.has(zoneOf(host)))
         return ok({ host, available: false, reason: 'zone_owned_by_other' });
+      const availableFrom = state.held.get(host);
+      if (availableFrom) return ok({ host, available: false, reason: 'host_taken', availableFrom });
       return ok({ host, available: true });
     }
 
@@ -100,8 +122,10 @@ export function install(api: MockApi): void {
       const host = typeof body.host === 'string' ? body.host.trim().toLowerCase() : '';
       if (!host) return error(400, 'host is required');
       if (host === primary) return error(409, 'Host is already the primary domain');
+      const held = heldAnswer(api, host);
+      if (held) return held;
       if (state.otherZones.has(zoneOf(host)))
-        return error(409, 'This domain belongs to another customer.', 'zone_owned_by_other');
+        return error(409, 'This domain is not available right now.', 'zone_owned_by_other');
       const list = state.additional.get(uuid) ?? [];
       if (list.includes(host) || inUseElsewhere(api, uuid, host))
         return error(409, 'Domain is already in use');

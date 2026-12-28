@@ -77,8 +77,11 @@ describe('coverage of the API', () => {
   });
 
   it('keeps commands for what people run and bladecp api for the rest', () => {
-    const withCommand = ids.filter((id) => 'command' in COVERAGE[id]).length;
-    // More than two thirds of the API has a command of its own.
-    expect(withCommand / ids.length).toBeGreaterThan(2 / 3);
+    // Backups have no command yet: their scopes are opt-in and the group is
+    // reached only by `bladecp api`. Take this out when the first one comes.
+    const counted = ids.filter((id) => OPERATIONS[id].tag !== 'Backups');
+    const withCommand = counted.filter((id) => 'command' in COVERAGE[id]).length;
+    // More than two thirds of the rest of the API has a command of its own.
+    expect(withCommand / counted.length).toBeGreaterThan(2 / 3);
   });
 });

@@ -116,7 +116,9 @@ export const en = {
   'error.phaseConflict': 'This action is not available while the migration is in phase "{phase}".',
   'error.invalidGrant':
     'The sign-in code was not accepted (it may have expired). Run "bladecp login" again.',
-  'error.domainUnavailable': 'That domain is already in use on BladeCP. Choose another one.',
+  'error.domainUnavailable':
+    'That domain is not available on BladeCP right now. Choose another one.',
+  'error.domainAvailableFrom': 'That domain will be available from {date}.',
   'error.uploadNotAllowed': 'This migration no longer accepts a backup upload.',
   'error.reviewUnavailable': 'This migration is not waiting for a domain confirmation.',
   'error.reviewConflict': 'A different domain was already confirmed for this migration.',
@@ -937,7 +939,7 @@ export const en = {
     'The account changed while you were editing it. Run the command again.',
   'error.usageAccountTerminated': 'This usage account has ended and cannot be changed.',
   'error.suspendedByBladecp':
-    'BladeCP suspended this account, so only BladeCP can reactivate it. Open a ticket with BladeCP.',
+    'The suspension was made by BladeCP, so only BladeCP can lift it. Open a ticket with BladeCP.',
   'error.usageAccountNotEligible':
     'The Panel cannot be opened for this account or product right now (ended, or the product is not active).',
   'error.unknownFlavor':

@@ -7,6 +7,7 @@
 // OptionsReconfiguredData).
 import type { Provision } from '../../../src/types.js';
 import { forbidden, type MockApi, type MockRoute, notFound } from '../mock-api.js';
+import { heldAnswer } from './domains.js';
 import { partnerCatalog } from './partner.js';
 
 type Json = Record<string, unknown>;
@@ -16,6 +17,8 @@ export interface PartnerServersState {
   externalIds: Map<string, string>;
   /** Non-default options of each server, by server ID. */
   options: Map<string, Json[]>;
+  /** Servers BladeCP suspended: the partner cannot bring them back. */
+  suspendedByBladecp: Set<string>;
   /** Servers with a cancellation already requested. */
   cancelled: Set<string>;
   /** Servers created by an Idempotency-Key, so a repeated request returns the same one. */
@@ -30,6 +33,7 @@ export function partnerServersState(api: MockApi): PartnerServersState {
   return api.state('partner-servers', () => ({
     externalIds: new Map<string, string>(),
     options: new Map<string, Json[]>(),
+    suspendedByBladecp: new Set<string>(),
     cancelled: new Set<string>(),
     keys: new Map<string, string>(),
     penalty: null,
@@ -200,6 +204,8 @@ export function install(api: MockApi): void {
       if (!location || location.planId !== plan.id) {
         return unprocessable('LOCATION_NOT_AVAILABLE_FOR_PLAN', 'select_available_location');
       }
+      const held = heldAnswer(api, input.domain);
+      if (held) return held;
       const product = String(plan.customerApiProductType ?? 'stack-container');
       const components = Array.isArray(input.components) ? input.components : [];
       if (product === 'stack-container' && components.length === 0) {
@@ -275,6 +281,17 @@ export function install(api: MockApi): void {
             prorationAmountCents: Math.round((monthlyCents(api, options) - before) / 2),
             currency: 'BRL',
           },
+        },
+      };
+    }
+
+    if (action === '/unsuspend' && state().suspendedByBladecp.has(server.uuid)) {
+      return {
+        status: 409,
+        body: {
+          error: true,
+          code: 'suspended_by_bladecp',
+          message: 'BladeCP suspended this service. Contact BladeCP support to reactivate it.',
         },
       };
     }

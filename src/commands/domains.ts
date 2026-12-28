@@ -7,8 +7,8 @@ import { randomUUID } from 'node:crypto';
 import { type BladecpApi, dataObject, invalidResponse, isRecord, type Json } from '../api.js';
 import type { Ctx } from '../context.js';
 import { supportUrl } from '../endpoints.js';
-import { ApiError, ExitCode } from '../errors.js';
-import { shortIds } from '../format.js';
+import { ApiError, ExitCode, isoDate } from '../errors.js';
+import { formatDate, shortIds } from '../format.js';
 import { type Column, showDone, showList } from '../ui/views.js';
 import {
   confirmAction,
@@ -128,7 +128,9 @@ function explainAddFailure(ctx: Ctx, error: unknown, host: string): void {
     error.extraHint = { key: 'domains.hint.zone', vars: { support: supportUrl(ctx.hubUrl) } };
   } else if (error.apiCode === 'addon_domain_limit') {
     error.extraHint = { key: 'domains.hint.limit' };
-  } else if (error.status === 409) {
+  } else if (error.status === 409 && !error.apiCode) {
+    // The API answers a domain in use without a code. A refusal with a code
+    // is about something else (a domain that frees up on a known date).
     error.extraHint = { key: 'domains.hint.inUse', vars: { host } };
   }
 }
@@ -275,11 +277,19 @@ export const handlers: Handlers = {
       return ExitCode.OK;
     }
     const reason = typeof data.reason === 'string' ? data.reason : '';
+    const availableFrom = isoDate(data.availableFrom);
     showDone(ctx.out, {
       text: t('domains.unavailable', { host: shown }),
       tone: 'warn',
-      next:
-        reason === 'host_taken'
+      next: availableFrom
+        ? [
+            {
+              text: t('domains.reason.availableFrom', {
+                date: formatDate(availableFrom, ctx.out.lang),
+              }),
+            },
+          ]
+        : reason === 'host_taken'
           ? [{ text: t('domains.reason.hostTaken'), command: 'bladecp servers' }]
           : reason === 'zone_owned_by_other'
             ? [{ text: t('domains.reason.zoneOther'), command: supportUrl(ctx.hubUrl) }]

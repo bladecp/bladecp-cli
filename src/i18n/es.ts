@@ -116,7 +116,9 @@ export const es: Record<keyof typeof en, string> = {
     'Esta acción no está disponible mientras la migración está en la etapa "{phase}".',
   'error.invalidGrant':
     'El código de inicio de sesión no fue aceptado (puede haber vencido). Ejecuta "bladecp login" de nuevo.',
-  'error.domainUnavailable': 'Ese dominio ya está en uso en BladeCP. Elige otro.',
+  'error.domainUnavailable':
+    'Ese dominio no está disponible en BladeCP en este momento. Elige otro.',
+  'error.domainAvailableFrom': 'Ese dominio estará disponible a partir del {date}.',
   'error.uploadNotAllowed': 'Esta migración ya no acepta la subida del respaldo.',
   'error.reviewUnavailable': 'Esta migración no está esperando la confirmación del dominio.',
   'error.reviewConflict': 'Ya se confirmó otro dominio para esta migración.',
@@ -950,7 +952,7 @@ export const es: Record<keyof typeof en, string> = {
     'La cuenta cambió mientras la editabas. Ejecuta el comando de nuevo.',
   'error.usageAccountTerminated': 'Esta cuenta de uso se cerró y ya no se puede cambiar.',
   'error.suspendedByBladecp':
-    'BladeCP suspendió esta cuenta, así que solo BladeCP puede reactivarla. Abre un ticket con BladeCP.',
+    'La suspensión la hizo BladeCP, así que solo BladeCP puede reactivar. Abre un ticket con BladeCP.',
   'error.usageAccountNotEligible':
     'El Panel no se puede abrir para esta cuenta o producto ahora (cerrado, o el producto no está activo).',
   'error.unknownFlavor':

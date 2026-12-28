@@ -7305,12 +7305,12 @@ exports[`screen: 'approve' > pt-BR 120 plain 1`] = `
 
 exports[`screen: 'auto update' > en 40 color 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.5.0
-     to 0.6.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.6.0
+     to 0.7.0 before your command...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.6.0. Running your
+  ◇  Updated to 0.7.0. Running your
      command.
 
 --- styles ---
@@ -7323,21 +7323,21 @@ exports[`screen: 'auto update' > en 40 color 1`] = `
 
 exports[`screen: 'auto update' > en 40 plain 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.5.0
-     to 0.6.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.6.0
+     to 0.7.0 before your command...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.6.0. Running your
+  ◇  Updated to 0.7.0. Running your
      command."
 `;
 
 exports[`screen: 'auto update' > en 80 color 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.5.0 to 0.6.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.6.0 to 0.7.0 before your command...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.6.0. Running your command.
+  ◇  Updated to 0.7.0. Running your command.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7348,18 +7348,18 @@ exports[`screen: 'auto update' > en 80 color 1`] = `
 
 exports[`screen: 'auto update' > en 80 plain 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.5.0 to 0.6.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.6.0 to 0.7.0 before your command...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.6.0. Running your command."
+  ◇  Updated to 0.7.0. Running your command."
 `;
 
 exports[`screen: 'auto update' > en 120 color 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.5.0 to 0.6.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.6.0 to 0.7.0 before your command...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.6.0. Running your command.
+  ◇  Updated to 0.7.0. Running your command.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7370,21 +7370,21 @@ exports[`screen: 'auto update' > en 120 color 1`] = `
 
 exports[`screen: 'auto update' > en 120 plain 1`] = `
 "
-  ◆  Updating the BladeCP CLI from 0.5.0 to 0.6.0 before your command...
+  ◆  Updating the BladeCP CLI from 0.6.0 to 0.7.0 before your command...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Updated to 0.6.0. Running your command."
+  ◇  Updated to 0.7.0. Running your command."
 `;
 
 exports[`screen: 'auto update' > es 40 color 1`] = `
 "
   ◆  Actualizando la BladeCP CLI de la
-     0.5.0 a la 0.6.0 antes de tu
+     0.6.0 a la 0.7.0 antes de tu
      comando...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.6.0. Ejecutando
+  ◇  Actualizada a la 0.7.0. Ejecutando
      tu comando.
 
 --- styles ---
@@ -7398,21 +7398,21 @@ exports[`screen: 'auto update' > es 40 color 1`] = `
 exports[`screen: 'auto update' > es 40 plain 1`] = `
 "
   ◆  Actualizando la BladeCP CLI de la
-     0.5.0 a la 0.6.0 antes de tu
+     0.6.0 a la 0.7.0 antes de tu
      comando...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.6.0. Ejecutando
+  ◇  Actualizada a la 0.7.0. Ejecutando
      tu comando."
 `;
 
 exports[`screen: 'auto update' > es 80 color 1`] = `
 "
-  ◆  Actualizando la BladeCP CLI de la 0.5.0 a la 0.6.0 antes de tu comando...
+  ◆  Actualizando la BladeCP CLI de la 0.6.0 a la 0.7.0 antes de tu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.6.0. Ejecutando tu comando.
+  ◇  Actualizada a la 0.7.0. Ejecutando tu comando.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7423,18 +7423,18 @@ exports[`screen: 'auto update' > es 80 color 1`] = `
 
 exports[`screen: 'auto update' > es 80 plain 1`] = `
 "
-  ◆  Actualizando la BladeCP CLI de la 0.5.0 a la 0.6.0 antes de tu comando...
+  ◆  Actualizando la BladeCP CLI de la 0.6.0 a la 0.7.0 antes de tu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.6.0. Ejecutando tu comando."
+  ◇  Actualizada a la 0.7.0. Ejecutando tu comando."
 `;
 
 exports[`screen: 'auto update' > es 120 color 1`] = `
 "
-  ◆  Actualizando la BladeCP CLI de la 0.5.0 a la 0.6.0 antes de tu comando...
+  ◆  Actualizando la BladeCP CLI de la 0.6.0 a la 0.7.0 antes de tu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.6.0. Ejecutando tu comando.
+  ◇  Actualizada a la 0.7.0. Ejecutando tu comando.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7445,21 +7445,21 @@ exports[`screen: 'auto update' > es 120 color 1`] = `
 
 exports[`screen: 'auto update' > es 120 plain 1`] = `
 "
-  ◆  Actualizando la BladeCP CLI de la 0.5.0 a la 0.6.0 antes de tu comando...
+  ◆  Actualizando la BladeCP CLI de la 0.6.0 a la 0.7.0 antes de tu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Actualizada a la 0.6.0. Ejecutando tu comando."
+  ◇  Actualizada a la 0.7.0. Ejecutando tu comando."
 `;
 
 exports[`screen: 'auto update' > pt-BR 40 color 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.5.0
-     para a 0.6.0 antes do seu
+  ◆  Atualizando a BladeCP CLI da 0.6.0
+     para a 0.7.0 antes do seu
      comando...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.6.0. Rodando
+  ◇  Atualizada para a 0.7.0. Rodando
      seu comando.
 
 --- styles ---
@@ -7472,22 +7472,22 @@ exports[`screen: 'auto update' > pt-BR 40 color 1`] = `
 
 exports[`screen: 'auto update' > pt-BR 40 plain 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.5.0
-     para a 0.6.0 antes do seu
+  ◆  Atualizando a BladeCP CLI da 0.6.0
+     para a 0.7.0 antes do seu
      comando...
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.6.0. Rodando
+  ◇  Atualizada para a 0.7.0. Rodando
      seu comando."
 `;
 
 exports[`screen: 'auto update' > pt-BR 80 color 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.5.0 para a 0.6.0 antes do seu comando...
+  ◆  Atualizando a BladeCP CLI da 0.6.0 para a 0.7.0 antes do seu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.6.0. Rodando seu comando.
+  ◇  Atualizada para a 0.7.0. Rodando seu comando.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7498,18 +7498,18 @@ exports[`screen: 'auto update' > pt-BR 80 color 1`] = `
 
 exports[`screen: 'auto update' > pt-BR 80 plain 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.5.0 para a 0.6.0 antes do seu comando...
+  ◆  Atualizando a BladeCP CLI da 0.6.0 para a 0.7.0 antes do seu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.6.0. Rodando seu comando."
+  ◇  Atualizada para a 0.7.0. Rodando seu comando."
 `;
 
 exports[`screen: 'auto update' > pt-BR 120 color 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.5.0 para a 0.6.0 antes do seu comando...
+  ◆  Atualizando a BladeCP CLI da 0.6.0 para a 0.7.0 antes do seu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.6.0. Rodando seu comando.
+  ◇  Atualizada para a 0.7.0. Rodando seu comando.
 
 --- styles ---
 1: 2-2 fa78bfa
@@ -7520,10 +7520,10 @@ exports[`screen: 'auto update' > pt-BR 120 color 1`] = `
 
 exports[`screen: 'auto update' > pt-BR 120 plain 1`] = `
 "
-  ◆  Atualizando a BladeCP CLI da 0.5.0 para a 0.6.0 antes do seu comando...
+  ◆  Atualizando a BladeCP CLI da 0.6.0 para a 0.7.0 antes do seu comando...
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  ◇  Atualizada para a 0.6.0. Rodando seu comando."
+  ◇  Atualizada para a 0.7.0. Rodando seu comando."
 `;
 
 exports[`screen: 'cancel' > en 40 color 1`] = `
@@ -13461,7 +13461,7 @@ exports[`screen: 'help migrations' > pt-BR 120 plain 1`] = `
 `;
 
 exports[`screen: 'help' > en 40 color 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ━━━━━━━━━━━━━━━───────────────────────
   Migrate, manage and ship on BladeCP
   from your terminal.
@@ -13776,7 +13776,7 @@ exports[`screen: 'help' > en 40 color 1`] = `
 `;
 
 exports[`screen: 'help' > en 40 plain 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ──────────────────────────────────────
   Migrate, manage and ship on BladeCP
   from your terminal.
@@ -13968,7 +13968,7 @@ exports[`screen: 'help' > en 40 plain 1`] = `
 `;
 
 exports[`screen: 'help' > en 80 color 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migrate, manage and ship on BladeCP from your terminal.
 
@@ -14173,7 +14173,7 @@ exports[`screen: 'help' > en 80 color 1`] = `
 `;
 
 exports[`screen: 'help' > en 80 plain 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ──────────────────────────────────────────────────────────────────────────────
   Migrate, manage and ship on BladeCP from your terminal.
 
@@ -14287,7 +14287,7 @@ exports[`screen: 'help' > en 80 plain 1`] = `
 `;
 
 exports[`screen: 'help' > en 120 color 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migrate, manage and ship on BladeCP from your terminal.
 
@@ -14475,7 +14475,7 @@ exports[`screen: 'help' > en 120 color 1`] = `
 `;
 
 exports[`screen: 'help' > en 120 plain 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ──────────────────────────────────────────────────────────────────────────────
   Migrate, manage and ship on BladeCP from your terminal.
 
@@ -14578,7 +14578,7 @@ exports[`screen: 'help' > en 120 plain 1`] = `
 `;
 
 exports[`screen: 'help' > es 40 color 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ━━━━━━━━━━━━━━━───────────────────────
   Migra, gestiona y publica en BladeCP
   desde tu terminal.
@@ -14900,7 +14900,7 @@ exports[`screen: 'help' > es 40 color 1`] = `
 `;
 
 exports[`screen: 'help' > es 40 plain 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ──────────────────────────────────────
   Migra, gestiona y publica en BladeCP
   desde tu terminal.
@@ -15096,7 +15096,7 @@ exports[`screen: 'help' > es 40 plain 1`] = `
 `;
 
 exports[`screen: 'help' > es 80 color 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migra, gestiona y publica en BladeCP desde tu terminal.
 
@@ -15309,7 +15309,7 @@ exports[`screen: 'help' > es 80 color 1`] = `
 `;
 
 exports[`screen: 'help' > es 80 plain 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ──────────────────────────────────────────────────────────────────────────────
   Migra, gestiona y publica en BladeCP desde tu terminal.
 
@@ -15430,7 +15430,7 @@ exports[`screen: 'help' > es 80 plain 1`] = `
 `;
 
 exports[`screen: 'help' > es 120 color 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migra, gestiona y publica en BladeCP desde tu terminal.
 
@@ -15621,7 +15621,7 @@ exports[`screen: 'help' > es 120 color 1`] = `
 `;
 
 exports[`screen: 'help' > es 120 plain 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ──────────────────────────────────────────────────────────────────────────────
   Migra, gestiona y publica en BladeCP desde tu terminal.
 
@@ -15726,7 +15726,7 @@ exports[`screen: 'help' > es 120 plain 1`] = `
 `;
 
 exports[`screen: 'help' > pt-BR 40 color 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ━━━━━━━━━━━━━━━───────────────────────
   Migre, gerencie e publique na BladeCP
   direto do terminal.
@@ -16042,7 +16042,7 @@ exports[`screen: 'help' > pt-BR 40 color 1`] = `
 `;
 
 exports[`screen: 'help' > pt-BR 40 plain 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ──────────────────────────────────────
   Migre, gerencie e publique na BladeCP
   direto do terminal.
@@ -16235,7 +16235,7 @@ exports[`screen: 'help' > pt-BR 40 plain 1`] = `
 `;
 
 exports[`screen: 'help' > pt-BR 80 color 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migre, gerencie e publique na BladeCP direto do terminal.
 
@@ -16444,7 +16444,7 @@ exports[`screen: 'help' > pt-BR 80 color 1`] = `
 `;
 
 exports[`screen: 'help' > pt-BR 80 plain 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ──────────────────────────────────────────────────────────────────────────────
   Migre, gerencie e publique na BladeCP direto do terminal.
 
@@ -16562,7 +16562,7 @@ exports[`screen: 'help' > pt-BR 80 plain 1`] = `
 `;
 
 exports[`screen: 'help' > pt-BR 120 color 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━────────────────────────────────────────────────
   Migre, gerencie e publique na BladeCP direto do terminal.
 
@@ -16748,7 +16748,7 @@ exports[`screen: 'help' > pt-BR 120 color 1`] = `
 `;
 
 exports[`screen: 'help' > pt-BR 120 plain 1`] = `
-"  B L A D E C P   CLI  v0.5.0
+"  B L A D E C P   CLI  v0.6.0
  ──────────────────────────────────────────────────────────────────────────────
   Migre, gerencie e publique na BladeCP direto do terminal.
 
@@ -16851,7 +16851,7 @@ exports[`screen: 'help' > pt-BR 120 plain 1`] = `
 
 exports[`screen: 'home partner' > en 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -16921,7 +16921,7 @@ exports[`screen: 'home partner' > en 40 color 1`] = `
 
 exports[`screen: 'home partner' > en 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -16961,7 +16961,7 @@ exports[`screen: 'home partner' > en 40 plain 1`] = `
 
 exports[`screen: 'home partner' > en 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17011,7 +17011,7 @@ exports[`screen: 'home partner' > en 80 color 1`] = `
 
 exports[`screen: 'home partner' > en 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17040,7 +17040,7 @@ exports[`screen: 'home partner' > en 80 plain 1`] = `
 
 exports[`screen: 'home partner' > en 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17090,7 +17090,7 @@ exports[`screen: 'home partner' > en 120 color 1`] = `
 
 exports[`screen: 'home partner' > en 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17119,7 +17119,7 @@ exports[`screen: 'home partner' > en 120 plain 1`] = `
 
 exports[`screen: 'home partner' > es 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -17190,7 +17190,7 @@ exports[`screen: 'home partner' > es 40 color 1`] = `
 
 exports[`screen: 'home partner' > es 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -17231,7 +17231,7 @@ exports[`screen: 'home partner' > es 40 plain 1`] = `
 
 exports[`screen: 'home partner' > es 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17281,7 +17281,7 @@ exports[`screen: 'home partner' > es 80 color 1`] = `
 
 exports[`screen: 'home partner' > es 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17310,7 +17310,7 @@ exports[`screen: 'home partner' > es 80 plain 1`] = `
 
 exports[`screen: 'home partner' > es 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17360,7 +17360,7 @@ exports[`screen: 'home partner' > es 120 color 1`] = `
 
 exports[`screen: 'home partner' > es 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17389,7 +17389,7 @@ exports[`screen: 'home partner' > es 120 plain 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -17459,7 +17459,7 @@ exports[`screen: 'home partner' > pt-BR 40 color 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -17499,7 +17499,7 @@ exports[`screen: 'home partner' > pt-BR 40 plain 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17549,7 +17549,7 @@ exports[`screen: 'home partner' > pt-BR 80 color 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17578,7 +17578,7 @@ exports[`screen: 'home partner' > pt-BR 80 plain 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17628,7 +17628,7 @@ exports[`screen: 'home partner' > pt-BR 120 color 1`] = `
 
 exports[`screen: 'home partner' > pt-BR 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17657,7 +17657,7 @@ exports[`screen: 'home partner' > pt-BR 120 plain 1`] = `
 
 exports[`screen: 'home signed out' > en 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Not signed in.
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -17705,7 +17705,7 @@ exports[`screen: 'home signed out' > en 40 color 1`] = `
 
 exports[`screen: 'home signed out' > en 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Not signed in.
  ──────────────────────────────────────
 
@@ -17733,7 +17733,7 @@ exports[`screen: 'home signed out' > en 40 plain 1`] = `
 
 exports[`screen: 'home signed out' > en 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Not signed in.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17770,7 +17770,7 @@ exports[`screen: 'home signed out' > en 80 color 1`] = `
 
 exports[`screen: 'home signed out' > en 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Not signed in.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17792,7 +17792,7 @@ exports[`screen: 'home signed out' > en 80 plain 1`] = `
 
 exports[`screen: 'home signed out' > en 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Not signed in.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17829,7 +17829,7 @@ exports[`screen: 'home signed out' > en 120 color 1`] = `
 
 exports[`screen: 'home signed out' > en 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Not signed in.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17851,7 +17851,7 @@ exports[`screen: 'home signed out' > en 120 plain 1`] = `
 
 exports[`screen: 'home signed out' > es 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   No iniciaste sesión.
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -17899,7 +17899,7 @@ exports[`screen: 'home signed out' > es 40 color 1`] = `
 
 exports[`screen: 'home signed out' > es 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   No iniciaste sesión.
  ──────────────────────────────────────
 
@@ -17927,7 +17927,7 @@ exports[`screen: 'home signed out' > es 40 plain 1`] = `
 
 exports[`screen: 'home signed out' > es 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   No iniciaste sesión.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -17964,7 +17964,7 @@ exports[`screen: 'home signed out' > es 80 color 1`] = `
 
 exports[`screen: 'home signed out' > es 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   No iniciaste sesión.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -17986,7 +17986,7 @@ exports[`screen: 'home signed out' > es 80 plain 1`] = `
 
 exports[`screen: 'home signed out' > es 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   No iniciaste sesión.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18023,7 +18023,7 @@ exports[`screen: 'home signed out' > es 120 color 1`] = `
 
 exports[`screen: 'home signed out' > es 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   No iniciaste sesión.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18045,7 +18045,7 @@ exports[`screen: 'home signed out' > es 120 plain 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Você não está conectado.
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -18093,7 +18093,7 @@ exports[`screen: 'home signed out' > pt-BR 40 color 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Você não está conectado.
  ──────────────────────────────────────
 
@@ -18121,7 +18121,7 @@ exports[`screen: 'home signed out' > pt-BR 40 plain 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Você não está conectado.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18158,7 +18158,7 @@ exports[`screen: 'home signed out' > pt-BR 80 color 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Você não está conectado.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18180,7 +18180,7 @@ exports[`screen: 'home signed out' > pt-BR 80 plain 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Você não está conectado.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18217,7 +18217,7 @@ exports[`screen: 'home signed out' > pt-BR 120 color 1`] = `
 
 exports[`screen: 'home signed out' > pt-BR 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   Você não está conectado.
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18239,7 +18239,7 @@ exports[`screen: 'home signed out' > pt-BR 120 plain 1`] = `
 
 exports[`screen: 'home' > en 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -18290,7 +18290,7 @@ exports[`screen: 'home' > en 40 color 1`] = `
 
 exports[`screen: 'home' > en 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -18320,7 +18320,7 @@ exports[`screen: 'home' > en 40 plain 1`] = `
 
 exports[`screen: 'home' > en 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18359,7 +18359,7 @@ exports[`screen: 'home' > en 80 color 1`] = `
 
 exports[`screen: 'home' > en 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18382,7 +18382,7 @@ exports[`screen: 'home' > en 80 plain 1`] = `
 
 exports[`screen: 'home' > en 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18421,7 +18421,7 @@ exports[`screen: 'home' > en 120 color 1`] = `
 
 exports[`screen: 'home' > en 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18444,7 +18444,7 @@ exports[`screen: 'home' > en 120 plain 1`] = `
 
 exports[`screen: 'home' > es 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -18496,7 +18496,7 @@ exports[`screen: 'home' > es 40 color 1`] = `
 
 exports[`screen: 'home' > es 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -18527,7 +18527,7 @@ exports[`screen: 'home' > es 40 plain 1`] = `
 
 exports[`screen: 'home' > es 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18566,7 +18566,7 @@ exports[`screen: 'home' > es 80 color 1`] = `
 
 exports[`screen: 'home' > es 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18589,7 +18589,7 @@ exports[`screen: 'home' > es 80 plain 1`] = `
 
 exports[`screen: 'home' > es 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18628,7 +18628,7 @@ exports[`screen: 'home' > es 120 color 1`] = `
 
 exports[`screen: 'home' > es 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18651,7 +18651,7 @@ exports[`screen: 'home' > es 120 plain 1`] = `
 
 exports[`screen: 'home' > pt-BR 40 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━───────────────────────
 
@@ -18702,7 +18702,7 @@ exports[`screen: 'home' > pt-BR 40 color 1`] = `
 
 exports[`screen: 'home' > pt-BR 40 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────
 
@@ -18732,7 +18732,7 @@ exports[`screen: 'home' > pt-BR 40 plain 1`] = `
 
 exports[`screen: 'home' > pt-BR 80 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18771,7 +18771,7 @@ exports[`screen: 'home' > pt-BR 80 color 1`] = `
 
 exports[`screen: 'home' > pt-BR 80 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18794,7 +18794,7 @@ exports[`screen: 'home' > pt-BR 80 plain 1`] = `
 
 exports[`screen: 'home' > pt-BR 120 color 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━───────────────────────────────────────────────
 
@@ -18833,7 +18833,7 @@ exports[`screen: 'home' > pt-BR 120 color 1`] = `
 
 exports[`screen: 'home' > pt-BR 120 plain 1`] = `
 "
-  B L A D E C P   CLI  v0.5.0
+  B L A D E C P   CLI  v0.6.0
   owner@example.com · api.bladecp.com
  ──────────────────────────────────────────────────────────────────────────────
 
@@ -18866,7 +18866,7 @@ exports[`screen: 'login token' > en 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migrate, manage and ship on BladeCP f…
 
   ┌  Connect this CLI to your account
@@ -18934,7 +18934,7 @@ exports[`screen: 'login token' > en 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migrate, manage and ship on BladeCP f…
 
   ┌  Connect this CLI to your account
@@ -18986,7 +18986,7 @@ exports[`screen: 'login token' > en 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
             Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -19070,7 +19070,7 @@ exports[`screen: 'login token' > en 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
             Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -19119,7 +19119,7 @@ exports[`screen: 'login token' > en 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.5.0
+                                           B L A D E C P   CLI  v0.6.0
                              Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -19210,7 +19210,7 @@ exports[`screen: 'login token' > en 120 plain 1`] = `
 
                             ⠂
  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                              B L A D E C P   CLI  v0.5.0
+                                              B L A D E C P   CLI  v0.6.0
                                 Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -19243,7 +19243,7 @@ exports[`screen: 'login token' > es 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migra, gestiona y publica en BladeCP …
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19309,7 +19309,7 @@ exports[`screen: 'login token' > es 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migra, gestiona y publica en BladeCP …
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19360,7 +19360,7 @@ exports[`screen: 'login token' > es 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
             Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19444,7 +19444,7 @@ exports[`screen: 'login token' > es 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
             Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19493,7 +19493,7 @@ exports[`screen: 'login token' > es 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.5.0
+                                           B L A D E C P   CLI  v0.6.0
                              Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19584,7 +19584,7 @@ exports[`screen: 'login token' > es 120 plain 1`] = `
 
                             ⠂
  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                              B L A D E C P   CLI  v0.5.0
+                                              B L A D E C P   CLI  v0.6.0
                                 Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -19617,7 +19617,7 @@ exports[`screen: 'login token' > pt-BR 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migre, gerencie e publique na BladeCP…
 
   ┌  Conectar esta CLI à sua conta
@@ -19683,7 +19683,7 @@ exports[`screen: 'login token' > pt-BR 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migre, gerencie e publique na BladeCP…
 
   ┌  Conectar esta CLI à sua conta
@@ -19734,7 +19734,7 @@ exports[`screen: 'login token' > pt-BR 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
            Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -19818,7 +19818,7 @@ exports[`screen: 'login token' > pt-BR 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
            Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -19867,7 +19867,7 @@ exports[`screen: 'login token' > pt-BR 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.5.0
+                                           B L A D E C P   CLI  v0.6.0
                             Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -19958,7 +19958,7 @@ exports[`screen: 'login token' > pt-BR 120 plain 1`] = `
 
                             ⠂
  ──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                              B L A D E C P   CLI  v0.5.0
+                                              B L A D E C P   CLI  v0.6.0
                                Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -19991,7 +19991,7 @@ exports[`screen: 'login' > en 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migrate, manage and ship on BladeCP f…
 
   ┌  Connect this CLI to your account
@@ -20078,7 +20078,7 @@ exports[`screen: 'login' > en 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migrate, manage and ship on BladeCP f…
 
   ┌  Connect this CLI to your account
@@ -20145,7 +20145,7 @@ exports[`screen: 'login' > en 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
             Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -20243,7 +20243,7 @@ exports[`screen: 'login' > en 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
             Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -20302,7 +20302,7 @@ exports[`screen: 'login' > en 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.5.0
+                                           B L A D E C P   CLI  v0.6.0
                              Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -20404,7 +20404,7 @@ exports[`screen: 'login' > en 120 plain 1`] = `
 
 
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.5.0
+                                           B L A D E C P   CLI  v0.6.0
                              Migrate, manage and ship on BladeCP from your terminal.
 
   ┌  Connect this CLI to your account
@@ -20446,7 +20446,7 @@ exports[`screen: 'login' > es 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migra, gestiona y publica en BladeCP …
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20533,7 +20533,7 @@ exports[`screen: 'login' > es 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migra, gestiona y publica en BladeCP …
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20600,7 +20600,7 @@ exports[`screen: 'login' > es 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
             Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20698,7 +20698,7 @@ exports[`screen: 'login' > es 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
             Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20757,7 +20757,7 @@ exports[`screen: 'login' > es 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.5.0
+                                           B L A D E C P   CLI  v0.6.0
                              Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20859,7 +20859,7 @@ exports[`screen: 'login' > es 120 plain 1`] = `
 
 
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.5.0
+                                           B L A D E C P   CLI  v0.6.0
                              Migra, gestiona y publica en BladeCP desde tu terminal.
 
   ┌  Conectar esta CLI a tu cuenta
@@ -20901,7 +20901,7 @@ exports[`screen: 'login' > pt-BR 40 color 1`] = `
 
  ─────────━━━━━━━━━━━━━━━━━━━━─────────
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migre, gerencie e publique na BladeCP…
 
   ┌  Conectar esta CLI à sua conta
@@ -20987,7 +20987,7 @@ exports[`screen: 'login' > pt-BR 40 plain 1`] = `
             +++++++++++++=
 
  ──────────────────────────────────────
-      B L A D E C P   CLI  v0.5.0
+      B L A D E C P   CLI  v0.6.0
  Migre, gerencie e publique na BladeCP…
 
   ┌  Conectar esta CLI à sua conta
@@ -21054,7 +21054,7 @@ exports[`screen: 'login' > pt-BR 80 color 1`] = `
 
  ─────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
            Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -21152,7 +21152,7 @@ exports[`screen: 'login' > pt-BR 80 plain 1`] = `
                      ::::::::::------------=====---:
 
  ──────────────────────────────────────────────────────────────────────────────
-                          B L A D E C P   CLI  v0.5.0
+                          B L A D E C P   CLI  v0.6.0
            Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -21211,7 +21211,7 @@ exports[`screen: 'login' > pt-BR 120 color 1`] = `
 
  ─────────────────────────━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━─────────────────────────
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.5.0
+                                           B L A D E C P   CLI  v0.6.0
                             Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -21313,7 +21313,7 @@ exports[`screen: 'login' > pt-BR 120 plain 1`] = `
 
 
  ────────────────────────────────────────────────────────────────────────────────────────────────────────────────
-                                           B L A D E C P   CLI  v0.5.0
+                                           B L A D E C P   CLI  v0.6.0
                             Migre, gerencie e publique na BladeCP direto do terminal.
 
   ┌  Conectar esta CLI à sua conta
@@ -22424,8 +22424,8 @@ exports[`screen: 'migrate' > en 40 color 1`] = `
 
   Domain (optional) ────────────────────
   Domain       old-site.example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want.
   It is optional: meanwhile, the old
@@ -22486,7 +22486,7 @@ exports[`screen: 'migrate' > en 40 color 1`] = `
 50: 1-4 f1c1c28 | 5-5 f1d1d2c | 6-6 f1f1f36 | 7-7 f232244 | 8-8 f272555 | 9-9 f2b296a | 10-10 f312e81 | 11-11 f3a359f | 12-12 f443dc0 | 13-13 f4f46e4 | 14-14 f5752ea | 15-15 f5f5fef | 16-16 f736ff3 | 17-17 f9380f7 | 18-18 fb69ffb | 19-20 fdad0fd | 21-21 fb69ffb | 22-22 f9380f7 | 23-23 f736ff3 | 24-24 f5f5fef | 25-25 f5752ea | 26-26 f4f46e4 | 27-27 f443dc0 | 28-28 f3a359f | 29-29 f312e81 | 30-30 f2b296a | 31-31 f272555 | 32-32 f232244 | 33-33 f1f1f36 | 34-34 f1d1d2c | 35-38 f1c1c28
 52: 9-18 f8b8b98 | 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f424256 | 25-25 f3f3f54 | 26-26 f3d3d51 | 27-27 f3b3b4e | 28-28 f38384b | 29-29 f363648 | 30-30 f343445 | 31-31 f313142 | 32-32 f2f2f3f | 33-33 f2c2c3c | 34-34 f2a2a39 | 35-35 f282837 | 36-36 f252534 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
 53: 2-7 f8b8b98
-54: 2-12 f8b8b98 | 34-35 f8b8b98
+54: 2-12 f8b8b98 | 33-34 f8b8b98
 55: 0-14 f8b8b98
 56: 2-9 f8b8b98
 57: 0-36 f8b8b98
@@ -22552,8 +22552,8 @@ exports[`screen: 'migrate' > en 40 plain 1`] = `
 
   Domain (optional) ────────────────────
   Domain       old-site.example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want.
   It is optional: meanwhile, the old
@@ -22611,7 +22611,7 @@ exports[`screen: 'migrate' > en 80 color 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want. It is optional: meanwhile, the old site
   stays online.
@@ -22662,7 +22662,7 @@ exports[`screen: 'migrate' > en 80 color 1`] = `
 42: 1-7 f1c1c28 | 8-8 f1c1c29 | 9-9 f1d1d2b | 10-10 f1e1d2f | 11-11 f1f1e34 | 12-12 f20203a | 13-13 f222140 | 14-14 f232248 | 15-15 f252450 | 16-16 f282659 | 17-17 f2a2863 | 18-18 f2c2a6d | 19-19 f2f2c79 | 20-20 f322f85 | 21-21 f363293 | 22-22 f3b36a2 | 23-23 f403ab2 | 24-24 f443ec2 | 25-25 f4a42d3 | 26-26 f4f46e5 | 27-27 f534ce7 | 28-28 f5652e9 | 29-29 f5a58ec | 30-30 f5e5fee | 31-31 f6365f1 | 32-32 f706df3 | 33-33 f7f75f5 | 34-34 f8f7ef7 | 35-35 f9f86f9 | 36-36 faf96fa | 37-37 fc0adfb | 38-38 fd2c5fc | 39-40 fe4ddfd | 41-41 fd2c5fc | 42-42 fc0adfb | 43-43 faf96fa | 44-44 f9f86f9 | 45-45 f8f7ef7 | 46-46 f7f75f5 | 47-47 f706df3 | 48-48 f6365f1 | 49-49 f5e5fee | 50-50 f5a58ec | 51-51 f5652e9 | 52-52 f534ce7 | 53-53 f4f46e5 | 54-54 f4a42d3 | 55-55 f443ec2 | 56-56 f403ab2 | 57-57 f3b36a2 | 58-58 f363293 | 59-59 f322f85 | 60-60 f2f2c79 | 61-61 f2c2a6d | 62-62 f2a2863 | 63-63 f282659 | 64-64 f252450 | 65-65 f232248 | 66-66 f222140 | 67-67 f20203a | 68-68 f1f1e34 | 69-69 f1e1d2f | 70-70 f1d1d2b | 71-71 f1c1c29 | 72-78 f1c1c28
 44: 9-18 f8b8b98 | 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
 45: 2-7 f8b8b98
-46: 2-12 f8b8b98 | 34-36 f8b8b98
+46: 2-12 f8b8b98 | 33-35 f8b8b98
 47: 2-9 f8b8b98
 48: 0-76 f8b8b98
 49: 0-14 f8b8b98
@@ -22716,7 +22716,7 @@ exports[`screen: 'migrate' > en 80 plain 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want. It is optional: meanwhile, the old site
   stays online.
@@ -22771,7 +22771,7 @@ exports[`screen: 'migrate' > en 120 color 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want. It is optional: meanwhile, the old site
   stays online.
@@ -22822,7 +22822,7 @@ exports[`screen: 'migrate' > en 120 color 1`] = `
 42: 1-7 f1c1c28 | 8-8 f1c1c29 | 9-9 f1d1d2b | 10-10 f1e1d2f | 11-11 f1f1e34 | 12-12 f20203a | 13-13 f222140 | 14-14 f232248 | 15-15 f252450 | 16-16 f282659 | 17-17 f2a2863 | 18-18 f2c2a6d | 19-19 f2f2c79 | 20-20 f322f85 | 21-21 f363293 | 22-22 f3b36a2 | 23-23 f403ab2 | 24-24 f443ec2 | 25-25 f4a42d3 | 26-26 f4f46e5 | 27-27 f534ce7 | 28-28 f5652e9 | 29-29 f5a58ec | 30-30 f5e5fee | 31-31 f6365f1 | 32-32 f706df3 | 33-33 f7f75f5 | 34-34 f8f7ef7 | 35-35 f9f86f9 | 36-36 faf96fa | 37-37 fc0adfb | 38-38 fd2c5fc | 39-40 fe4ddfd | 41-41 fd2c5fc | 42-42 fc0adfb | 43-43 faf96fa | 44-44 f9f86f9 | 45-45 f8f7ef7 | 46-46 f7f75f5 | 47-47 f706df3 | 48-48 f6365f1 | 49-49 f5e5fee | 50-50 f5a58ec | 51-51 f5652e9 | 52-52 f534ce7 | 53-53 f4f46e5 | 54-54 f4a42d3 | 55-55 f443ec2 | 56-56 f403ab2 | 57-57 f3b36a2 | 58-58 f363293 | 59-59 f322f85 | 60-60 f2f2c79 | 61-61 f2c2a6d | 62-62 f2a2863 | 63-63 f282659 | 64-64 f252450 | 65-65 f232248 | 66-66 f222140 | 67-67 f20203a | 68-68 f1f1e34 | 69-69 f1e1d2f | 70-70 f1d1d2b | 71-71 f1c1c29 | 72-78 f1c1c28
 44: 9-18 f8b8b98 | 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
 45: 2-7 f8b8b98
-46: 2-12 f8b8b98 | 34-36 f8b8b98
+46: 2-12 f8b8b98 | 33-35 f8b8b98
 47: 2-9 f8b8b98
 48: 0-76 f8b8b98
 49: 0-14 f8b8b98
@@ -22876,7 +22876,7 @@ exports[`screen: 'migrate' > en 120 plain 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want. It is optional: meanwhile, the old site
   stays online.
@@ -22942,8 +22942,8 @@ exports[`screen: 'migrate' > es 40 color 1`] = `
 
   Dominio (opcional) ───────────────────
   Dominio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio.
   Es opcional: mientras tanto, el
@@ -23007,7 +23007,7 @@ exports[`screen: 'migrate' > es 40 color 1`] = `
 53: 1-4 f1c1c28 | 5-5 f1d1d2c | 6-6 f1f1f36 | 7-7 f232244 | 8-8 f272555 | 9-9 f2b296a | 10-10 f312e81 | 11-11 f3a359f | 12-12 f443dc0 | 13-13 f4f46e4 | 14-14 f5752ea | 15-15 f5f5fef | 16-16 f736ff3 | 17-17 f9380f7 | 18-18 fb69ffb | 19-20 fdad0fd | 21-21 fb69ffb | 22-22 f9380f7 | 23-23 f736ff3 | 24-24 f5f5fef | 25-25 f5752ea | 26-26 f4f46e4 | 27-27 f443dc0 | 28-28 f3a359f | 29-29 f312e81 | 30-30 f2b296a | 31-31 f272555 | 32-32 f232244 | 33-33 f1f1f36 | 34-34 f1d1d2c | 35-38 f1c1c28
 55: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f49495f | 23-23 f46465c | 24-24 f444459 | 25-25 f414156 | 26-26 f3f3f53 | 27-27 f3c3c50 | 28-28 f3a3a4d | 29-29 f37374a | 30-30 f353547 | 31-31 f323243 | 32-32 f303040 | 33-33 f2d2d3d | 34-34 f2b2b3a | 35-35 f282837 | 36-36 f262634 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
 56: 2-8 f8b8b98
-57: 2-12 f8b8b98 | 34-35 f8b8b98
+57: 2-12 f8b8b98 | 33-34 f8b8b98
 58: 0-14 f8b8b98
 59: 2-11 f8b8b98
 60: 0-35 f8b8b98
@@ -23076,8 +23076,8 @@ exports[`screen: 'migrate' > es 40 plain 1`] = `
 
   Dominio (opcional) ───────────────────
   Dominio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio.
   Es opcional: mientras tanto, el
@@ -23135,7 +23135,7 @@ exports[`screen: 'migrate' > es 80 color 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio. Es opcional: mientras tanto, el sitio
   antiguo sigue en línea.
@@ -23187,7 +23187,7 @@ exports[`screen: 'migrate' > es 80 color 1`] = `
 42: 1-7 f1c1c28 | 8-8 f1c1c29 | 9-9 f1d1d2b | 10-10 f1e1d2f | 11-11 f1f1e34 | 12-12 f20203a | 13-13 f222140 | 14-14 f232248 | 15-15 f252450 | 16-16 f282659 | 17-17 f2a2863 | 18-18 f2c2a6d | 19-19 f2f2c79 | 20-20 f322f85 | 21-21 f363293 | 22-22 f3b36a2 | 23-23 f403ab2 | 24-24 f443ec2 | 25-25 f4a42d3 | 26-26 f4f46e5 | 27-27 f534ce7 | 28-28 f5652e9 | 29-29 f5a58ec | 30-30 f5e5fee | 31-31 f6365f1 | 32-32 f706df3 | 33-33 f7f75f5 | 34-34 f8f7ef7 | 35-35 f9f86f9 | 36-36 faf96fa | 37-37 fc0adfb | 38-38 fd2c5fc | 39-40 fe4ddfd | 41-41 fd2c5fc | 42-42 fc0adfb | 43-43 faf96fa | 44-44 f9f86f9 | 45-45 f8f7ef7 | 46-46 f7f75f5 | 47-47 f706df3 | 48-48 f6365f1 | 49-49 f5e5fee | 50-50 f5a58ec | 51-51 f5652e9 | 52-52 f534ce7 | 53-53 f4f46e5 | 54-54 f4a42d3 | 55-55 f443ec2 | 56-56 f403ab2 | 57-57 f3b36a2 | 58-58 f363293 | 59-59 f322f85 | 60-60 f2f2c79 | 61-61 f2c2a6d | 62-62 f2a2863 | 63-63 f282659 | 64-64 f252450 | 65-65 f232248 | 66-66 f222140 | 67-67 f20203a | 68-68 f1f1e34 | 69-69 f1e1d2f | 70-70 f1d1d2b | 71-71 f1c1c29 | 72-78 f1c1c28
 44: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 45: 2-8 f8b8b98
-46: 2-12 f8b8b98 | 34-36 f8b8b98
+46: 2-12 f8b8b98 | 33-35 f8b8b98
 47: 2-11 f8b8b98
 48: 0-73 f8b8b98
 49: 0-24 f8b8b98
@@ -23242,7 +23242,7 @@ exports[`screen: 'migrate' > es 80 plain 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio. Es opcional: mientras tanto, el sitio
   antiguo sigue en línea.
@@ -23298,7 +23298,7 @@ exports[`screen: 'migrate' > es 120 color 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio. Es opcional: mientras tanto, el sitio
   antiguo sigue en línea.
@@ -23349,7 +23349,7 @@ exports[`screen: 'migrate' > es 120 color 1`] = `
 42: 1-7 f1c1c28 | 8-8 f1c1c29 | 9-9 f1d1d2b | 10-10 f1e1d2f | 11-11 f1f1e34 | 12-12 f20203a | 13-13 f222140 | 14-14 f232248 | 15-15 f252450 | 16-16 f282659 | 17-17 f2a2863 | 18-18 f2c2a6d | 19-19 f2f2c79 | 20-20 f322f85 | 21-21 f363293 | 22-22 f3b36a2 | 23-23 f403ab2 | 24-24 f443ec2 | 25-25 f4a42d3 | 26-26 f4f46e5 | 27-27 f534ce7 | 28-28 f5652e9 | 29-29 f5a58ec | 30-30 f5e5fee | 31-31 f6365f1 | 32-32 f706df3 | 33-33 f7f75f5 | 34-34 f8f7ef7 | 35-35 f9f86f9 | 36-36 faf96fa | 37-37 fc0adfb | 38-38 fd2c5fc | 39-40 fe4ddfd | 41-41 fd2c5fc | 42-42 fc0adfb | 43-43 faf96fa | 44-44 f9f86f9 | 45-45 f8f7ef7 | 46-46 f7f75f5 | 47-47 f706df3 | 48-48 f6365f1 | 49-49 f5e5fee | 50-50 f5a58ec | 51-51 f5652e9 | 52-52 f534ce7 | 53-53 f4f46e5 | 54-54 f4a42d3 | 55-55 f443ec2 | 56-56 f403ab2 | 57-57 f3b36a2 | 58-58 f363293 | 59-59 f322f85 | 60-60 f2f2c79 | 61-61 f2c2a6d | 62-62 f2a2863 | 63-63 f282659 | 64-64 f252450 | 65-65 f232248 | 66-66 f222140 | 67-67 f20203a | 68-68 f1f1e34 | 69-69 f1e1d2f | 70-70 f1d1d2b | 71-71 f1c1c29 | 72-78 f1c1c28
 44: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 45: 2-8 f8b8b98
-46: 2-12 f8b8b98 | 34-36 f8b8b98
+46: 2-12 f8b8b98 | 33-35 f8b8b98
 47: 2-11 f8b8b98
 48: 0-73 f8b8b98
 49: 0-24 f8b8b98
@@ -23403,7 +23403,7 @@ exports[`screen: 'migrate' > es 120 plain 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio. Es opcional: mientras tanto, el sitio
   antiguo sigue en línea.
@@ -23467,8 +23467,8 @@ exports[`screen: 'migrate' > pt-BR 40 color 1`] = `
 
   Domínio (opcional) ───────────────────
   Domínio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É
   opcional: enquanto isso, o site
@@ -23530,7 +23530,7 @@ exports[`screen: 'migrate' > pt-BR 40 color 1`] = `
 51: 1-4 f1c1c28 | 5-5 f1d1d2c | 6-6 f1f1f36 | 7-7 f232244 | 8-8 f272555 | 9-9 f2b296a | 10-10 f312e81 | 11-11 f3a359f | 12-12 f443dc0 | 13-13 f4f46e4 | 14-14 f5752ea | 15-15 f5f5fef | 16-16 f736ff3 | 17-17 f9380f7 | 18-18 fb69ffb | 19-20 fdad0fd | 21-21 fb69ffb | 22-22 f9380f7 | 23-23 f736ff3 | 24-24 f5f5fef | 25-25 f5752ea | 26-26 f4f46e4 | 27-27 f443dc0 | 28-28 f3a359f | 29-29 f312e81 | 30-30 f2b296a | 31-31 f272555 | 32-32 f232244 | 33-33 f1f1f36 | 34-34 f1d1d2c | 35-38 f1c1c28
 53: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f49495f | 23-23 f46465c | 24-24 f444459 | 25-25 f414156 | 26-26 f3f3f53 | 27-27 f3c3c50 | 28-28 f3a3a4d | 29-29 f37374a | 30-30 f353547 | 31-31 f323243 | 32-32 f303040 | 33-33 f2d2d3d | 34-34 f2b2b3a | 35-35 f282837 | 36-36 f262634 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
 54: 2-8 f8b8b98
-55: 2-12 f8b8b98 | 34-35 f8b8b98
+55: 2-12 f8b8b98 | 33-34 f8b8b98
 56: 0-14 f8b8b98
 57: 2-11 f8b8b98
 58: 0-35 f8b8b98
@@ -23597,8 +23597,8 @@ exports[`screen: 'migrate' > pt-BR 40 plain 1`] = `
 
   Domínio (opcional) ───────────────────
   Domínio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É
   opcional: enquanto isso, o site
@@ -23656,7 +23656,7 @@ exports[`screen: 'migrate' > pt-BR 80 color 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É opcional: enquanto isso, o site antigo
   continua no ar.
@@ -23708,7 +23708,7 @@ exports[`screen: 'migrate' > pt-BR 80 color 1`] = `
 42: 1-7 f1c1c28 | 8-8 f1c1c29 | 9-9 f1d1d2b | 10-10 f1e1d2f | 11-11 f1f1e34 | 12-12 f20203a | 13-13 f222140 | 14-14 f232248 | 15-15 f252450 | 16-16 f282659 | 17-17 f2a2863 | 18-18 f2c2a6d | 19-19 f2f2c79 | 20-20 f322f85 | 21-21 f363293 | 22-22 f3b36a2 | 23-23 f403ab2 | 24-24 f443ec2 | 25-25 f4a42d3 | 26-26 f4f46e5 | 27-27 f534ce7 | 28-28 f5652e9 | 29-29 f5a58ec | 30-30 f5e5fee | 31-31 f6365f1 | 32-32 f706df3 | 33-33 f7f75f5 | 34-34 f8f7ef7 | 35-35 f9f86f9 | 36-36 faf96fa | 37-37 fc0adfb | 38-38 fd2c5fc | 39-40 fe4ddfd | 41-41 fd2c5fc | 42-42 fc0adfb | 43-43 faf96fa | 44-44 f9f86f9 | 45-45 f8f7ef7 | 46-46 f7f75f5 | 47-47 f706df3 | 48-48 f6365f1 | 49-49 f5e5fee | 50-50 f5a58ec | 51-51 f5652e9 | 52-52 f534ce7 | 53-53 f4f46e5 | 54-54 f4a42d3 | 55-55 f443ec2 | 56-56 f403ab2 | 57-57 f3b36a2 | 58-58 f363293 | 59-59 f322f85 | 60-60 f2f2c79 | 61-61 f2c2a6d | 62-62 f2a2863 | 63-63 f282659 | 64-64 f252450 | 65-65 f232248 | 66-66 f222140 | 67-67 f20203a | 68-68 f1f1e34 | 69-69 f1e1d2f | 70-70 f1d1d2b | 71-71 f1c1c29 | 72-78 f1c1c28
 44: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 45: 2-8 f8b8b98
-46: 2-12 f8b8b98 | 34-36 f8b8b98
+46: 2-12 f8b8b98 | 33-35 f8b8b98
 47: 2-11 f8b8b98
 48: 0-74 f8b8b98
 49: 0-16 f8b8b98
@@ -23763,7 +23763,7 @@ exports[`screen: 'migrate' > pt-BR 80 plain 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É opcional: enquanto isso, o site antigo
   continua no ar.
@@ -23819,7 +23819,7 @@ exports[`screen: 'migrate' > pt-BR 120 color 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É opcional: enquanto isso, o site antigo
   continua no ar.
@@ -23870,7 +23870,7 @@ exports[`screen: 'migrate' > pt-BR 120 color 1`] = `
 42: 1-7 f1c1c28 | 8-8 f1c1c29 | 9-9 f1d1d2b | 10-10 f1e1d2f | 11-11 f1f1e34 | 12-12 f20203a | 13-13 f222140 | 14-14 f232248 | 15-15 f252450 | 16-16 f282659 | 17-17 f2a2863 | 18-18 f2c2a6d | 19-19 f2f2c79 | 20-20 f322f85 | 21-21 f363293 | 22-22 f3b36a2 | 23-23 f403ab2 | 24-24 f443ec2 | 25-25 f4a42d3 | 26-26 f4f46e5 | 27-27 f534ce7 | 28-28 f5652e9 | 29-29 f5a58ec | 30-30 f5e5fee | 31-31 f6365f1 | 32-32 f706df3 | 33-33 f7f75f5 | 34-34 f8f7ef7 | 35-35 f9f86f9 | 36-36 faf96fa | 37-37 fc0adfb | 38-38 fd2c5fc | 39-40 fe4ddfd | 41-41 fd2c5fc | 42-42 fc0adfb | 43-43 faf96fa | 44-44 f9f86f9 | 45-45 f8f7ef7 | 46-46 f7f75f5 | 47-47 f706df3 | 48-48 f6365f1 | 49-49 f5e5fee | 50-50 f5a58ec | 51-51 f5652e9 | 52-52 f534ce7 | 53-53 f4f46e5 | 54-54 f4a42d3 | 55-55 f443ec2 | 56-56 f403ab2 | 57-57 f3b36a2 | 58-58 f363293 | 59-59 f322f85 | 60-60 f2f2c79 | 61-61 f2c2a6d | 62-62 f2a2863 | 63-63 f282659 | 64-64 f252450 | 65-65 f232248 | 66-66 f222140 | 67-67 f20203a | 68-68 f1f1e34 | 69-69 f1e1d2f | 70-70 f1d1d2b | 71-71 f1c1c29 | 72-78 f1c1c28
 44: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 45: 2-8 f8b8b98
-46: 2-12 f8b8b98 | 34-36 f8b8b98
+46: 2-12 f8b8b98 | 33-35 f8b8b98
 47: 2-11 f8b8b98
 48: 0-74 f8b8b98
 49: 0-16 f8b8b98
@@ -23924,7 +23924,7 @@ exports[`screen: 'migrate' > pt-BR 120 plain 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      old-site.example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É opcional: enquanto isso, o site antigo
   continua no ar.
@@ -25405,8 +25405,8 @@ exports[`screen: 'status complete' > en 40 color 1`] = `
 
   Domain (optional) ────────────────────
   Domain       example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want.
   It is optional: meanwhile, the old
@@ -25419,7 +25419,7 @@ exports[`screen: 'status complete' > en 40 color 1`] = `
 6: 2-8 f8b8b98
 8: 9-18 f8b8b98 | 20-20 f4b4b62 | 21-21 f49495f | 22-22 f46465c | 23-23 f444459 | 24-24 f424256 | 25-25 f3f3f54 | 26-26 f3d3d51 | 27-27 f3b3b4e | 28-28 f38384b | 29-29 f363648 | 30-30 f343445 | 31-31 f313142 | 32-32 f2f2f3f | 33-33 f2c2c3c | 34-34 f2a2a39 | 35-35 f282837 | 36-36 f252534 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
 9: 2-7 f8b8b98
-10: 2-12 f8b8b98 | 34-35 f8b8b98
+10: 2-12 f8b8b98 | 33-34 f8b8b98
 11: 0-14 f8b8b98
 12: 2-9 f8b8b98
 13: 0-36 f8b8b98
@@ -25438,8 +25438,8 @@ exports[`screen: 'status complete' > en 40 plain 1`] = `
 
   Domain (optional) ────────────────────
   Domain       example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want.
   It is optional: meanwhile, the old
@@ -25455,7 +25455,7 @@ exports[`screen: 'status complete' > en 80 color 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want. It is optional: meanwhile, the old site
   stays online.
@@ -25467,7 +25467,7 @@ exports[`screen: 'status complete' > en 80 color 1`] = `
 4: 2-8 f8b8b98
 6: 9-18 f8b8b98 | 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
 7: 2-7 f8b8b98
-8: 2-12 f8b8b98 | 34-36 f8b8b98
+8: 2-12 f8b8b98 | 33-35 f8b8b98
 9: 2-9 f8b8b98
 10: 0-76 f8b8b98
 11: 0-14 f8b8b98"
@@ -25482,7 +25482,7 @@ exports[`screen: 'status complete' > en 80 plain 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want. It is optional: meanwhile, the old site
   stays online."
@@ -25497,7 +25497,7 @@ exports[`screen: 'status complete' > en 120 color 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want. It is optional: meanwhile, the old site
   stays online.
@@ -25509,7 +25509,7 @@ exports[`screen: 'status complete' > en 120 color 1`] = `
 4: 2-8 f8b8b98
 6: 9-18 f8b8b98 | 20-20 f4b4b62 | 21-21 f494960 | 22-22 f47475e | 23-23 f46465b | 24-24 f444459 | 25-25 f424257 | 26-26 f404055 | 27-27 f3e3e52 | 28-28 f3d3d50 | 29-29 f3b3b4e | 30-30 f39394c | 31-31 f373749 | 32-32 f353547 | 33-33 f343445 | 34-34 f323243 | 35-35 f303041 | 36-36 f2e2e3e | 37-37 f2c2c3c | 38-38 f2a2a3a | 39-39 f292938 | 40-40 f272735 | 41-41 f252533 | 42-42 f232331 | 43-43 f21212f | 44-44 f20202c | 45-45 f1e1e2a
 7: 2-7 f8b8b98
-8: 2-12 f8b8b98 | 34-36 f8b8b98
+8: 2-12 f8b8b98 | 33-35 f8b8b98
 9: 2-9 f8b8b98
 10: 0-76 f8b8b98
 11: 0-14 f8b8b98"
@@ -25524,7 +25524,7 @@ exports[`screen: 'status complete' > en 120 plain 1`] = `
 
   Domain (optional) ──────────────────────────
   Domain       example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   A record     203.0.113.10
   Point the domain whenever you want. It is optional: meanwhile, the old site
   stays online."
@@ -25541,8 +25541,8 @@ exports[`screen: 'status complete' > es 40 color 1`] = `
 
   Dominio (opcional) ───────────────────
   Dominio      example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio.
   Es opcional: mientras tanto, el
@@ -25555,7 +25555,7 @@ exports[`screen: 'status complete' > es 40 color 1`] = `
 6: 2-7 f8b8b98
 8: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f49495f | 23-23 f46465c | 24-24 f444459 | 25-25 f414156 | 26-26 f3f3f53 | 27-27 f3c3c50 | 28-28 f3a3a4d | 29-29 f37374a | 30-30 f353547 | 31-31 f323243 | 32-32 f303040 | 33-33 f2d2d3d | 34-34 f2b2b3a | 35-35 f282837 | 36-36 f262634 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
 9: 2-8 f8b8b98
-10: 2-12 f8b8b98 | 34-35 f8b8b98
+10: 2-12 f8b8b98 | 33-34 f8b8b98
 11: 0-14 f8b8b98
 12: 2-11 f8b8b98
 13: 0-35 f8b8b98
@@ -25574,8 +25574,8 @@ exports[`screen: 'status complete' > es 40 plain 1`] = `
 
   Dominio (opcional) ───────────────────
   Dominio      example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio.
   Es opcional: mientras tanto, el
@@ -25591,7 +25591,7 @@ exports[`screen: 'status complete' > es 80 color 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio. Es opcional: mientras tanto, el sitio
   antiguo sigue en línea.
@@ -25603,7 +25603,7 @@ exports[`screen: 'status complete' > es 80 color 1`] = `
 4: 2-7 f8b8b98
 6: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 7: 2-8 f8b8b98
-8: 2-12 f8b8b98 | 34-36 f8b8b98
+8: 2-12 f8b8b98 | 33-35 f8b8b98
 9: 2-11 f8b8b98
 10: 0-73 f8b8b98
 11: 0-24 f8b8b98"
@@ -25618,7 +25618,7 @@ exports[`screen: 'status complete' > es 80 plain 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio. Es opcional: mientras tanto, el sitio
   antiguo sigue en línea."
@@ -25633,7 +25633,7 @@ exports[`screen: 'status complete' > es 120 color 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio. Es opcional: mientras tanto, el sitio
   antiguo sigue en línea.
@@ -25645,7 +25645,7 @@ exports[`screen: 'status complete' > es 120 color 1`] = `
 4: 2-7 f8b8b98
 6: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 7: 2-8 f8b8b98
-8: 2-12 f8b8b98 | 34-36 f8b8b98
+8: 2-12 f8b8b98 | 33-35 f8b8b98
 9: 2-11 f8b8b98
 10: 0-73 f8b8b98
 11: 0-24 f8b8b98"
@@ -25660,7 +25660,7 @@ exports[`screen: 'status complete' > es 120 plain 1`] = `
 
   Dominio (opcional) ─────────────────────────
   Dominio      example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Cuando quieras, apunta el dominio. Es opcional: mientras tanto, el sitio
   antiguo sigue en línea."
@@ -25677,8 +25677,8 @@ exports[`screen: 'status complete' > pt-BR 40 color 1`] = `
 
   Domínio (opcional) ───────────────────
   Domínio      example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É
   opcional: enquanto isso, o site
@@ -25691,7 +25691,7 @@ exports[`screen: 'status complete' > pt-BR 40 color 1`] = `
 6: 2-10 f8b8b98
 8: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f49495f | 23-23 f46465c | 24-24 f444459 | 25-25 f414156 | 26-26 f3f3f53 | 27-27 f3c3c50 | 28-28 f3a3a4d | 29-29 f37374a | 30-30 f353547 | 31-31 f323243 | 32-32 f303040 | 33-33 f2d2d3d | 34-34 f2b2b3a | 35-35 f282837 | 36-36 f262634 | 37-37 f232331 | 38-38 f21212e | 39-39 f1e1e2b
 9: 2-8 f8b8b98
-10: 2-12 f8b8b98 | 34-35 f8b8b98
+10: 2-12 f8b8b98 | 33-34 f8b8b98
 11: 0-14 f8b8b98
 12: 2-11 f8b8b98
 13: 0-35 f8b8b98
@@ -25710,8 +25710,8 @@ exports[`screen: 'status complete' > pt-BR 40 plain 1`] = `
 
   Domínio (opcional) ───────────────────
   Domínio      example.com
-  Nameservers  kant.ns.bladecp.com ·
-               hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com ·
+               pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É
   opcional: enquanto isso, o site
@@ -25727,7 +25727,7 @@ exports[`screen: 'status complete' > pt-BR 80 color 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É opcional: enquanto isso, o site antigo
   continua no ar.
@@ -25739,7 +25739,7 @@ exports[`screen: 'status complete' > pt-BR 80 color 1`] = `
 4: 2-10 f8b8b98
 6: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 7: 2-8 f8b8b98
-8: 2-12 f8b8b98 | 34-36 f8b8b98
+8: 2-12 f8b8b98 | 33-35 f8b8b98
 9: 2-11 f8b8b98
 10: 0-74 f8b8b98
 11: 0-16 f8b8b98"
@@ -25754,7 +25754,7 @@ exports[`screen: 'status complete' > pt-BR 80 plain 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É opcional: enquanto isso, o site antigo
   continua no ar."
@@ -25769,7 +25769,7 @@ exports[`screen: 'status complete' > pt-BR 120 color 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É opcional: enquanto isso, o site antigo
   continua no ar.
@@ -25781,7 +25781,7 @@ exports[`screen: 'status complete' > pt-BR 120 color 1`] = `
 4: 2-10 f8b8b98
 6: 10-19 f8b8b98 | 21-21 f4b4b62 | 22-22 f494960 | 23-23 f47475d | 24-24 f45455b | 25-25 f434359 | 26-26 f424256 | 27-27 f404054 | 28-28 f3e3e52 | 29-29 f3c3c4f | 30-30 f3a3a4d | 31-31 f38384b | 32-32 f363648 | 33-33 f343446 | 34-34 f333344 | 35-35 f313142 | 36-36 f2f2f3f | 37-37 f2d2d3d | 38-38 f2b2b3b | 39-39 f292938 | 40-40 f272736 | 41-41 f252534 | 42-42 f242431 | 43-43 f22222f | 44-44 f20202d | 45-45 f1e1e2a
 7: 2-8 f8b8b98
-8: 2-12 f8b8b98 | 34-36 f8b8b98
+8: 2-12 f8b8b98 | 33-35 f8b8b98
 9: 2-11 f8b8b98
 10: 0-74 f8b8b98
 11: 0-16 f8b8b98"
@@ -25796,7 +25796,7 @@ exports[`screen: 'status complete' > pt-BR 120 plain 1`] = `
 
   Domínio (opcional) ─────────────────────────
   Domínio      example.com
-  Nameservers  kant.ns.bladecp.com · hegel.ns.bladecp.com
+  Nameservers  roy.ns.bladecp.com · pris.ns.bladecp.com
   Registro A   203.0.113.10
   Quando quiser, aponte o domínio. É opcional: enquanto isso, o site antigo
   continua no ar."
@@ -27144,8 +27144,8 @@ exports[`screen: 'update check' > en 40 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   └  Update with:
   › bladecp update
@@ -27164,8 +27164,8 @@ exports[`screen: 'update check' > en 40 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   └  Update with:
   › bladecp update"
@@ -27175,8 +27175,8 @@ exports[`screen: 'update check' > en 80 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   └  Update with:
   › bladecp update
@@ -27195,8 +27195,8 @@ exports[`screen: 'update check' > en 80 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   └  Update with:
   › bladecp update"
@@ -27206,8 +27206,8 @@ exports[`screen: 'update check' > en 120 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   └  Update with:
   › bladecp update
@@ -27226,8 +27226,8 @@ exports[`screen: 'update check' > en 120 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   └  Update with:
   › bladecp update"
@@ -27237,8 +27237,8 @@ exports[`screen: 'update check' > es 40 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   └  Actualiza con:
   › bladecp update
@@ -27257,8 +27257,8 @@ exports[`screen: 'update check' > es 40 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   └  Actualiza con:
   › bladecp update"
@@ -27268,8 +27268,8 @@ exports[`screen: 'update check' > es 80 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   └  Actualiza con:
   › bladecp update
@@ -27288,8 +27288,8 @@ exports[`screen: 'update check' > es 80 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   └  Actualiza con:
   › bladecp update"
@@ -27299,8 +27299,8 @@ exports[`screen: 'update check' > es 120 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   └  Actualiza con:
   › bladecp update
@@ -27319,8 +27319,8 @@ exports[`screen: 'update check' > es 120 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   └  Actualiza con:
   › bladecp update"
@@ -27330,8 +27330,8 @@ exports[`screen: 'update check' > pt-BR 40 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   └  Atualize com:
   › bladecp update
@@ -27350,8 +27350,8 @@ exports[`screen: 'update check' > pt-BR 40 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   └  Atualize com:
   › bladecp update"
@@ -27361,8 +27361,8 @@ exports[`screen: 'update check' > pt-BR 80 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   └  Atualize com:
   › bladecp update
@@ -27381,8 +27381,8 @@ exports[`screen: 'update check' > pt-BR 80 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   └  Atualize com:
   › bladecp update"
@@ -27392,8 +27392,8 @@ exports[`screen: 'update check' > pt-BR 120 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   └  Atualize com:
   › bladecp update
@@ -27412,8 +27412,8 @@ exports[`screen: 'update check' > pt-BR 120 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   └  Atualize com:
   › bladecp update"
@@ -27439,8 +27439,8 @@ exports[`screen: 'update notice' > en 40 color 1`] = `
   Valid until  no date
   API          https://api.bladecp.com
 
-  ◆  New version 0.6.0 available (you
-     have 0.5.0) · run bladecp update
+  ◆  New version 0.7.0 available (you
+     have 0.6.0) · run bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 17-33 B
@@ -27494,7 +27494,7 @@ exports[`screen: 'update notice' > en 80 color 1`] = `
   Valid until  no date
   API          https://api.bladecp.com
 
-  ◆  New version 0.6.0 available (you have 0.5.0) · run bladecp update
+  ◆  New version 0.7.0 available (you have 0.6.0) · run bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 17-33 B
@@ -27541,7 +27541,7 @@ exports[`screen: 'update notice' > en 120 color 1`] = `
   Valid until  no date
   API          https://api.bladecp.com
 
-  ◆  New version 0.6.0 available (you have 0.5.0) · run bladecp update
+  ◆  New version 0.7.0 available (you have 0.6.0) · run bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 17-33 B
@@ -27597,8 +27597,8 @@ exports[`screen: 'update notice' > es 40 color 1`] = `
   API
     https://api.bladecp.com
 
-  ◆  Nueva versión 0.6.0 disponible
-     (tienes la 0.5.0) · ejecuta bladecp
+  ◆  Nueva versión 0.7.0 disponible
+     (tienes la 0.6.0) · ejecuta bladecp
      update
 
 --- styles ---
@@ -27659,7 +27659,7 @@ exports[`screen: 'update notice' > es 80 color 1`] = `
   Válida hasta           sin fecha
   API                    https://api.bladecp.com
 
-  ◆  Nueva versión 0.6.0 disponible (tienes la 0.5.0) · ejecuta bladecp update
+  ◆  Nueva versión 0.7.0 disponible (tienes la 0.6.0) · ejecuta bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 25-41 B
@@ -27706,7 +27706,7 @@ exports[`screen: 'update notice' > es 120 color 1`] = `
   Válida hasta           sin fecha
   API                    https://api.bladecp.com
 
-  ◆  Nueva versión 0.6.0 disponible (tienes la 0.5.0) · ejecuta bladecp update
+  ◆  Nueva versión 0.7.0 disponible (tienes la 0.6.0) · ejecuta bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 25-41 B
@@ -27761,8 +27761,8 @@ exports[`screen: 'update notice' > pt-BR 40 color 1`] = `
   API
     https://api.bladecp.com
 
-  ◆  Nova versão 0.6.0 disponível (você
-     está na 0.5.0) · rode bladecp
+  ◆  Nova versão 0.7.0 disponível (você
+     está na 0.6.0) · rode bladecp
      update
 
 --- styles ---
@@ -27821,7 +27821,7 @@ exports[`screen: 'update notice' > pt-BR 80 color 1`] = `
   Validade               sem data
   API                    https://api.bladecp.com
 
-  ◆  Nova versão 0.6.0 disponível (você está na 0.5.0) · rode bladecp update
+  ◆  Nova versão 0.7.0 disponível (você está na 0.6.0) · rode bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 19-35 B
@@ -27868,7 +27868,7 @@ exports[`screen: 'update notice' > pt-BR 120 color 1`] = `
   Validade               sem data
   API                    https://api.bladecp.com
 
-  ◆  Nova versão 0.6.0 disponível (você está na 0.5.0) · rode bladecp update
+  ◆  Nova versão 0.7.0 disponível (você está na 0.6.0) · rode bladecp update
 
 --- styles ---
 1: 2-2 f22c55e | 19-35 B
@@ -27904,8 +27904,8 @@ exports[`screen: 'update permission' > en 40 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk
@@ -27913,7 +27913,7 @@ exports[`screen: 'update permission' > en 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Full notes:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -27974,8 +27974,8 @@ exports[`screen: 'update permission' > en 40 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk
@@ -27983,7 +27983,7 @@ exports[`screen: 'update permission' > en 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Full notes:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -28017,13 +28017,13 @@ exports[`screen: 'update permission' > en 80 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28066,13 +28066,13 @@ exports[`screen: 'update permission' > en 80 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28094,13 +28094,13 @@ exports[`screen: 'update permission' > en 120 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28143,13 +28143,13 @@ exports[`screen: 'update permission' > en 120 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28171,8 +28171,8 @@ exports[`screen: 'update permission' > es 40 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk
@@ -28180,7 +28180,7 @@ exports[`screen: 'update permission' > es 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -28240,8 +28240,8 @@ exports[`screen: 'update permission' > es 40 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk
@@ -28249,7 +28249,7 @@ exports[`screen: 'update permission' > es 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -28282,13 +28282,13 @@ exports[`screen: 'update permission' > es 80 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28331,13 +28331,13 @@ exports[`screen: 'update permission' > es 80 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28359,13 +28359,13 @@ exports[`screen: 'update permission' > es 120 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28408,13 +28408,13 @@ exports[`screen: 'update permission' > es 120 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28436,8 +28436,8 @@ exports[`screen: 'update permission' > pt-BR 40 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk
@@ -28445,7 +28445,7 @@ exports[`screen: 'update permission' > pt-BR 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -28507,8 +28507,8 @@ exports[`screen: 'update permission' > pt-BR 40 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk
@@ -28516,7 +28516,7 @@ exports[`screen: 'update permission' > pt-BR 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
   ◆  npm install --global
      @bladecp/cli@latest
@@ -28551,13 +28551,13 @@ exports[`screen: 'update permission' > pt-BR 80 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28600,13 +28600,13 @@ exports[`screen: 'update permission' > pt-BR 80 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28628,13 +28628,13 @@ exports[`screen: 'update permission' > pt-BR 120 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28677,13 +28677,13 @@ exports[`screen: 'update permission' > pt-BR 120 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
   ◆  npm install --global @bladecp/cli@latest
   │  npm error code EACCES
@@ -28705,8 +28705,8 @@ exports[`screen: 'update' > en 40 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk
@@ -28714,14 +28714,14 @@ exports[`screen: 'update' > en 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Full notes:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
-  ◇  Update to 0.6.0? yes
+  ◇  Update to 0.7.0? yes
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.6.0.
+  └  Updated to 0.7.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-11 B | 13-15 B | 17-22 B
@@ -28748,8 +28748,8 @@ exports[`screen: 'update' > en 40 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk
@@ -28757,33 +28757,33 @@ exports[`screen: 'update' > en 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Full notes:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
-  ◇  Update to 0.6.0? yes
+  ◇  Update to 0.7.0? yes
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.6.0."
+  └  Updated to 0.7.0."
 `;
 
 exports[`screen: 'update' > en 80 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  Update to 0.6.0? yes
+  ◇  Update to 0.7.0? yes
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.6.0.
+  └  Updated to 0.7.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-11 B | 13-15 B | 17-22 B
@@ -28807,38 +28807,38 @@ exports[`screen: 'update' > en 80 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  Update to 0.6.0? yes
+  ◇  Update to 0.7.0? yes
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.6.0."
+  └  Updated to 0.7.0."
 `;
 
 exports[`screen: 'update' > en 120 color 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  Update to 0.6.0? yes
+  ◇  Update to 0.7.0? yes
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.6.0.
+  └  Updated to 0.7.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-11 B | 13-15 B | 17-22 B
@@ -28862,27 +28862,27 @@ exports[`screen: 'update' > en 120 plain 1`] = `
 "
   ┌  BladeCP CLI update
   │
-  ◇  Installed: 0.5.0 · npm, global
-  ◆  Latest: 0.6.0
+  ◇  Installed: 0.6.0 · npm, global
+  ◆  Latest: 0.7.0
   │
   │  What is new:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Full notes: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  Update to 0.6.0? yes
+  ◇  Update to 0.7.0? yes
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Updated to 0.6.0."
+  └  Updated to 0.7.0."
 `;
 
 exports[`screen: 'update' > es 40 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk
@@ -28890,14 +28890,14 @@ exports[`screen: 'update' > es 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
-  ◇  ¿Actualizar a la 0.6.0? sí
+  ◇  ¿Actualizar a la 0.7.0? sí
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.6.0.
+  └  Actualizada a la 0.7.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-17 B | 19-20 B | 22-23 B | 25-31 B | 33-35 B
@@ -28924,8 +28924,8 @@ exports[`screen: 'update' > es 40 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk
@@ -28933,33 +28933,33 @@ exports[`screen: 'update' > es 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
-  ◇  ¿Actualizar a la 0.6.0? sí
+  ◇  ¿Actualizar a la 0.7.0? sí
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.6.0."
+  └  Actualizada a la 0.7.0."
 `;
 
 exports[`screen: 'update' > es 80 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  ¿Actualizar a la 0.6.0? sí
+  ◇  ¿Actualizar a la 0.7.0? sí
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.6.0.
+  └  Actualizada a la 0.7.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-17 B | 19-20 B | 22-23 B | 25-31 B | 33-35 B
@@ -28983,38 +28983,38 @@ exports[`screen: 'update' > es 80 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  ¿Actualizar a la 0.6.0? sí
+  ◇  ¿Actualizar a la 0.7.0? sí
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.6.0."
+  └  Actualizada a la 0.7.0."
 `;
 
 exports[`screen: 'update' > es 120 color 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  ¿Actualizar a la 0.6.0? sí
+  ◇  ¿Actualizar a la 0.7.0? sí
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.6.0.
+  └  Actualizada a la 0.7.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-17 B | 19-20 B | 22-23 B | 25-31 B | 33-35 B
@@ -29038,27 +29038,27 @@ exports[`screen: 'update' > es 120 plain 1`] = `
 "
   ┌  Actualización de la BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Más reciente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Más reciente: 0.7.0
   │
   │  Novedades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  ¿Actualizar a la 0.6.0? sí
+  ◇  ¿Actualizar a la 0.7.0? sí
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Actualizada a la 0.6.0."
+  └  Actualizada a la 0.7.0."
 `;
 
 exports[`screen: 'update' > pt-BR 40 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk
@@ -29066,14 +29066,14 @@ exports[`screen: 'update' > pt-BR 40 color 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
-  ◇  Atualizar para a 0.6.0? sim
+  ◇  Atualizar para a 0.7.0? sim
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.6.0.
+  └  Atualizada para a 0.7.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-15 B | 17-18 B | 20-26 B | 28-30 B
@@ -29100,8 +29100,8 @@ exports[`screen: 'update' > pt-BR 40 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk
@@ -29109,33 +29109,33 @@ exports[`screen: 'update' > pt-BR 40 plain 1`] = `
   │  · Faster uploads on slow links.
   │  Notas completas:
   │  https://github.com/bladecp/bladecp-
-cli/releases/tag/v0.6.0
+cli/releases/tag/v0.7.0
   │
-  ◇  Atualizar para a 0.6.0? sim
+  ◇  Atualizar para a 0.7.0? sim
   │
   ◆  npm install --global
      @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.6.0."
+  └  Atualizada para a 0.7.0."
 `;
 
 exports[`screen: 'update' > pt-BR 80 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  Atualizar para a 0.6.0? sim
+  ◇  Atualizar para a 0.7.0? sim
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.6.0.
+  └  Atualizada para a 0.7.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-15 B | 17-18 B | 20-26 B | 28-30 B
@@ -29159,38 +29159,38 @@ exports[`screen: 'update' > pt-BR 80 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  Atualizar para a 0.6.0? sim
+  ◇  Atualizar para a 0.7.0? sim
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.6.0."
+  └  Atualizada para a 0.7.0."
 `;
 
 exports[`screen: 'update' > pt-BR 120 color 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  Atualizar para a 0.6.0? sim
+  ◇  Atualizar para a 0.7.0? sim
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.6.0.
+  └  Atualizada para a 0.7.0.
 
 --- styles ---
 1: 2-2 f4a4a5e | 5-15 B | 17-18 B | 20-26 B | 28-30 B
@@ -29214,19 +29214,19 @@ exports[`screen: 'update' > pt-BR 120 plain 1`] = `
 "
   ┌  Atualização da BladeCP CLI
   │
-  ◇  Instalada: 0.5.0 · npm, global
-  ◆  Mais recente: 0.6.0
+  ◇  Instalada: 0.6.0 · npm, global
+  ◆  Mais recente: 0.7.0
   │
   │  Novidades:
   │  · bladecp servers shows the disk of each server.
   │  · Faster uploads on slow links.
-  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.6.0
+  │  Notas completas: https://github.com/bladecp/bladecp-cli/releases/tag/v0.7.0
   │
-  ◇  Atualizar para a 0.6.0? sim
+  ◇  Atualizar para a 0.7.0? sim
   │
   ◆  npm install --global @bladecp/cli@latest
   │  added 1 package
-  └  Atualizada para a 0.6.0."
+  └  Atualizada para a 0.7.0."
 `;
 
 exports[`screen: 'watch' > en 40 color 1`] = `

@@ -6357,15 +6357,15 @@ exports[`screen: 'usage open' > pt-BR 120 plain 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > en 40 color 1`] = `
 "
-  ✕  BladeCP suspended this account,
-     so only BladeCP can reactivate
+  ✕  The suspension was made by
+     BladeCP, so only BladeCP can lift
      it. Open a ticket with BladeCP.
  ━━━━━━━━━━━━━━━━━━━━──────────────────
   exit 6 · suspended_by_bladecp
 
 --- styles ---
-1: 2-2 ff43f5e | 5-11 B | 13-21 B | 23-26 B | 28-35 B
-2: 5-6 B | 8-11 B | 13-19 B | 21-23 B | 25-34 B
+1: 2-2 ff43f5e | 5-7 B | 9-18 B | 20-22 B | 24-27 B | 29-30 B
+2: 5-12 B | 14-15 B | 17-20 B | 22-28 B | 30-32 B | 34-37 B
 3: 5-7 B | 9-12 B | 14-14 B | 16-21 B | 23-26 B | 28-35 B
 4: 1-10 ff43f5e | 11-11 fea3d5b | 12-12 fe03c59 | 13-13 fd63a56 | 14-14 fcc3954 | 15-15 fc33752 | 16-16 fba364f | 17-17 fb0344d | 18-18 fa7334b | 19-19 f9e3149 | 20-20 f953046 | 21-21 f8d2e44 | 22-22 f842d42 | 23-23 f7c2c40 | 24-24 f742a3e | 25-25 f6b293c | 26-26 f64283a | 27-27 f5c2638 | 28-28 f552536 | 29-29 f4d2434 | 30-30 f462333 | 31-31 f402231 | 32-32 f39212f | 33-33 f33202e | 34-34 f2d1f2c | 35-35 f281e2b | 36-36 f231d2a | 37-37 f1f1c29 | 38-38 f1c1c28
 5: 2-5 f62627a | 7-7 f62627a | 9-9 f62627a | 11-30 f62627a"
@@ -6373,8 +6373,8 @@ exports[`screen: 'usage reactivate by bladecp' > en 40 color 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > en 40 plain 1`] = `
 "
-  ✕  BladeCP suspended this account,
-     so only BladeCP can reactivate
+  ✕  The suspension was made by
+     BladeCP, so only BladeCP can lift
      it. Open a ticket with BladeCP.
  ──────────────────────────────────────
   exit 6 · suspended_by_bladecp"
@@ -6382,61 +6382,61 @@ exports[`screen: 'usage reactivate by bladecp' > en 40 plain 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > en 80 color 1`] = `
 "
-  ✕  BladeCP suspended this account, so only BladeCP can reactivate it. Open
-     a ticket with BladeCP.
+  ✕  The suspension was made by BladeCP, so only BladeCP can lift it. Open a
+     ticket with BladeCP.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
   exit 6 · suspended_by_bladecp
 
 --- styles ---
-1: 2-2 ff43f5e | 5-11 B | 13-21 B | 23-26 B | 28-35 B | 37-38 B | 40-43 B | 45-51 B | 53-55 B | 57-66 B | 68-70 B | 72-75 B
-2: 5-5 B | 7-12 B | 14-17 B | 19-26 B
+1: 2-2 ff43f5e | 5-7 B | 9-18 B | 20-22 B | 24-27 B | 29-30 B | 32-39 B | 41-42 B | 44-47 B | 49-55 B | 57-59 B | 61-64 B | 66-68 B | 70-73 B | 75-75 B
+2: 5-10 B | 12-15 B | 17-24 B
 3: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
 4: 2-5 f62627a | 7-7 f62627a | 9-9 f62627a | 11-30 f62627a"
 `;
 
 exports[`screen: 'usage reactivate by bladecp' > en 80 plain 1`] = `
 "
-  ✕  BladeCP suspended this account, so only BladeCP can reactivate it. Open
-     a ticket with BladeCP.
+  ✕  The suspension was made by BladeCP, so only BladeCP can lift it. Open a
+     ticket with BladeCP.
  ────────────────────────────────────────────────────────────────
   exit 6 · suspended_by_bladecp"
 `;
 
 exports[`screen: 'usage reactivate by bladecp' > en 120 color 1`] = `
 "
-  ✕  BladeCP suspended this account, so only BladeCP can reactivate it. Open
-     a ticket with BladeCP.
+  ✕  The suspension was made by BladeCP, so only BladeCP can lift it. Open a
+     ticket with BladeCP.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
   exit 6 · suspended_by_bladecp
 
 --- styles ---
-1: 2-2 ff43f5e | 5-11 B | 13-21 B | 23-26 B | 28-35 B | 37-38 B | 40-43 B | 45-51 B | 53-55 B | 57-66 B | 68-70 B | 72-75 B
-2: 5-5 B | 7-12 B | 14-17 B | 19-26 B
+1: 2-2 ff43f5e | 5-7 B | 9-18 B | 20-22 B | 24-27 B | 29-30 B | 32-39 B | 41-42 B | 44-47 B | 49-55 B | 57-59 B | 61-64 B | 66-68 B | 70-73 B | 75-75 B
+2: 5-10 B | 12-15 B | 17-24 B
 3: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
 4: 2-5 f62627a | 7-7 f62627a | 9-9 f62627a | 11-30 f62627a"
 `;
 
 exports[`screen: 'usage reactivate by bladecp' > en 120 plain 1`] = `
 "
-  ✕  BladeCP suspended this account, so only BladeCP can reactivate it. Open
-     a ticket with BladeCP.
+  ✕  The suspension was made by BladeCP, so only BladeCP can lift it. Open a
+     ticket with BladeCP.
  ────────────────────────────────────────────────────────────────
   exit 6 · suspended_by_bladecp"
 `;
 
 exports[`screen: 'usage reactivate by bladecp' > es 40 color 1`] = `
 "
-  ✕  BladeCP suspendió esta cuenta,
+  ✕  La suspensión la hizo BladeCP,
      así que solo BladeCP puede
-     reactivarla. Abre un ticket con
+     reactivar. Abre un ticket con
      BladeCP.
  ━━━━━━━━━━━━━━━━━━━━──────────────────
   salida 6 · suspended_by_bladecp
 
 --- styles ---
-1: 2-2 ff43f5e | 5-11 B | 13-21 B | 23-26 B | 28-34 B
+1: 2-2 ff43f5e | 5-6 B | 8-17 B | 19-20 B | 22-25 B | 27-34 B
 2: 5-7 B | 9-11 B | 13-16 B | 18-24 B | 26-30 B
-3: 5-16 B | 18-21 B | 23-24 B | 26-31 B | 33-35 B
+3: 5-14 B | 16-19 B | 21-22 B | 24-29 B | 31-33 B
 4: 5-12 B
 5: 1-10 ff43f5e | 11-11 fea3d5b | 12-12 fe03c59 | 13-13 fd63a56 | 14-14 fcc3954 | 15-15 fc33752 | 16-16 fba364f | 17-17 fb0344d | 18-18 fa7334b | 19-19 f9e3149 | 20-20 f953046 | 21-21 f8d2e44 | 22-22 f842d42 | 23-23 f7c2c40 | 24-24 f742a3e | 25-25 f6b293c | 26-26 f64283a | 27-27 f5c2638 | 28-28 f552536 | 29-29 f4d2434 | 30-30 f462333 | 31-31 f402231 | 32-32 f39212f | 33-33 f33202e | 34-34 f2d1f2c | 35-35 f281e2b | 36-36 f231d2a | 37-37 f1f1c29 | 38-38 f1c1c28
 6: 2-7 f62627a | 9-9 f62627a | 11-11 f62627a | 13-32 f62627a"
@@ -6444,9 +6444,9 @@ exports[`screen: 'usage reactivate by bladecp' > es 40 color 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > es 40 plain 1`] = `
 "
-  ✕  BladeCP suspendió esta cuenta,
+  ✕  La suspensión la hizo BladeCP,
      así que solo BladeCP puede
-     reactivarla. Abre un ticket con
+     reactivar. Abre un ticket con
      BladeCP.
  ──────────────────────────────────────
   salida 6 · suspended_by_bladecp"
@@ -6454,13 +6454,13 @@ exports[`screen: 'usage reactivate by bladecp' > es 40 plain 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > es 80 color 1`] = `
 "
-  ✕  BladeCP suspendió esta cuenta, así que solo BladeCP puede reactivarla.
+  ✕  La suspensión la hizo BladeCP, así que solo BladeCP puede reactivar.
      Abre un ticket con BladeCP.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
   salida 6 · suspended_by_bladecp
 
 --- styles ---
-1: 2-2 ff43f5e | 5-11 B | 13-21 B | 23-26 B | 28-34 B | 36-38 B | 40-42 B | 44-47 B | 49-55 B | 57-61 B | 63-74 B
+1: 2-2 ff43f5e | 5-6 B | 8-17 B | 19-20 B | 22-25 B | 27-34 B | 36-38 B | 40-42 B | 44-47 B | 49-55 B | 57-61 B | 63-72 B
 2: 5-8 B | 10-11 B | 13-18 B | 20-22 B | 24-31 B
 3: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
 4: 2-7 f62627a | 9-9 f62627a | 11-11 f62627a | 13-32 f62627a"
@@ -6468,7 +6468,7 @@ exports[`screen: 'usage reactivate by bladecp' > es 80 color 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > es 80 plain 1`] = `
 "
-  ✕  BladeCP suspendió esta cuenta, así que solo BladeCP puede reactivarla.
+  ✕  La suspensión la hizo BladeCP, así que solo BladeCP puede reactivar.
      Abre un ticket con BladeCP.
  ────────────────────────────────────────────────────────────────
   salida 6 · suspended_by_bladecp"
@@ -6476,13 +6476,13 @@ exports[`screen: 'usage reactivate by bladecp' > es 80 plain 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > es 120 color 1`] = `
 "
-  ✕  BladeCP suspendió esta cuenta, así que solo BladeCP puede reactivarla.
+  ✕  La suspensión la hizo BladeCP, así que solo BladeCP puede reactivar.
      Abre un ticket con BladeCP.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
   salida 6 · suspended_by_bladecp
 
 --- styles ---
-1: 2-2 ff43f5e | 5-11 B | 13-21 B | 23-26 B | 28-34 B | 36-38 B | 40-42 B | 44-47 B | 49-55 B | 57-61 B | 63-74 B
+1: 2-2 ff43f5e | 5-6 B | 8-17 B | 19-20 B | 22-25 B | 27-34 B | 36-38 B | 40-42 B | 44-47 B | 49-55 B | 57-61 B | 63-72 B
 2: 5-8 B | 10-11 B | 13-18 B | 20-22 B | 24-31 B
 3: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
 4: 2-7 f62627a | 9-9 f62627a | 11-11 f62627a | 13-32 f62627a"
@@ -6490,7 +6490,7 @@ exports[`screen: 'usage reactivate by bladecp' > es 120 color 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > es 120 plain 1`] = `
 "
-  ✕  BladeCP suspendió esta cuenta, así que solo BladeCP puede reactivarla.
+  ✕  La suspensión la hizo BladeCP, así que solo BladeCP puede reactivar.
      Abre un ticket con BladeCP.
  ────────────────────────────────────────────────────────────────
   salida 6 · suspended_by_bladecp"
@@ -6498,17 +6498,17 @@ exports[`screen: 'usage reactivate by bladecp' > es 120 plain 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > pt-BR 40 color 1`] = `
 "
-  ✕  A BladeCP suspendeu esta conta,
-     então só a BladeCP pode
-     reativá-la. Abra um chamado com a
+  ✕  A suspensão foi feita pela
+     BladeCP, então só a BladeCP pode
+     reativar. Abra um chamado com a
      BladeCP.
  ━━━━━━━━━━━━━━━━━━━━──────────────────
   saída 6 · suspended_by_bladecp
 
 --- styles ---
-1: 2-2 ff43f5e | 5-5 B | 7-13 B | 15-23 B | 25-28 B | 30-35 B
-2: 5-9 B | 11-12 B | 14-14 B | 16-22 B | 24-27 B
-3: 5-15 B | 17-20 B | 22-23 B | 25-31 B | 33-35 B | 37-37 B
+1: 2-2 ff43f5e | 5-5 B | 7-15 B | 17-19 B | 21-25 B | 27-30 B
+2: 5-12 B | 14-18 B | 20-21 B | 23-23 B | 25-31 B | 33-36 B
+3: 5-13 B | 15-18 B | 20-21 B | 23-29 B | 31-33 B | 35-35 B
 4: 5-12 B
 5: 1-10 ff43f5e | 11-11 fea3d5b | 12-12 fe03c59 | 13-13 fd63a56 | 14-14 fcc3954 | 15-15 fc33752 | 16-16 fba364f | 17-17 fb0344d | 18-18 fa7334b | 19-19 f9e3149 | 20-20 f953046 | 21-21 f8d2e44 | 22-22 f842d42 | 23-23 f7c2c40 | 24-24 f742a3e | 25-25 f6b293c | 26-26 f64283a | 27-27 f5c2638 | 28-28 f552536 | 29-29 f4d2434 | 30-30 f462333 | 31-31 f402231 | 32-32 f39212f | 33-33 f33202e | 34-34 f2d1f2c | 35-35 f281e2b | 36-36 f231d2a | 37-37 f1f1c29 | 38-38 f1c1c28
 6: 2-6 f62627a | 8-8 f62627a | 10-10 f62627a | 12-31 f62627a"
@@ -6516,9 +6516,9 @@ exports[`screen: 'usage reactivate by bladecp' > pt-BR 40 color 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > pt-BR 40 plain 1`] = `
 "
-  ✕  A BladeCP suspendeu esta conta,
-     então só a BladeCP pode
-     reativá-la. Abra um chamado com a
+  ✕  A suspensão foi feita pela
+     BladeCP, então só a BladeCP pode
+     reativar. Abra um chamado com a
      BladeCP.
  ──────────────────────────────────────
   saída 6 · suspended_by_bladecp"
@@ -6526,13 +6526,13 @@ exports[`screen: 'usage reactivate by bladecp' > pt-BR 40 plain 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > pt-BR 80 color 1`] = `
 "
-  ✕  A BladeCP suspendeu esta conta, então só a BladeCP pode reativá-la.
+  ✕  A suspensão foi feita pela BladeCP, então só a BladeCP pode reativar.
      Abra um chamado com a BladeCP.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
   saída 6 · suspended_by_bladecp
 
 --- styles ---
-1: 2-2 ff43f5e | 5-5 B | 7-13 B | 15-23 B | 25-28 B | 30-35 B | 37-41 B | 43-44 B | 46-46 B | 48-54 B | 56-59 B | 61-71 B
+1: 2-2 ff43f5e | 5-5 B | 7-15 B | 17-19 B | 21-25 B | 27-30 B | 32-39 B | 41-45 B | 47-48 B | 50-50 B | 52-58 B | 60-63 B | 65-73 B
 2: 5-8 B | 10-11 B | 13-19 B | 21-23 B | 25-25 B | 27-34 B
 3: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
 4: 2-6 f62627a | 8-8 f62627a | 10-10 f62627a | 12-31 f62627a"
@@ -6540,7 +6540,7 @@ exports[`screen: 'usage reactivate by bladecp' > pt-BR 80 color 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > pt-BR 80 plain 1`] = `
 "
-  ✕  A BladeCP suspendeu esta conta, então só a BladeCP pode reativá-la.
+  ✕  A suspensão foi feita pela BladeCP, então só a BladeCP pode reativar.
      Abra um chamado com a BladeCP.
  ────────────────────────────────────────────────────────────────
   saída 6 · suspended_by_bladecp"
@@ -6548,13 +6548,13 @@ exports[`screen: 'usage reactivate by bladecp' > pt-BR 80 plain 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > pt-BR 120 color 1`] = `
 "
-  ✕  A BladeCP suspendeu esta conta, então só a BladeCP pode reativá-la.
+  ✕  A suspensão foi feita pela BladeCP, então só a BladeCP pode reativar.
      Abra um chamado com a BladeCP.
  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━──────────────────────────────
   saída 6 · suspended_by_bladecp
 
 --- styles ---
-1: 2-2 ff43f5e | 5-5 B | 7-13 B | 15-23 B | 25-28 B | 30-35 B | 37-41 B | 43-44 B | 46-46 B | 48-54 B | 56-59 B | 61-71 B
+1: 2-2 ff43f5e | 5-5 B | 7-15 B | 17-19 B | 21-25 B | 27-30 B | 32-39 B | 41-45 B | 47-48 B | 50-50 B | 52-58 B | 60-63 B | 65-73 B
 2: 5-8 B | 10-11 B | 13-19 B | 21-23 B | 25-25 B | 27-34 B
 3: 1-16 ff43f5e | 17-17 ff03e5d | 18-18 fea3d5b | 19-19 fe43c5a | 20-20 fde3b59 | 21-21 fd83b57 | 22-22 fd33a56 | 23-23 fcd3954 | 24-24 fc83853 | 25-25 fc23751 | 26-26 fbc3650 | 27-27 fb7354f | 28-28 fb2344d | 29-29 fac334c | 30-30 fa7334b | 31-31 fa23249 | 32-32 f9c3148 | 33-33 f973047 | 34-34 f922f46 | 35-35 f8d2e44 | 36-36 f882d43 | 37-37 f832d42 | 38-38 f7e2c40 | 39-39 f792b3f | 40-40 f742a3e | 41-41 f702a3d | 42-42 f6b293c | 43-43 f66283b | 44-44 f622739 | 45-45 f5d2738 | 46-46 f592637 | 47-47 f542536 | 48-48 f502435 | 49-49 f4c2434 | 50-50 f482333 | 51-51 f442232 | 52-52 f402231 | 53-53 f3c2130 | 54-54 f38212f | 55-55 f35202e | 56-56 f311f2d | 57-57 f2e1f2c | 58-58 f2b1e2c | 59-59 f271e2b | 60-60 f251d2a | 61-61 f221d29 | 62-62 f1f1d29 | 63-63 f1d1c28 | 64-64 f1c1c28
 4: 2-6 f62627a | 8-8 f62627a | 10-10 f62627a | 12-31 f62627a"
@@ -6562,7 +6562,7 @@ exports[`screen: 'usage reactivate by bladecp' > pt-BR 120 color 1`] = `
 
 exports[`screen: 'usage reactivate by bladecp' > pt-BR 120 plain 1`] = `
 "
-  ✕  A BladeCP suspendeu esta conta, então só a BladeCP pode reativá-la.
+  ✕  A suspensão foi feita pela BladeCP, então só a BladeCP pode reativar.
      Abra um chamado com a BladeCP.
  ────────────────────────────────────────────────────────────────
   saída 6 · suspended_by_bladecp"

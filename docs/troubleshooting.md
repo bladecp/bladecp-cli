@@ -62,8 +62,8 @@ More detail in [authentication](authentication.md).
 - **The upload stopped (`upload_failed`, `network_error`, or Ctrl+C).** Run the
   same `bladecp migrate` command again with the same file. It sends only the
   missing parts.
-- **"That domain is already in use on BladeCP" (`domain_unavailable`).**
-  Choose another domain with `--domain`.
+- **"That domain is not available on BladeCP right now"
+  (`domain_unavailable`).** Choose another domain with `--domain`.
 - **"This action is not available while the migration is in phase ..."
   (`phase_conflict`).** Check the current phase with
   `bladecp migrations status <uuid>`.
@@ -83,6 +83,16 @@ More detail in [authentication](authentication.md).
   migration first.
 - **"... matches N of your items" (`ambiguous_id`).** Type more characters of
   the ID, or the whole ID.
+
+## Domains and servers
+
+- **"That domain will be available from ..." (`domain_unavailable`).** The
+  domain only waits for a deleted server to be erased. Run
+  `bladecp domains add` or `bladecp partner servers create` again after that
+  date, or choose another domain. With `--json`, the date is in
+  `availableFrom`.
+- **"The suspension was made by BladeCP" (`suspended_by_bladecp`).** Only
+  BladeCP can lift it. Open a ticket with BladeCP.
 
 ## Network and limits
 

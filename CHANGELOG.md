@@ -4,6 +4,39 @@ All notable changes to the BladeCP CLI are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.6.0] - 2026-12-28
+
+Clearer answers about domains. The `--json` envelope and the exit codes keep
+their meaning, and one refusal changes its error code (the first item below).
+
+### Changed
+
+- With `--json`, a domain that is not available has the code
+  `domain_unavailable` instead of `conflict`. This is every refusal of a domain
+  in `bladecp partner servers create` and, in `bladecp domains add`, a domain
+  that only waits for a deleted server to be erased. The exit code is still
+  `6`.
+- A domain that only waits for a deleted server to be erased now says from when
+  it is free. `bladecp domains add`, `bladecp domains check` and
+  `bladecp partner servers create` show the date, and `--json` has it in
+  `availableFrom`.
+- The nameservers for a migrated domain are now `roy.ns.bladecp.com` and
+  `pris.ns.bladecp.com`. `bladecp migrate`, `bladecp migrations status` and
+  `bladecp partner migrations show` still gave the previous names.
+- `bladecp api list` follows the current API reference. It adds the backup
+  routes, which need the opt-in `backups:*` scopes of the key, and no longer
+  lists `POST /customer/provisions`, which the API retired. `bladecp partner
+  servers create` already used the current route and does not change.
+
+### Fixed
+
+- `bladecp domains add` no longer says that a domain is already on a server
+  when the API refused it for another reason.
+- A message about a domain never says that it belongs to another account. It
+  only says that the domain is not available right now.
+- `bladecp partner servers unsuspend` no longer calls the server an account
+  when the suspension was made by BladeCP.
+
 ## [0.5.0] - 2026-12-10
 
 ### Added

@@ -54,7 +54,7 @@ import {
   isSystemError,
   NetworkError,
 } from './errors.js';
-import { formatMicros, phaseLabel } from './format.js';
+import { formatDate, formatMicros, phaseLabel } from './format.js';
 import { commandHelp, globalHelp, groupHelp, helpDocument } from './help.js';
 import { detectLang, type Lang, type MessageKey, normalizeLang } from './i18n/index.js';
 import { type ErrorView, errorBlock, kit } from './ui/kit.js';
@@ -252,6 +252,11 @@ function report(out: Output, error: unknown, keysUrl: string, hubUrl: string): n
     const topUpUrl = String(d.hint?.vars?.topUpUrl || '') || walletPageUrl(hubUrl);
     d.hint = { key: 'hint.topUp', vars: { topUpUrl } };
     d.details = { ...d.details, topUpUrl };
+  }
+  // A domain that only waits for a deleted server to be erased: from when it is free.
+  if (d.code === 'domain_unavailable' && typeof d.details?.availableFrom === 'string') {
+    d.key = 'error.domainAvailableFrom';
+    vars.date = formatDate(d.details.availableFrom, out.lang);
   }
   // The phase in a conflict is shown in words, as everywhere else.
   if (d.code === 'phase_conflict' && typeof d.vars.phase === 'string') {

@@ -2,7 +2,7 @@
   "format": 1,
   "name": "BladeCP CLI",
   "binary": "bladecp",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "languages": [
     "en",
     "pt-BR",
@@ -4172,9 +4172,9 @@
         6
       ],
       "message": {
-        "en": "That domain is already in use on BladeCP. Choose another one.",
-        "pt-BR": "Esse domínio já está em uso na BladeCP. Escolha outro.",
-        "es": "Ese dominio ya está en uso en BladeCP. Elige otro."
+        "en": "That domain is not available on BladeCP right now. Choose another one.",
+        "pt-BR": "Esse domínio não está disponível na BladeCP no momento. Escolha outro.",
+        "es": "Ese dominio no está disponible en BladeCP en este momento. Elige otro."
       },
       "hint": null
     },
@@ -4405,9 +4405,9 @@
         6
       ],
       "message": {
-        "en": "BladeCP suspended this account, so only BladeCP can reactivate it. Open a ticket with BladeCP.",
-        "pt-BR": "A BladeCP suspendeu esta conta, então só a BladeCP pode reativá-la. Abra um chamado com a BladeCP.",
-        "es": "BladeCP suspendió esta cuenta, así que solo BladeCP puede reactivarla. Abre un ticket con BladeCP."
+        "en": "The suspension was made by BladeCP, so only BladeCP can lift it. Open a ticket with BladeCP.",
+        "pt-BR": "A suspensão foi feita pela BladeCP, então só a BladeCP pode reativar. Abra um chamado com a BladeCP.",
+        "es": "La suspensión la hizo BladeCP, así que solo BladeCP puede reactivar. Abre un ticket con BladeCP."
       },
       "hint": null
     },

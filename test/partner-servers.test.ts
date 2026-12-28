@@ -3,6 +3,7 @@
 // screen basics, confirmation, partner-only keys, short IDs and usage errors.
 
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
+import { domainsState } from './helpers/mock/domains.js';
 import {
   OPTION_BACKUPS,
   OPTION_EXTRA_IP,
@@ -118,6 +119,18 @@ describe('bladecp partner servers list', () => {
 });
 
 describe('bladecp partner servers create', () => {
+  it('a domain that waits for a deleted server says from when it is free', async () => {
+    const availableFrom = '2026-12-29T12:00:00.000Z';
+    domainsState(api).held.set('new.example.com', availableFrom);
+    const result = await cli([...CREATE, '--json']);
+    expect(result.code).toBe(6);
+    expect(parseJson(result.stdout).error).toMatchObject({
+      code: 'domain_unavailable',
+      message: expect.stringContaining('will be available from'),
+      availableFrom,
+    });
+  });
+
   it('sends the plan, location, domain, owner, options, components and contract', async () => {
     const result = await cli([
       ...CREATE,
@@ -417,6 +430,16 @@ describe('bladecp partner servers suspend and unsuspend', () => {
     expect(result.code).toBe(0);
     expect(lastWrite()).toMatchObject({ path: `/api/v1/customer/provisions/${STORE}/unsuspend` });
     expect(result.stdout).toContain('store.example.com is back.');
+  });
+
+  it('unsuspend: a suspension of BladeCP is not lifted, and nothing calls the server an account', async () => {
+    partnerServersState(api).suspendedByBladecp.add(STORE);
+    for (const lang of ['en', 'pt-BR', 'es']) {
+      const result = await cli(['partner', 'servers', 'unsuspend', STORE, '--yes', '--lang', lang]);
+      expect(result.code).toBe(6);
+      expect(result.stderr).toContain('BladeCP');
+      expect(result.stderr).not.toMatch(/account|conta|cuenta/);
+    }
   });
 });
 
